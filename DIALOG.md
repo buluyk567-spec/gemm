@@ -1,96 +1,387 @@
 # Dialog • The Requiem of Heaven
 
-[Indeks](INDEKS.md) · [Cerita](CERITA.md) · [Mekanik](MEKANIK.md)
+[Indeks](INDEKS.md) · [Cerita](CERITA.md) · [Karakter](ENSIKLOPEDIA_KARAKTER.md) · [Mekanik](MEKANIK.md)
 
-Draf adegan utama dan percakapan camp. Setiap baris kutipan masuk satu giliran bicara. Teks miring hanya untuk arahan. Pilihan tanpa perubahan status mengubah percakapan setempat. Nama adegan mengikuti nomor bab.
+**Draf 02 · Naskah adegan utama, camp dan cabang P00–P09**
 
-## P00 · Lonceng tanpa suara
+[Prolog](#p00) · [Valtheria](#p01) · [Aurum](#p02) · [Velmora](#p03) · [Sylvaris](#p04) · [Vorath](#p05) · [Karnhold](#p06) · [Somnia](#p07) · [Elysium](#p08) · [Epilog](#p09)
 
-*Oren menyerahkan lempeng yang masih hangat.*
+### Cara memainkan adegan
 
-> **Aether** — Ini tulisan ibuku. Huruf R-nya selalu jatuh ke kiri.
+Setiap kutipan adalah satu giliran bicara. Pemain menekan lanjut saat siap. Arahan miring tidak tampil sebagai teks. Beri ruang untuk memeriksa benda, mendengarkan, atau pergi. Jangan gunakan hitung mundur pada pilihan dialog. Sediakan riwayat percakapan dan lewati adegan yang sudah ditonton sampai pilihan berikutnya.
 
-> **Oren** — Kau kenal anak ini?
+Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu cabang lalu kembali ke bagian bersama. Keputusan dunia mengikuti MEKANIK.md. Respons pribadi tanpa penanda konsekuensi hanya memengaruhi adegan itu. Sediakan padanan teks untuk semua petunjuk bunyi.
 
-> **Aether** — Aku yang mengajarinya menulis. Kenapa cuma namanya yang panas?
+## P00
 
-> **Oren** — Karena di antara semua nama di sini, cuma dia yang masih menjawab.
+### Lonceng yang dicuri
 
-*Malam. Aether mengangkat panci dari api.*
+*Di depan tungku, Oren membalik lonceng dengan penjepit. Pemain bisa membaca surat buruan. Upah hanya dibayar jika lonceng dikembalikan utuh.*
+
+> **Aether** — Jauhkan dari api. Aku masih bisa mengembalikannya kalau cuma penyok.
+
+> **Oren** — Kau dibayar berapa?
+
+> **Aether** — Cukup untuk makan sampai perbatasan.
+
+> **Oren** — Di kantong sebelah kiriku ada enam keping. Ambillah. Aku perlu satu menit lagi.
+
+> **Aether** — Untuk apa seorang pendeta mencuri lonceng makam?
+
+> **Oren** — Dulu tugasku membacakannya. Setiap kali lonceng ini berdentang, aku harus selesai membaca satu nama.
+
+> **Aether** — Membacakan nama siapa?
+
+*Logam tipis lepas dari dinding lonceng. Pemain membalik lempeng. Tulisan pada sisi belakang muncul satu baris setiap kali diperiksa.*
+
+> **Aether** — …Eldoria.
+
+> **Oren** — Waktu mereka menyuruhku menghapus daftarnya, cuma ini tempat yang terpikir olehku. Tak ada orang yang mau memanjat menara dua kali sehari untuk memeriksa hasil kerjaku.
+
+> **Aether** — Kau dapat tulisan ini dari mana?
+
+> **Oren** — Kertas penerimaan pasien. Kenapa?
+
+> **Aether** — Huruf R-nya jatuh ke kiri. Ibu selalu menyuruhku menulis yang benar, padahal punya dia sendiri begini.
+
+*Pemain mengusap jelaga pada nama Aria.*
+
+> **Aether** — Yang ini masih panas.
+
+> **Oren** — Sudah lima tahun begitu. Pegang, lalu panggil namanya.
+
+**Pilih cara memanggil.**
+
+- **“Aria?”** Oren berbisik, “Sekali lagi. Seperti kalau kau memanggilnya pulang.”
+- **“Sudah sore, Ri. Ayo pulang.”** Oren melepaskan penjepit dan mendekatkan telinga.
+
+*Di balik suara tungku terdengar seorang anak berbisik, “Sepuluh.”*
+
+> **Aether** — Kau dengar angka berapa?
+
+> **Oren** — Sepuluh. Kenapa tanganmu gemetar?
+
+> **Aether** — Biasanya aku harus hampir mati dulu untuk mendengarnya.
+
+> **Oren** — Boleh kulihat telapak tanganmu?
+
+*Oren membuka manuskrip. Pemain mencocokkan tanda dengan gambar di antara tujuh lubang kunci.*
+
+> **Oren** — Penerjemahku tahu cara membaca bagian yang terbakar. Kemarin aku masih bisa menyelundupkan surat ke selnya.
+
+> **Aether** — Kemarin?
+
+> **Oren** — Pagi ini suratku kembali. Di belakangnya ada jadwal hukuman mati. Valtheria, besok pagi.
+
+> **Aether** — Namanya?
+
+> **Oren** — Di penjara dia pakai tiga nama. Kau cari sel tujuh. Ketuk tiga kali pendek, dua kali panjang.
+
+> **Aether** — …Siapa yang mengajarimu itu?
+
+### Camp · Satu mangkuk
+
+*Pemain bebas memeriksa manuskrip, menghitung uang jalan, atau menyendok sup. Saat panci diangkat, masih ada satu porsi.*
 
 > **Aether** — Kebanyakan lagi.
 
-## P01 · Sel tujuh
+*Interaksi opsional dengan lempeng. Aether mengetuk sandi pada logam. Beri pemain kesempatan menunggu jawaban. Hanya terdengar kayu terbakar. Pemain sendiri yang memadamkan api.*
 
-*Tiga ketukan pendek, dua panjang. Lilith membalas dari dalam.*
+## P01
 
-> **Lilith** — Kalau kau benar-benar Aether, selesaikan sandinya.
+### Valtheria · Ketukan terakhir
 
-> **Aether** — Aku lupa.
+*Aether menemukan kunci sel tergantung pada paku di luar jangkauan tahanan. Pita pengikatnya memakai simpul yang sama dengan tali gerbang di P05. Pemain mengetuk sandi.*
 
-> **Lilith** — Bohong. Kau yang bikin.
+> **Suara dari dalam** — Kau terlambat.
 
-> **Aether** — Ketukan terakhir dari sebelah dalam. Tugasmu buka pintu.
+> **Aether** — Oren baru memberitahuku tadi malam.
 
-*Gerendel berbunyi.*
+> **Suara dari dalam** — Oren selalu menjawab, “Jalannya menanjak.” Siapa di luar?
 
-> **Lilith** — Lima tahun. Kau masih saja menyuruhku mengerjakan bagian yang susah.
+> **Aether** — Kalau kau masih ingat sandinya, selesaikan.
 
-**Pilihan pemain**
+> **Suara dari dalam** — Aku pernah menunggu semalaman di gudang tepung gara-gara anak yang mengarang sandi itu lupa bagiannya sendiri.
 
-- **Peluk dia.** Lilith berbisik, “Sebentar lagi. Aku perlu memastikan kau benar-benar ada.”
-- **Tanya jalan keluar.** Lilith menjawab, “Masih lurus lalu kiri. Tapi kali ini kau tunggu aku.”
+> **Aether** — Aku ingat. Ketukan terakhir dari sebelah dalam. Kau yang harus membukakan pintu.
 
-> **Lilith** — Ada dua puluh tiga orang di bawah. Aku sudah janji akan kembali.
+*Satu ketukan. Pemain memutar kunci.*
 
-> **Aether** — Kalau begitu kita butuh dua puluh tiga pasang sepatu. Lantainya penuh pecahan kaca.
+> **Lilith** — Kau tahu apa yang paling menyebalkan?
 
-## P02 · Harga teman seperjalanan
+> **Aether** — Lilith…
 
-> **Raven** — Dua orang masuk, dua puluh keping. Kalau mau keluar juga, kita bicarakan nanti.
+> **Lilith** — Selama lima tahun aku membayangkan apa yang akan kukatakan kalau kita bertemu lagi. Sekarang yang kuingat cuma tepung itu.
 
-> **Lilith** — Menurut surat ini aku sudah mati hari Selasa.
+**Pilih respons.**
+
+- **Peluk Lilith.** *Saat Aether hendak melepas pelukan, Lilith menahannya.* “Sebentar lagi. Terakhir kali aku bermimpi begini, aku sempat bangun sebelum bisa membalas.”
+- **“Mana jalan keluarnya?”** Lilith menjawab, “Lurus, lalu kiri.” *Aether tetap di ambang pintu.* “Kau boleh menatapku, Aeth. Aku juga sedang memastikan.”
+
+> **Aether** — Ada terowongan di belakang dapur. Kalau kita pergi sekarang…
+
+> **Lilith** — Berapa pasang sepatu yang bisa kau bawa?
+
+> **Aether** — Apa?
+
+> **Lilith** — Dua puluh tiga tahanan di bawah. Nama mereka sudah kupindahkan ke daftar orang mati. Sepatunya disita kemarin untuk dijual.
+
+> **Aether** — Lorong dapur penuh pecahan kaca.
+
+> **Lilith** — Ya. Makanya aku masih di sini.
+
+> **Aether** — Kau urus pintunya. Aku cari sepatu.
+
+*Tujuan berubah menjadi membuka jalan bagi para tahanan. Setelah evakuasi, Lilith bergabung.*
+
+### Pengadilan · Dua nama untuk satu anak
+
+> **Seraphiel** — Bacakan nama anak itu sebagaimana tercatat saat lahir.
+
+> **Tavi** — Supaya penjagamu bisa mengambilnya malam ini?
+
+> **Seraphiel** — Supaya pengadilan tahu ia pernah ada. Selama kau menyembunyikan namanya, tak ada seorang pun di kota ini yang berutang apa pun kepadanya.
+
+*Sesudah pertarungan, Maera membentangkan daftar silsilah.*
+
+> **Maera** — Lihat cap di sini. Rumah di ujung jembatan itu milik ibunya. Dengan satu halaman ini aku bisa mengembalikan rumah mereka.
+
+> **Tavi** — Kak, baca kolom di sebelahnya.
+
+> **Maera** — Alamat penampungan.
+
+> **Tavi** — Ada sebelas keluarga di sana. Orang-orang yang dulu mengusir mereka masih bertugas besok pagi.
+
+**Opsional · “Bisakah kita menyalin sebagian?”**
+
+> **Maera** — Aku sudah mencobanya. Pengadilan menolak salinan. Mereka minta jilid aslinya, lengkap dengan cap di setiap sambungan.
+
+> **Lilith** — Kalau dibuka, aku bisa mengawal mereka pindah. Aku tak bisa menjanjikan tempat tinggal tetap.
+
+**Pilih nasib arsip.**
+
+- **Buka arsip.** Maera berkata, “Aku akan mulai dari rumah di jembatan.” Tavi menyahut, “Kalau sudah dapat kuncinya, cari aku di dermaga. Malam ini kami tidur di sana.”
+- **Bakar arsip.** Tavi berkata, “Malam ini mereka bisa tidur di ranjang sendiri.” Maera menunggu halaman terakhir habis. “Besok ikut aku menemui ibunya. Aku tak mau menjelaskan ini sendirian.”
+
+### Camp · Tulisan di tepi halaman
+
+> **Lilith** — Tujuh nama. Tujuh pemegang kunci. Yang membeli surat jalan Eldoria ada di Aurum.
+
+> **Aether** — Kau sudah tahu selama ini?
+
+> **Lilith** — Aku baru selesai menerjemahkannya kemarin. Lima tahun sebelumnya kuhabiskan membaca daftar kematian. Kadang tiga kali kalau tintanya luntur.
+
+> **Aether** — Mencari Aria?
+
+> **Lilith** — Namamu dulu. Aku selalu mulai dari namamu.
+
+*Lilith menyerahkan halaman pertama. Di sudutnya ada bekas lipatan yang nyaris putus.*
+
+## P02
+
+### Aurum · Tarif penyeberangan
+
+> **Raven** — Dua orang masuk bank, dua puluh keping. Kalau ingin keluar juga, kita bicarakan setelah aku tahu seberapa berat barang bawaan kalian.
+
+> **Lilith** — Menurut surat kerajaan, aku meninggal hari Selasa.
 
 > **Raven** — Turut berduka. Ini sepuluh kepingmu.
 
-> **Aether** — Kau menerima surat kematian?
+> **Aether** — Kau sungguh mengembalikannya?
 
-> **Raven** — Aku punya prinsip. Orang mati menyeberang gratis.
+> **Raven** — Orang mati menyeberang gratis. Satu-satunya aturan kerjaku yang belum pernah bikin rugi sampai hari ini.
 
-*Camp setelah bank runtuh.*
+**Opsional · “Pernah mengantar orang Eldoria?”**
 
-> **Lilith** — Kenapa kau tidur dekat jalan?
+> **Raven** — Lewat sungai atau pintu air?
 
-> **Raven** — Biar kalau kalian pergi diam-diam, kalian harus melangkahi aku dulu.
+> **Aether** — Aku belum bilang kotanya punya pintu air.
 
-> **Aether** — Geser sedikit. Gerobak pertama lewat sebelum subuh.
+> **Raven** — Kota dagang mana yang tak punya? Ayo. Penjaga berikutnya mengenali suaraku.
 
-## P03 · Makan malam
+### Bank · Ulang tahun kesembilan
 
-> **Aria dalam ilusi** — Kak, supmu dingin.
+> **Nima** — Tolong pegang halaman ini. Kalau kubalik, tinta di sebelahnya menempel.
 
-> **Aether** — Aku tahu.
+> **Lilith** — Tanggal lahirnya salah. Anak ini baru sembilan tahun.
 
-> **Elara** — Kalau kau sudah tahu, kenapa masih duduk?
+> **Nima** — Benar. Sejak ayahnya mati, enam bulan dipotong dari umurnya setiap ulang tahun.
+
+> **Raven** — Dulu kau bilang kontrak berhenti kalau peminjam mati.
+
+> **Nima** — Dulu aku yang menulis kalimat itu. Lalu mereka menambahkan satu halaman untuk ahli waris.
+
+> **Mammon** — Nima, berapa keluarga yang makan dari pinjaman kita musim dingin lalu?
+
+> **Nima** — Empat ratus enam.
+
+> **Mammon** — Dan berapa yang kau tolak?
+
+> **Nima** — Satu. Adikku. Aku tahu halaman mana yang tak akan kau suruh dia baca.
+
+*Setelah Mammon tumbang, Nima menarik dua laci. Hanya satu yang sempat dipindahkan ke meja pengesahan.*
+
+> **Nima** — Kontrak asli bisa kubatalkan di sini. Kalau kita selamatkan buku transaksi, aku bisa membawa semua pemberi pinjaman ke pengadilan.
+
+> **Aether** — Kapan ulang tahun anak tadi?
+
+> **Nima** — Lusa. Sidang paling cepat bulan depan.
+
+**Pilih satu arsip.**
+
+- **Batalkan kontrak.** Nima menyodorkan stempel kepada Raven. “Ayo. Ada empat ratus enam keluarga. Tanganku tak akan kuat sendirian.”
+- **Bawa buku transaksi.** Nima melipat halaman anak itu. “Aku akan datang ke rumahnya lusa. Kalau mereka menagih, aku ingin ada saksi.”
+
+### Camp · Orang yang tidur dekat jalan
+
+*Raven merobek kontrak kerjanya. Satu sobekan lain diselipkan ke sepatu.*
+
+> **Lilith** — Kau bisa tidur dekat api. Kami sudah sepakat kau boleh ikut.
+
+> **Raven** — Dari sini kalau kalian pergi diam-diam, setidaknya kalian harus melangkahiku dulu.
+
+> **Aether** — Gerobak pertama lewat sebelum subuh.
+
+> **Raven** — Baik sekali kau mengkhawatirkan tulang rusukku.
+
+> **Aether** — Aku sudah bayar sepuluh keping. Kau belum mengantar kami keluar dari kota.
+
+*Saat pemain memilih tidur, Aether menggeser barangnya untuk memberi tempat. Raven pindah tanpa berkomentar.*
+
+## P03
+
+### Velmora · Tiket yang tak pernah disobek
+
+> **Elara** — Jangan duduk di situ. Kursi itu sudah ada yang punya.
+
+> **Aether** — Pertunjukannya hampir selesai.
+
+> **Elara** — Aku tahu. Kalau kakakku mau pulang, dia keluar lewat kursi itu. Kemarin ada orang menaruh mantel di sana. Aku tak tahu apa dia sempat mencoba.
+
+> **Lilith** — Sudah berapa lama kau membeli tiket untuknya?
+
+> **Elara** — Mereka berhenti menanyakan namaku waktu salju pertama turun.
+
+*Asmodea mengulurkan satu tiket yang sudah disobek.*
+
+> **Asmodea** — Untukmu, Aether, mereka menyisakan tempat di dekat jendela. Hati-hati dengan kaki mejanya. Ayahmu belum sempat memperbaikinya.
+
+### Di dalam pertunjukan · Sampai teh selesai diaduk
+
+> **Ayah** — Angkat sedikit ujungnya, Nak. Aria, selipkan kertas di bawah kaki meja.
+
+> **Aria** — Yang mana boleh dipakai?
+
+> **Ibu** — Apa saja kecuali daftar pasien. Kakakmu baru menyalinnya semalam.
+
+> **Aether** — Tiga kali. Ibu bilang huruf R-ku jelek.
+
+> **Ibu** — Memang jelek. Makan dulu, nanti kita bertengkar lagi.
+
+*Ayah mengunci pintu. Interaksi dengan pintu, mangkuk dan cangkir tersedia dalam urutan bebas. Pemain boleh langsung pergi.*
+
+**Opsional · Pintu**
+
+> **Aether** — Ayah tak pernah menguncinya.
+
+> **Ayah** — Semua sudah di rumah, kan?
+
+> **Aether** — Dulu aku juga pernah bilang begitu. Ayah menyuruhku menghitung berapa orang di jalan yang belum punya rumah.
+
+**Opsional · Mangkuk**
+
+> **Aria** — Aku sisakan kentang yang paling besar untukmu.
+
+> **Aether** — Kau sudah menggigitnya.
+
+> **Aria** — Sedikit. Aku harus tahu dulu yang kusisakan enak atau tidak.
+
+**Opsional · Cangkir**
+
+> **Elara** — Kau sudah tahu ini pertunjukan. Kenapa masih duduk?
 
 > **Aether** — Aku lupa suara sendok ibu waktu mengaduk teh. Sebentar lagi dia akan melakukannya.
 
-*Beri pemain satu interaksi opsional untuk mendengar bunyi sendok. Elara menunggu.*
+*Elara duduk. Lanjut atas input pemain. Tiga denting pelan, lalu suara sendok digesekkan pada bibir cangkir.*
 
-> **Elara** — Sera selalu mengetuk bibir cangkir dua kali. Katanya biar tetes terakhirnya jatuh.
+> **Elara** — Sera mengetuk dua kali supaya tetes terakhir jatuh. Pernah aku sembunyikan semua sendok karena bunyinya membangunkanku.
 
-> **Aether** — Kalau kita keluar nanti, ceritakan tentang kakakmu.
+> **Aether** — Apa yang dia pakai?
 
-*Camp.*
+> **Elara** — Garpu. Jauh lebih berisik.
 
-> **Elara** — Aku bisa dengar Aria. Kau mau aku dengarkan lagi?
+*Saat pemain memilih berdiri, ibu menyodorkan bungkusan.*
 
-- **Izinkan.** Aether menjawab, “Kalau dia minta berhenti, berhenti.” Elara mengangguk. Buka kesaksian **Suara**.
-- **Tunda.** Aether menjawab, “Besok. Hari ini aku sudah dengar terlalu banyak.” Percakapan bisa diulang di camp.
+> **Ibu** — Bawa untuk temanmu di luar. Gadis itu kelihatannya belum makan.
 
-## P04 · Hak atas sebuah nama
+> **Aether** — Bu… aku boleh pamit dulu?
 
-> **Ilen** — Aku ingat kau pernah jatuh dari pohon. Aku ingat merahnya darah di gigimu. Aku bahkan ingat betapa takutnya aku. Tapi aku tak pernah memanjat pohon itu.
+> **Ibu** — Tentu. Sejak kapan kau harus minta izin untuk itu?
+
+**Pilih salam perpisahan.** *“Aku berangkat, Bu.” atau peluk ibu tanpa bicara. Setelah pintu tertutup, tangan Aether kosong.*
+
+### Belakang panggung · Suara Sera
+
+*Setelah Asmodea kalah, Elara menemukan tali bel yang bisa membangunkan seluruh penonton.*
+
+> **Sera** — Dik, berhenti membeli tiket. Uang sewamu habis nanti.
+
+> **Elara** — Kau tahu aku datang?
+
+> **Sera** — Setiap malam kau ceritakan apa yang kau makan. Dua minggu ini selalu roti.
+
+> **Elara** — Kalau kau dengar semuanya, kenapa baru sekarang menjawab?
+
+> **Sera** — Karena aku tahu kau akan bertanya kapan aku pulang. Dan aku sudah terlalu sering berbohong padamu.
+
+**Pilih nasib penonton.**
+
+- **Bunyikan bel untuk semua.** *Sera terbangun dan menarik tangannya saat Elara mendekat.* “Aku dengar kau memanggilku setiap malam. Sekali saja aku minta kau mendengarkan aku.” *Sera pulang tanpa menunggu.*
+- **Biarkan tiap orang memilih.** Sera berkata, “Besok datanglah tanpa tiket. Coba periksa kotak surat di lobi.” *Pesan pertama berisi resep sup untuk satu orang, dengan satu baris tambahan untuk tamu.*
+
+*Saat rombongan keluar dari teater, Elara menangkap beberapa kata dari kutukan. “Aeth, ada yang berbisik. Katanya, cari wajahku di Sylvaris.” Tujuan perjalanan terbuka.*
+
+### Camp · Sesudah angka satu
+
+> **Elara** — Waktu kau tidur, ada anak menghitung mundur. Aku hampir ikut menjawab. Lalu kupikir sebaiknya aku bertanya dulu.
+
+> **Aether** — Namanya Aria. Dia selalu mulai dari sepuluh meski aku belum sempat sembunyi.
+
+> **Elara** — Kau ingin aku mendengarkan sampai selesai?
+
+**Pilih.** Jika ditunda, Aether berkata, “Besok. Hari ini aku sudah mendengar terlalu banyak.” Elara menjawab, “Baik. Kalau kau lihat aku membawa dua cangkir, satu untukmu.” *Tersedia lagi di camp.*
+
+*Jika diizinkan, buka kesaksian Suara.*
+
+> **Aether** — Kalau dia minta berhenti, berhenti.
+
+> **Elara** — Dia sudah sampai satu… Tunggu. Kau biasanya dengar apa sesudahnya?
+
+> **Aether** — Aku bangun.
+
+> **Elara** — Sesudah pesan tentang Sylvaris, dia menyebut nama seseorang.
+
+> **Aether** — Siapa?
+
+> **Elara** — Ilen. Dia memintamu memanggil orang itu dengan namanya.
+
+*Jika sesi terjadi setelah bertemu Ilen, ganti dua giliran terakhir dengan Aether bertanya, “Ilen?” dan Elara menjawab, “Ya. Dia ingin kau memanggilnya dengan nama itu.”*
+
+## P04
+
+### Sylvaris · Orang di seberang tali
+
+*Sylvie memisahkan Aether dan seorang tawanan dengan tali. Keduanya tak bisa melihat satu sama lain.*
+
+> **Sylvie** — Kalian punya waktu sampai aku selesai mengikat simpul. Sebutkan sesuatu yang hanya kalian berdua tahu.
+
+> **Ilen** — Kau jatuh dari pohon pir. Gigimu patah. Kau bilang darahnya dari buah yang kau makan.
+
+> **Aether** — Aria?
+
+*Jika Suara sudah terbuka, Aether langsung mengoreksi diri. “Maaf. Ilen?”*
+
+> **Ilen** — Aku ingat betapa takutnya aku. Aku bahkan ingat rasa pir itu. Tapi aku tak pernah melihat pohon itu dengan mataku sendiri.
 
 > **Sylvie** — Namamu siapa?
 
@@ -98,9 +389,59 @@ Draf adegan utama dan percakapan camp. Setiap baris kutipan masuk satu giliran b
 
 > **Sylvie** — Aku akan tanya lagi besok.
 
-> **Aether** — Namanya Ilen. Dia sudah memberitahuku tadi.
+> **Ilen** — Ilen. Tolong panggil aku Ilen dulu.
 
-*Camp. Sylvie sedang belajar aturan permainan kartu.*
+**Pilih.**
+
+- **“Ilen, tadi aku salah memanggilmu.”** Ilen menjawab, “Aku hampir menoleh. Itu yang membuatku takut.”
+- **“Boleh aku melihat wajahmu?”** Ilen menjawab, “Boleh. Kalau aku minta kau berhenti, tolong berhenti.” *Aether mundur saat Ilen mengangkat tangan.*
+
+> **Sylvie** — Aku sudah tiga kali menangkap orang yang tahu nama kecilku. Salah satunya baru bisa berhenti menirukan suaraku setelah kubekap mulutku sendiri.
+
+*Sylvie mengurai simpul. Petunjuk untuk duel muncul di jurnal.*
+
+### Pos lintas · Kesaksian yang hanya bisa dipakai sekali
+
+> **Leviathan** — Aku bisa menyuruh mereka berdamai sekarang. Suara pemimpin yang mana yang ingin kalian dengar dulu?
+
+> **Sylvie** — Diam sebentar. Aku ingin dengar apa yang mereka katakan sendiri.
+
+*Sesudah duel, Ilen menawarkan ingatannya sebagai bukti penyamaran para pemimpin.*
+
+> **Ilen** — Kalau kuserahkan, kedua penjaga perbatasan bisa melihat siapa yang memberi perintah pembunuhan itu.
+
+> **Aether** — Dan pohon pirnya?
+
+> **Ilen** — Ikut hilang. Semuanya datang bersamaan. Aku tak tahu cara memilahnya.
+
+**Opsional · “Apa yang ingin kau simpan?”**
+
+> **Ilen** — Pagi saat aku memilih nama ini. Aku tak tahu ingatan itu ikut terambil atau tidak. Bisa tolong tuliskan tanggalnya?
+
+**Pilih.**
+
+- **Terima bukti dengan persetujuan Ilen.** *Pos dibuka.* Ilen membaca catatan di telapak tangannya. “Ilen. Bagaimana cara mengucapkannya?” Sylvie duduk di sampingnya. “Pelan-pelan. Kita punya waktu.”
+- **Minta kedua pihak berunding.** Ilen berkata, “Kalau begitu aku bisa memandu mereka ke tempat netral. Beri aku waktu menggambar rutenya.” Sylvie menjawab, “Aku akan mengawal orang terakhir.”
+
+*Catatan pengiriman menunjukkan alamat gudang Vorath di kedua jalur. Sylvie bergabung setelah Aether kembali mengevakuasi para penuduhnya.*
+
+### Pos lintas · Buku nama
+
+*Setelah tiga kesaksian warga terkumpul jika ingatan diberikan, atau sesudah Ilen selesai menulis sendiri jika ingatan dipertahankan.*
+
+> **Sylvie** — Kita sudah punya nama, tempat dan tanggal. Masih ada satu baris kosong.
+
+> **Ilen** — Tulis bahwa aku tak suka pir.
+
+> **Aether** — Kau yakin? Dulu…
+
+> **Ilen** — Aku mencobanya pagi ini.
+
+> **Aether** — Baik. Biar kutulis sendiri.
+
+*Buka kesaksian Nama. Adegan kartu berikut terpisah dari kesaksian dan hanya tersedia sebelum P05.*
+
+### Camp · Aturan kartu
 
 > **Raven** — Kalau raja kalah, seluruh meja bayar aku.
 
@@ -108,35 +449,142 @@ Draf adegan utama dan percakapan camp. Setiap baris kutipan masuk satu giliran b
 
 > **Lilith** — Bagus. Kau sudah mengerti permainannya.
 
-## P05 · Dua bagian kuitansi
+> **Sylvie** — Sekarang aku mau tahu kenapa dia selalu menyimpan kartu terakhir di sepatu.
 
-*Lilith meletakkan kedua sobekan berdampingan.*
+*Raven salah membagikan kartu. Ia tidak menanggapi lelucon itu.*
 
-> **Raven** — Aku bisa bilang aku tak tahu siapa pembelinya.
+## P05
 
-> **Lilith** — Bisa. Tapi aku yang menyalin tanda tangannya selama tiga tahun.
+### Vorath · Karung benih
 
-> **Raven** — Aku tahu. Aku bahkan minta dua kali lipat karena mereka mau jalur yang cukup lebar untuk kuda.
+> **Bera** — Bisa bacakan tulisan di jahitan ini? Aku mau tahu apa mataku mulai rusak.
 
-> **Aether** — Ibuku menyuruh pasien yang bisa jalan lewat sana.
+> **Lilith** — Itu nama orang. Dulu dia memperbaiki atap rumah kami.
+
+> **Bera** — Tiga musim aku menabur benih dari karung begini. Setiap panen, namanya makin pudar.
+
+> **Elara** — Masih ada yang bisa kau tunjukkan?
+
+> **Bera** — Satu gudang penuh.
+
+*Di gerbang, seorang asing menahan rantai agar rombongan bisa lewat. Pemain dapat mengenali simpul dari P01. Di meja penerimaan, Lilith menemukan setengah kuitansi.*
+
+### Ruang timbang · Berapa yang keluar?
+
+> **Raven** — Berikan padaku. Aku tahu cara membaca cap bank itu.
+
+> **Lilith** — Di sini tertulis pembawa separuh yang lain berhak menagih sisa bayaran. Kau masih menyimpannya?
+
+*Raven membuka tali sepatu. Lilith menyatukan sobekan. Pemain bisa membalik kuitansi untuk membaca permintaan jalur yang cukup lebar bagi kuda.*
+
+> **Aether** — Aku ingat menanyakan apakah kau pernah mengantar orang Eldoria.
+
+*Jika pertanyaan di P02 dilewati, gunakan “Sejak kapan kau tahu kami berasal dari Eldoria?”*
+
+> **Raven** — Sejak aku melihat cap Eldoria di surat kematian Lilith. Malam itu aku sempat mengepak barang sebelum kalian bangun.
+
+> **Lilith** — Kau tidur di jalan keluar.
+
+> **Raven** — Ya. Aku juga tak mau kalian pergi.
+
+> **Aether** — Lihat aku. Waktu kau menjual peta ini, kau tahu siapa pembelinya?
+
+> **Raven** — Aku tahu. Mereka minta jalur yang muat dilalui kuda. Aku menaikkan harga dua kali lipat.
+
+> **Aether** — Ibu menyuruh pasien yang bisa jalan lewat sana.
 
 > **Raven** — Berapa yang keluar?
 
 > **Aether** — Itu pertanyaan pertama yang seharusnya kau tanyakan lima tahun lalu.
 
-*Raven menuliskan kesaksian. Tampilkan konsekuensi permanen sebelum konfirmasi.*
+*Letakkan kuitansi di meja. Pemain bisa mengajukan kedua pertanyaan dalam urutan bebas, atau meminta Lilith mulai mencatat.*
 
-- **Tetap di sini.** Aether berkata, “Besok kau bacakan itu di depan keluarga mereka. Aku tak akan membelamu.” Raven menjawab, “Kalau suaraku habis, kau teruskan?”
-- **Pergi.** Aether berkata, “Kau punya waktu sampai pagi.” Raven menitipkan uang jalan kepada Lilith. “Kali ini pastikan semua orang bisa menyeberang.”
-- **Bunuh Raven.** Setelah eksekusi, Lilith mengambil kesaksian. “Aku akan membacakan semuanya. Termasuk apa yang kau lakukan malam ini.”
+**Opsional · “Untuk apa uangnya?”**
 
-*Camp berikutnya. Bila Raven tinggal, ia meminta izin duduk. Bila pergi, Elara menemukan uangnya. Bila mati, tak ada musik.*
+> **Raven** — Melunasi kontrakku. Aku bebas selama sembilan hari. Hari kesepuluh aku kembali bekerja untuk mereka.
+
+> **Aether** — Kenapa kembali?
+
+> **Raven** — Mereka menawarkan lebih banyak. Aku ingin punya jawaban yang lebih baik untukmu.
+
+**Opsional · “Pernah terpikir untuk memberitahuku?”**
+
+> **Raven** — Di Velmora. Kau membawakan sup untukku. Aku sudah mulai bilang soal pintu air.
+
+> **Aether** — Kau bilang kuahnya terlalu asin.
+
+> **Raven** — Kau tertawa. Itu pertama kalinya aku mendengarmu tertawa. Aku ingin besok kau masih mau duduk di sebelahku.
+
+### Kesaksian
+
+> **Lilith** — Tulis nama pembeli, jumlah uang, dan siapa saja yang melihat transaksi itu.
+
+> **Raven** — Kalau kutulis semuanya, kau akan…
+
+> **Lilith** — Aku akan membacakannya. Selebihnya aku tak bisa janji.
+
+*Setelah Raven selesai, pemain dapat keluar untuk menemui teman-teman lebih dulu. Raven tetap di ruang timbang.*
+
+**Opsional · Elara di tangga**
+
+> **Elara** — Aku tadi mau bilang dia sudah menyelamatkanku dua kali. Lalu aku ingat kau tak pernah bertanya berapa kali.
+
+> **Aether** — Apa kau ingin dia tinggal?
+
+> **Elara** — Iya. Aku juga ingin bisa bilang itu tanpa takut kau mengira aku tak peduli pada ibumu.
+
+**Opsional · Sylvie di gerbang**
+
+> **Sylvie** — Peta itu ada di tanganmu. Kalau kau ingin tahu siapa lagi yang dibayar, tanyakan sekarang.
+
+> **Aether** — Kau pikir aku akan membunuhnya?
+
+> **Sylvie** — Aku pikir besok kau akan punya pertanyaan lain.
+
+*Pilih saat siap. Tampilkan dampak permanen dan tombol kembali sebelum konfirmasi. Simpan kesaksian tertulis pada semua jalur.*
+
+- **Raven tinggal.** Aether berkata, “Kau sendiri yang akan membacakan ini kepada keluarga mereka. Aku tak akan membelamu.” Raven bertanya, “Kalau suaraku habis, kau teruskan?” Lilith mengambil kertasnya. “Aku bisa. Kau tetap di sana sampai mereka selesai bicara.”
+- **Usir Raven.** Aether berkata, “Pergilah sebelum pagi.” Raven mengembalikan sepuluh keping. “Ongkos keluar kota.” Aether menjawab, “Kau sudah mengantar kami keluar.” Raven meletakkan uang di tangan Lilith. “Kalau begitu bayarkan untuk orang berikutnya.”
+- **Bunuh Raven.** Raven bertanya, “Kau mau aku berdiri?” *Aether tidak menjawab. Setelah eksekusi, Lilith kembali ke meja.* “Aku perlu tinta lagi.” Aether bertanya, “Untuk apa?” Lilith menjawab, “Mencatat apa yang terjadi setelah dia selesai menulis.”
+
+### Lumbung · Satu musim lagi
+
+> **Beelzebub** — Kau kenal nama pada karung itu, Lilith? Tahun lalu dia memberi makan tiga desa. Berapa orang yang kau beri makan hari ini?
+
+> **Bera** — Kalau kau sebegitu bangganya, kenapa namanya kau jahit di sebelah dalam?
+
+*Sesudah duel, Bera membelah sebutir benih. Terdengar tarikan napas.*
+
+> **Bera** — Kalau kita lepaskan mereka sekarang, aku perlu tahu siapa yang bisa mengirim tepung sebelum hujan.
+
+> **Lilith** — Ada orang di Aurum yang bisa kita tanyai.
+
+**Pilih.**
+
+- **Lepaskan jiwa sekarang.** Bera berkata, “Kalian urus tepungnya. Aku akan pinjam panci dari tiap rumah.” *Buka kunjungan kembali ke Nima.*
+- **Satu panen terakhir.** Bera berkata, “Baik. Bantu aku salin semua nama sebelum hilang. Kalau anakku bertanya tahun ini kami makan dari mana, aku ingin bisa menjawabnya.” *Jiwa dilepas otomatis saat P06.*
+
+**Kunjungan opsional ke Aurum.** Jika utang dihapus, Nima berkata, “Ingat anak yang ulang tahun lusa itu? Ibunya punya gerobak. Tunggu, aku panggilkan.” Jika buku disimpan, Nima berkata, “Gudang sitaan penuh gandum. Aku bisa mengurus suratnya kalau kalian bisa menjaga iring-iringannya.”
+
+### Camp · Porsi
+
+*Putar hanya satu pembuka.*
+
+- **Bertahan.** Raven bertanya dari luar lingkaran api, “Boleh duduk?” Lilith menggeser tasnya. “Di situ. Aku belum sanggup mendengar lelucon malam ini.”
+- **Diasingkan.** Elara menghitung uang di kantong Lilith. “Masih hangat. Dia belum jauh, ya?” Lilith menutup kantong itu. “Jangan susul dia.”
+- **Mati.** *Elara mengangkat satu mangkuk yang tak terpakai. Lilith masih menulis. Biarkan suara pena terdengar tanpa musik.*
 
 > **Elara** — Aku harus masak untuk berapa orang?
 
-> **Lilith** — Masak saja seperti kemarin. Kalau ada sisa, kita bawa besok.
+> **Aether** — Masak saja seperti kemarin. Kalau ada sisa, kita bawa besok.
 
-## P06 · Pintu air
+*Pemain membuka bungkusan sitaan. Di dalamnya ada kunci rumah Aether dan tanda terima atas nama Kaiden.*
+
+## P06
+
+### Karnhold · Satu anak yang terlalu kecil
+
+*Saat duel, bungkusan sitaan jatuh dari tas Aether. Jo mengenali kunci yang terselip di dalamnya, mengambilnya dan membuka pintu air. Bunyi gerendel menghentikan duel.*
 
 > **Aether** — Kau bisa berdiri di sebelah ayahku.
 
@@ -146,85 +594,375 @@ Draf adegan utama dan percakapan camp. Setiap baris kutipan masuk satu giliran b
 
 > **Jo** — Karena aku terlalu kecil untuk lari sendiri.
 
-*Jo membuka pintu. Kaiden menunggu Aether menurunkan senjata.*
+*Jo mencoba mencabut kunci yang tersangkut.*
 
-> **Kaiden** — Ayahmu bilang, kalau kami terpisah, bawa mereka ke rumah. Aku tak pernah berani memeriksa apa rumah itu masih ada.
+> **Aether** — Angkat sedikit gagangnya. Gigi ketiganya bengkok.
 
-*Sesudah duel dengan Sataniel.*
+> **Jo** — Aku tahu. Biasanya harus kugoyang dua kali.
+
+> **Aether** — Sudah berapa lama kau memakai kunci itu?
+
+> **Jo** — Lima tahun. Sampai mereka menyitanya waktu kami lewat Vorath. Bagaimana kau bisa tahu bagian mana yang bengkok?
+
+> **Aether** — Adikku pernah memakainya untuk membuka kaleng.
+
+> **Kaiden** — Ayahmu bilang kalau kami terpisah, bawa anak-anak ke rumah. Aku tak pernah berani memeriksa apa rumah itu masih ada.
+
+**Pilih.**
+
+- **“Kenapa tak pernah mencariku?”** Kaiden menjawab, “Aku mencarimu di daftar korban. Setelah itu aku berhenti. Seharusnya aku mencari di tempat lain juga.”
+- **“Berapa anak yang kau bawa?”** Kaiden mulai menghitung. Jo memotong, “Sebut nama kami saja. Kalau cuma angka, dia tak akan ingat besok.”
+
+*Kaiden bergabung. Jo membawa dua berita dari garis depan.*
+
+### Dua pasukan
+
+> **Jo** — Aku mengantar surat ke dua kubu. Minggu lalu ada dua prajurit menitipkan pesan untuk ibu yang sama.
+
+> **Lilith** — Kalau mereka melihat bukti silsilah ini sebelum aba-aba serang, kita punya kesempatan menghentikan mereka.
+
+> **Kaiden** — Sataniel sedang membakar daftar korban. Kalau kau pergi sekarang, kau masih bisa merebutnya.
+
+**Pilih.**
+
+- **Sebarkan bukti.** Jo berkata, “Aku ambil jalur kiri. Kalau ada yang mengangkat busur, bacakan nama ibunya keras-keras.” *Dua pasukan berhenti. Daftar terbakar.*
+- **Kejar Sataniel.** Kaiden berkata, “Aku ke rumah sakit. Kalau kau kembali dengan daftar itu, kita cocokkan nama mereka satu-satu.” *Daftar selamat. Korban memenuhi rumah sakit.*
+
+### Sebelas menit
 
 > **Sataniel** — Ayahmu bertahan sebelas menit. Kau mau tahu apa yang dia katakan sebelum mati?
 
-> **Aether** — Tidak. Aku mau dengar dari orang-orang yang sempat hidup karena sebelas menit itu.
+**Pilih.**
 
-*Camp, hanya jika Raven tinggal.*
+- **“Ya.”** Sataniel tertawa. “Kalau begitu, turunkan pedangmu.” *Aether mengenali syarat yang sama dari hutan.* “Aku sudah pernah membayar semahal itu untuk satu janji.”
+- **“Aku mau dengar dari mereka yang sempat hidup karena sebelas menit itu.”** Sataniel menjawab, “Kau pikir mereka ada di sini untuk mendengar dia memanggilmu?”
 
-> **Raven** — Aku yang menjual petanya.
+*Sesudah kemenangan, beri kendali untuk berjalan kembali ke pintu air. Kaiden menunggu.*
 
-> **Kaiden** — Aku tahu. Jo mau bertemu denganmu besok.
+> **Aether** — Dulu kalau aku tak bisa tidur, kubayangkan apa yang akan kulakukan setelah dia mati.
 
-> **Raven** — Kau ikut?
+> **Kaiden** — Apa rencanamu?
 
-> **Kaiden** — Kalau Jo minta.
+> **Aether** — Selalu tertidur sebelum sampai bagian itu.
 
-## P07 · Sepuluh detik
+*Pemain bisa duduk di sebelah Kaiden.*
 
-> **Lucifer dalam ingatan** — Letakkan pedangmu. Adikmu akan tetap hidup.
+> **Aether** — Mulai dari anak pertama yang kau gendong. Siapa namanya?
+
+### Camp · Hak Jo
+
+*Jika Raven tinggal, ia hadir bersama Jo. Jika tidak, Lilith membawa naskah. Jangan munculkan Raven pada dua jalur itu.*
+
+> **Jo** — Aku mau bagian tentang pintu air dibaca dua kali. Yang pertama supaya aku tahu apa yang terjadi. Yang kedua supaya aku bisa mencatatnya.
+
+- **Raven hadir.** Raven bertanya, “Sesudahnya boleh aku minta maaf?” Jo menjawab, “Boleh. Aku belum tahu apa aku mau menjawab.” *Raven membaca sendiri.*
+- **Raven pergi.** Lilith berkata, “Dia meninggalkan uang untuk penyeberangan. Kau yang putuskan mau diapakan.” Jo menjawab, “Bacakan dulu.”
+- **Raven mati.** Lilith berkata, “Ada tambahan di akhir, tulisanku sendiri.” Jo memandang Aether. “Kau akan tinggal sampai selesai, kan?”
+
+*Sesudah pembacaan kedua, buka kesaksian Saksi.*
+
+> **Jo** — Sekarang aku ingin menambahkan nama orang yang menggendongku. Aku tak mau suatu hari orang membaca ini dan mengira tak seorang pun keluar.
+
+## P07
+
+### Somnia · Orang yang mengikat simpul
+
+*Di bawah pohon mimpi, Azrael memperbaiki tali lonceng. Aether dapat memeriksa simpulnya sebelum mendekat.*
+
+> **Aether** — Di penjara kau meninggalkan kunci. Di gudang kau menahan gerbang. Kali ini apa yang akan kau buka?
+
+> **Azrael** — Sepuluh detik yang tak bisa kau ingat.
+
+> **Lilith** — Sebelum itu, sebutkan namamu. Aku lelah berterima kasih kepada orang asing.
+
+> **Azrael** — Azrael. Dulu aku memilih keluarga yang akan didatangi Lucifer. Nama keluargamu ada di halaman terakhir yang kutandatangani.
+
+> **Aether** — Apa yang tertulis di sebelah namaku?
+
+> **Azrael** — “Akan menyerah jika adiknya diancam.”
+
+> **Aether** — Kau bahkan tak perlu bertemu denganku untuk tahu itu.
+
+**Opsional · “Kapan kau berubah pikiran?”**
+
+> **Azrael** — Waktu dia menyuruhku mencari keluarga berikutnya. Aku masih bisa mendengar adikmu menghitung. Aku membuang daftar itu dan kembali ke hutan.
+
+> **Aether** — Kau menemukannya?
+
+> **Azrael** — Aku menemukanmu sedang menggenggam tangan yang sudah tak ada di sana.
+
+### Sepuluh detik
+
+*Pemain memasuki ingatan. Beri kendali untuk berjalan mendekati Aria. Tidak ada syarat menekan tombol pada waktu tertentu.*
+
+> **Lucifer** — Letakkan pedangmu. Bersumpahlah kau tak akan mengangkatnya melawan langit. Adikmu akan tetap hidup.
+
+> **Aether muda** — Aku bersumpah. Sekarang biarkan kami pergi.
+
+> **Lucifer** — Aria, kau ingin kakakmu selamat?
 
 > **Aria** — Kak, tutup mata. Kita main seperti biasa.
 
-> **Aether muda** — Aria, jangan lepas tanganku.
+> **Aether muda** — Jangan lepas tanganku.
 
 > **Aria** — Sepuluh. Sembilan. Delapan…
 
-*Suara lain ikut menghitung. Setelah satu, jangan langsung pindah adegan.*
+*Pada tujuh, suara kedua ikut menghitung. Saat pemain melanjutkan dari satu, suara-suara tetap terdengar.*
 
-> **Aria** — Yang sudah ingat nama sendiri, bantu teman di sebelahnya.
+> **Aria** — Yang sudah ingat nama sendiri, bantu teman di sebelahnya. Kalau lupa lagi, kita ulang dari sepuluh.
 
-> **Azrael** — Dulu aku yang membacakan nama mereka untuk dibawa pergi.
+> **Suara anak** — Kalau kakakmu lupa namanya?
 
-> **Lilith** — Besok kau bacakan lagi. Di depan keluarga mereka.
+> **Aria** — Nanti kupanggil dia Aeth. Kalau dia marah, berarti dia masih ingat.
 
-### Camp terakhir
+*Ingatan berakhir. Elara menunggu sampai Aether sendiri memulai percakapan.*
 
-*Ulangi percakapan panci dari P00. Jika Raven tinggal, sisipkan dua baris pertama.*
+> **Aether** — Dia takut gelap. Dulu aku harus duduk di luar kamarnya sampai dia tertidur.
+
+> **Elara** — Kau mau tahu berapa banyak suara yang kudengar tadi?
+
+> **Aether** — Banyak?
+
+> **Elara** — Sampai aku tak bisa membedakan yang mana suaranya. Ada banyak orang duduk di luar pintunya sekarang.
+
+### Pohon mimpi
+
+> **Belphegor** — Kau pernah duduk di meja yang sudah lama kosong, Aether. Berapa lama kau tinggal setelah tahu?
+
+> **Aether** — Cukup lama untuk mengerti kenapa mereka ingin tinggal.
+
+> **Ivo** — Kalau kau bunyikan semua lonceng, aku butuh ranjang kosong dan air. Ada yang sudah tidur begitu lama sampai lupa cara menelan.
+
+> **Lilith** — Kalau kita menunggu?
+
+> **Ivo** — Aku tetap di sini. Aku sudah berjanji akan menjadi orang pertama yang mereka lihat.
+
+*Setelah Belphegor tumbang, pilih.*
+
+- **Bangunkan kota.** Ivo memanggil dari klinik, “Tolong bicara satu-satu. Ada yang baru mendengar suara manusia setelah puluhan tahun.”
+- **Tunggu tiap pemimpi siap.** Ivo menyerahkan tali terkecil kepada Aether. “Kalau yang ini bergerak, panggil aku. Dia biasanya bangun sebentar untuk bertanya hari apa.”
+
+### Opsional · Pengakuan di hadapan warga
+
+> **Azrael** — Kalau aku berhenti di tengah, jangan teruskan untukku.
+
+> **Lilith** — Aku akan menunggu. Mereka juga sudah menunggu lama sekali.
+
+> **Azrael** — Namaku Azrael. Aku tahu mengapa keluarga kalian dipilih. Sebagian dari kalian pernah menerima surat belasungkawa yang kutulis sendiri.
+
+*Jika didampingi sampai selesai, buka Tanggung jawab. Azrael bergabung setelah menyerahkan kesaksian, termasuk bila pemain melewatkan pendampingan.*
+
+### Camp terakhir · Giliran jaga
+
+*Gunakan sudut yang sama dengan camp P00. Jika Raven bertahan, mainkan dua baris ini.*
 
 > **Raven** — Kaiden, ini sup atau air cucian zirah?
 
 > **Kaiden** — Kau sudah tambah tiga kali.
 
+*Jika Raven pergi atau mati, ganti dengan dua baris berikut.*
+
+> **Sylvie** — Aku baru sadar aturan kartu yang dia ajarkan membuat kita semua kalah.
+
+> **Kaiden** — Besok ajari aku. Aku ingin tahu cara dia melakukannya.
+
+*Aether mengangkat panci.*
+
 > **Aether** — Kebanyakan lagi.
 
 > **Elara** — Bagus. Aku belum makan.
 
-> **Lilith** — Kau tidur dulu. Aku tahu ketukan terakhirnya.
+> **Lilith** — Aku ambil giliran pertama. Kalau ada sesuatu, kuketuk tiga pendek, dua panjang.
 
-*Jika Aether memilih menitipkan jaga, buka kesaksian **Percaya**.*
+**Pilih.**
+
+- **Titipkan jaga.** Aether bertanya, “Ketukan terakhir?” Lilith menjawab, “Dari dalam. Kau boleh membalas besok pagi.” *Buka Percaya.*
+- **Tetap berjaga.** Lilith berkata, “Kalau begitu geser sedikit. Aku juga belum mengantuk.” *Pemain bisa menyerahkan giliran lewat percakapan ulang sebelum berangkat.*
+
+*Saat pemain memilih istirahat, Aether menyentuh lempeng nama.*
 
 > **Aether** — Aria… sepertinya aku punya keluarga lagi.
 
-## P08 · Perjanjian kedua
+## P08
 
-> **Lucifer** — Kali ini akan kubacakan syaratnya pelan-pelan. Rumahmu. Ayah dan ibumu. Adikmu. Setiap orang yang mati di Eldoria. Sebagai gantinya, mereka yang datang bersamamu.
+### Elysium · Delapan belas halaman
 
-> **Aether** — Waktu itu kau tahu aku akan meletakkan pedang.
+*Di arsip, pemain boleh membaca catatan percobaan sebelumnya. Di halaman terakhir ada ruang kosong untuk tanda tangan Aether.*
 
-> **Lucifer** — Tentu saja. Kau kakak yang baik.
+> **Aether** — Di sini tertulis “gagal” delapan belas kali. Apa yang mereka lakukan?
+
+> **Azrael** — Ada yang menolak membuka pintu. Ada yang membukanya lalu tak mau mengambil keputusan untuk orang lain.
+
+> **Aether** — Kalau begitu kenapa dia yakin aku akan melakukannya?
+
+> **Lucifer** — Karena aku tahu apa yang akan kau pilih kalau hanya punya satu detik.
+
+*Lucifer memutar suara Aether muda yang bersumpah di hutan. Pemain bisa menghentikan rekaman sendiri.*
+
+> **Aether** — Lima tahun kau membiarkan dia di sana. Berapa kali dia memanggilku?
+
+> **Lucifer** — Pada tahun pertama, hampir setiap malam. Pada tahun kedua dia mulai mengurus anak-anak lain. Kupikir kau akan bangga.
+
+> **Aether** — Jangan bicara seolah kau ikut membesarkannya.
+
+**Opsional · “Kenapa harus tanganku yang memutar kunci?”**
+
+> **Lucifer** — Ketujuh saudaraku menyegel jalan ini dari luar. Sumpahmu memberi segel itu seorang penjaga dari dalam. Ketika kau memilih melanggar sumpah, kedua sisinya bergerak bersama.
+
+> **Aether** — Jadi kau perlu aku cukup marah untuk sampai ke sini.
+
+> **Lucifer** — Dan masih cukup menyayangi seseorang untuk bersedia menawar.
+
+**Opsional · “Apa yang terjadi setelah aku memilih?”**
+
+> **Lucifer** — Pilihanmu akan menjadi hukum. Sekali saja manusia menentukan apa yang tidak boleh hilang lagi. Sesudah itu tak seorang pun perlu memilih siapa yang layak diselamatkan.
+
+> **Lilith** — Termasuk orang yang tak setuju dengan pilihan kami?
+
+> **Lucifer** — Terutama mereka. Dari sanalah perang berikutnya selalu dimulai.
+
+### Perjanjian kedua
+
+> **Lucifer** — Kali ini kubacakan syaratnya pelan-pelan. Rumahmu. Ayah dan ibumu. Adikmu. Setiap orang yang mati di Eldoria.
+
+> **Aether** — Sebagai gantinya?
+
+> **Lucifer** — Semua yang datang bersamamu. Termasuk mereka yang menunggu di belakang pintu.
+
+*Pemain bisa menatap rombongan sebelum menjawab. Tampilkan hanya tokoh yang hadir.*
+
+> **Kaiden** — Kalau kau ingin tahu apa yang akan dipilih ayahmu, aku tak tahu. Dia cuma menitipkan kunci.
+
+> **Elara** — Aku takut, Aeth. Aku ingin pulang.
+
+> **Sylvie** — Tanya Aria. Belum ada yang bertanya apa yang dia mau.
+
+*Jika Raven bertahan.*
+
+> **Raven** — Dulu aku menetapkan harga untuk nyawa orang lain. Tolong jangan minta aku menghitung lagi.
+
+*Lanjut bersama.*
 
 > **Aether** — Lima tahun aku berlatih supaya kalau bertemu kau lagi, tanganku tak akan gemetar.
 
 > **Lucifer** — Dan?
 
-> **Aether** — Masih gemetar. Tapi sekarang aku bisa minta tolong. Lilith?
+> **Aether** — Masih gemetar. Lilith, bisa bantu aku?
 
-> **Lilith** — Sudah kubuka.
+*Dari balik pintu terdengar tiga ketukan pendek, dua panjang. Aether membalas satu kali.*
 
-> **Aria** — Kak, aku butuh sepuluh hitungan. Kali ini kau yang jaga pintu.
+> **Lilith** — Bagian kita sudah terbuka. Sekarang dengarkan.
 
-*Mulai fase pertahanan. Pilihan akhir muncul setelah Lucifer kalah.*
+> **Aria** — Kak, jangan buka pintunya lebar-lebar dulu. Ada anak kecil di belakangnya.
 
-## P09 · Baris penutup alternatif
+> **Aether** — Ri?
 
-- **Rumah yang Terbuka** — Jo bertanya, “Kalau pintunya tak pernah dikunci, untuk apa kuncinya?” Aether menjawab, “Supaya orang yang pergi tahu dia boleh pulang.”
-- **Malam yang Diulang** — Ibu bertanya, “Kita kedatangan tamu?” Aether menatap kursi kosong. “Seharusnya begitu.”
-- **Penjaga Ambang** — Aria bertanya, “Malam ini cerita siapa?” Aether menjawab, “Seorang pencuri yang tak pernah menarik ongkos dari orang mati.”
-- **Hitungan Kesebelas** — Aria berkata, “Sebelas.” Aether memprotes, “Permainannya selesai di sepuluh.” Aria menjawab, “Aku tahu. Yang ini buat kita.”
+> **Aria** — Aku sudah buka sel mereka. Aku perlu sepuluh hitungan untuk membawa semuanya lewat. Kali ini kau yang jaga pintu.
+
+*Masuk pertarungan. Saat perintah palsu muncul, gunakan sandi dari P01. Dialog berikut dipicu antar fase saat kendali tempur dijeda. Jika mengulang checkpoint, jangan paksa pemain mendengar ulang.*
+
+> **Lucifer** — Kau percaya anak sekecil itu bisa membawa mereka semua keluar?
+
+> **Aether** — Dia sudah melakukannya selama lima tahun. Aku baru dapat giliran.
+
+*Setelah pertahanan berhasil dan segel takhta pecah, suara Aria kembali.*
+
+> **Aria** — Semuanya sudah lewat.
+
+> **Aether** — Kau ikut?
+
+> **Aria** — Aku masih pegang pintunya. Kalau kulepas sekarang, pintunya menutup dari dua sisi.
+
+*Pemain bisa bertanya sebelum menentukan akhir. Selalu tampilkan akibat setiap tindakan dan konfirmasi terpisah.*
+
+**Opsional · “Kalau kuhancurkan takhta?”**
+
+> **Aria** — Aku pergi bersama mereka. Kali ini aku sempat pamit.
+
+**Opsional · “Kalau aku menggantikanmu?”**
+
+> **Aria** — Kita masih bisa bicara tiap malam. Tapi nanti kalau mereka mengetuk dari luar, kau tak bisa ikut pulang.
+
+**Hanya jika lima kesaksian lengkap · “Berapa orang yang diperlukan untuk menjaga pintu?”**
+
+> **Elara** — Aku bisa mendengar kapan mereka memanggil.
+
+> **Sylvie** — Aku punya catatan nama mereka.
+
+> **Kaiden** — Jo dan para penyintas bisa memastikan siapa yang sudah lewat.
+
+> **Azrael** — Aku tahu cara membuka segel dari dalam. Aku bersedia mengambil giliran pertama.
+
+> **Lilith** — Dan kita sudah latihan ganti jaga, ingat?
+
+> **Aria** — Kak… kalau besok aku juga mau tidur, boleh?
+
+## P09
+
+### Rumah yang Terbuka · Hancurkan takhta
+
+> **Aether** — Kalau kubilang aku belum siap?
+
+> **Aria** — Aku juga belum. Kita tunggu sebentar saja.
+
+*Pemain bebas menunggu. Tindakan terakhir bertuliskan “Genggam tangannya sampai ia pergi”.*
+
+> **Aria** — Kali ini aku yang memejamkan mata. Kau boleh berhenti menghitung kapan saja.
+
+*Di rumah singgah, Jo menggantung kunci di samping pintu.*
+
+> **Jo** — Kalau pintunya tak pernah dikunci, untuk apa kuncinya?
+
+> **Aether** — Supaya orang yang pergi tahu dia boleh pulang.
+
+### Malam yang Diulang · Terima pertukaran
+
+*Di Eldoria, Aether mengatur satu tempat tambahan untuk setiap anggota yang ikut ke Elysium. Termasuk cadangan. Jangan hitung Raven jika pergi atau mati.*
+
+> **Ibu** — Kita kedatangan tamu?
+
+> **Aether** — Seharusnya begitu.
+
+> **Aria** — Siapa namanya? Biar kutulis di kertas, nanti kutaruh di piring masing-masing.
+
+*Pemain berinteraksi dengan satu piring. Daftar nama kosong.*
+
+> **Aether** — Yang ini suka sekali mengeluh soal masakan.
+
+*Jika Raven tidak hadir saat pertukaran, ganti dengan “Yang ini tahu ketukan terakhirnya.”*
+
+> **Aria** — Namanya, Kak?
+
+> **Aether** — Boleh kau duduk di sini sebentar? Tadi aku hampir ingat.
+
+### Penjaga Ambang · Ambil alih segel
+
+*Bertahun-tahun kemudian, terdengar tiga ketukan pendek dan dua panjang. Aether membalas dari dalam.*
+
+> **Aria** — Malam ini cerita siapa?
+
+> **Aether** — Seorang pencuri yang tak pernah menarik ongkos dari orang mati.
+
+> **Aria** — Yang ini pernah kau ceritakan. Waktu itu kau berhenti di bagian dia membuka tali sepatu.
+
+> **Aether** — Aku tahu. Malam ini akan kuceritakan sampai selesai.
+
+### Hitungan Kesebelas · Bagi tugas menjaga ambang
+
+*Aria kembali sebagai manusia fana. Di bekas rumah mereka, Aether menyentuh dua nama pada lempeng. Aria menunggu sampai ia selesai membacanya.*
+
+> **Aether** — Aku berharap Ayah dan Ibu…
+
+> **Aria** — Aku juga.
+
+*Aria menyerahkan kunci rumah. Pemain bisa mencoba kunci itu pada pintu yang tersisa.*
+
+> **Aether** — Maaf aku terlambat.
+
+> **Aria** — Sebelas.
+
+> **Aether** — Permainannya selesai di sepuluh.
+
+> **Aria** — Aku tahu. Yang ini buat kita.
+
+*Setelah tiap penutup, tampilkan dampak keputusan tujuh wilayah sesuai catatan permainan. Biarkan pemain melanjutkan sendiri dari adegan pribadi ke epilog wilayah.*
