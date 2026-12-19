@@ -10,6 +10,7 @@ Lima tahun setelah delapan malaikat menghancurkan Eldoria, Aether memburu tujuh 
 | [ENSIKLOPEDIA_KARAKTER.md](ENSIKLOPEDIA_KARAKTER.md) | 27 profil, hubungan dengan Aether, fungsi dan lokasi per bab |
 | [DIALOG.md](DIALOG.md) | Contoh naskah adegan utama, percakapan camp dan respons bercabang |
 | [MEKANIK.md](MEKANIK.md) | Aturan party, boss, pilihan wilayah, kesaksian dan penyimpanan |
+| [SKILLS.md](SKILLS.md) | Panduan Codex, lima skill lokal dan referensi visual |
 | [UI_PIXEL.md](UI_PIXEL.md) | Panel dialog, kontrol, adegan dan batas implementasi |
 | [SEL_TUJUH.html](SEL_TUJUH.html) | Demo interaktif pertemuan Aether dan Lilith di P01 |
 
