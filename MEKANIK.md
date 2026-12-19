@@ -2,15 +2,25 @@
 
 [Indeks](INDEKS.md) · [Cerita](CERITA.md) · [Dialog](DIALOG.md)
 
-Usulan untuk prototipe single-player offline. Angka awal bisa diubah setelah uji main. Semua interaksi cukup memakai sprite generik, teks, suara opsional, penanda ruang, dan perubahan status.
+[UI dialog dan adegan pixel](UI_PIXEL.md) · [Demo sel tujuh](SEL_TUJUH.html)
+
+Draf 03. Usulan untuk prototipe single-player offline. Angka awal bisa diubah setelah uji main. Semua interaksi cukup memakai sprite generik, teks, suara opsional, penanda ruang, dan perubahan status.
 
 ## Satu sesi permainan
 
 1. Masuk wilayah, temui dua pihak yang terkena dampak keputusan, catat permintaan mereka di jurnal.
 2. Jelajahi jalur utama dan satu rute opsional. Misi penduduk memberi jalan pintas, saksi atau bantuan saat boss.
-3. Pilih tindakan. Tampilkan risiko yang sudah diketahui dan simpan otomatis sebelum keputusan permanen.
+3. Ikuti urutan bab di bawah. Tampilkan risiko yang diketahui dan simpan otomatis sebelum keputusan permanen.
 4. Kalahkan penguasa. Kunci masuk inventaris cerita otomatis. Aether tidak menyerap kekuatan malaikat.
 5. Kembali ke permukiman untuk melihat akibatnya. Beristirahat di camp, atur tim, dengarkan percakapan, lalu lanjut. Jalur utama berurutan, wilayah lama dapat dikunjungi kembali sampai konfirmasi masuk Elysium.
+
+### Urutan pemicu yang harus dijaga
+
+- P01 evakuasi → Lilith bergabung → Seraphiel → arsip. Gunakan tiga peti persediaan berisi 8, 7 dan 8 pasang sepatu. Tampilkan kemajuan melalui jumlah pasang. Evakuasi berlangsung per kelompok di pintu aman sehingga 23 NPC tidak membutuhkan pencarian jalan bersamaan.
+- P02 Mammon → pilih arsip → Raven bergabung. P03 meja makan → petunjuk pintu → Asmodea → pilih nasib penonton → Elara bergabung.
+- P04 duel Leviathan → pilihan ingatan → evakuasi → Sylvie bergabung. Penyelesaian buku nama bisa menyusul saat kunjungan kembali.
+- P05 pengakuan dan keputusan Raven → Beelzebub → keputusan panen. P06 duel pembuka → Kaiden bergabung → pilih sasaran → Sataniel → pembacaan kesaksian.
+- P07 ingatan → Belphegor → pilihan pemimpi → serahkan kesaksian → Azrael bergabung → camp terakhir. Mendampingi pengakuan publik tetap bisa dilakukan sampai konfirmasi gerbang. P08 simpan daftar rombongan → tiga fase → keputusan takhta → P09.
 
 ## Pertarungan dan tim
 
@@ -45,7 +55,20 @@ Sekutu tumbang dapat ditolong dengan interaksi singkat. Kekalahan Aether mengula
 | P07 Belphegor | Bergantian bangunkan sekutu dan bunyikan lonceng sebelum semua tertidur. | Jam pasir |
 | P08 Lucifer | Putus perintah palsu, pertahankan pintu, lalu pecahkan segel takhta. | Keputusan akhir |
 
-**Fase Lucifer.** Pertama, perintah palsu mengulang janji di hutan. Gunakan sandi Lilith untuk mengenali tiga perintah asli dari ruang tahanan. Kedua, lindungi pintu selama sepuluh gelombang singkat. Setiap keberhasilan membebaskan satu kelompok jiwa. Bila pintu jebol, ulangi dari fase kedua. Terakhir, Lucifer meniru dua teknik penguasa terdahulu secara bergantian. Setelah dua serangan balik berhasil, Aria membuka segel. Serangan terakhir menonaktifkan takhta sementara dan membuka pilihan P09.
+**Fase Lucifer.** Pertama, perintah palsu mengulang janji di hutan. Gunakan sandi Lilith untuk mengenali tiga perintah asli dari ruang tahanan. Kedua, lindungi pintu selama sepuluh gelombang singkat. Setiap keberhasilan membebaskan satu kelompok jiwa. Bila pintu jebol, gunakan checkpoint rangkaian terakhir. Terakhir, Lucifer meniru dua teknik penguasa terdahulu secara bergantian. Setelah dua serangan balik berhasil, Aria membuka segel. Serangan terakhir menonaktifkan takhta sementara dan membuka pilihan P09.
+
+### Aturan arena untuk sprite bebas
+
+Gunakan titik pijak untuk tabrakan. Serangan terbaca melalui bentuk di tanah, kilatan singkat yang bisa dinonaktifkan, dan label teknik. Satu animasi serang dapat dipakai ulang. Uji awal dengan durasi peringatan 0,9 detik untuk pukulan berat, lalu sesuaikan setelah uji main. Hindari menaruh informasi penting hanya pada warna atau suara.
+
+Kedua sekutu aktif mengikuti titik di belakang pemain dan tidak menghalangi pintu. Bila tersangkut, pindahkan ke petak aman setelah keluar dari pandangan. Dalam arena, sekutu tidak mengaktifkan pelat, membayar utang Mammon atau mengubah sasaran pantulan secara otomatis. Pemain selalu dapat menyelesaikan mekanik wajib tanpa susunan tim tertentu.
+
+- **Seraphiel dan Mammon.** Tandai jalur sinar sebelum terkunci dan tampilkan garis rantai ke mesin kas. Sediakan cara mengarahkan dengan posisi tubuh tanpa membidik satu piksel.
+- **Asmodea.** Tampilkan petunjuk wajib sebelum duel. Pola bisa dibaca ulang di arena tanpa mengulang makan malam. Memilih pintu salah mengulang pola, tanpa mengubah nasib Sera.
+- **Leviathan.** Salinan membaca gerak Aether saja. Jika Aether diam selama satu detik, tandai pijakan asli selama dua detik. Sylvie belum menjadi anggota saat ini.
+- **Beelzebub dan Sataniel.** Katup pertama tetap terkunci ketika pemain menuju katup kedua. Sediakan pilihan elak ke samping untuk memancing senjata Sataniel tersangkut bila pemain kesulitan menangkis.
+- **Belphegor.** Lonceng di tengah dapat dijangkau sendiri. Jika tidak membawa sekutu, hilangkan langkah membangunkan sekutu. Azrael baru tersedia setelah pertarungan.
+- **Lucifer.** Kelompokkan sepuluh hitungan dalam tiga rangkaian (1–3, 4–6, 7–10). Simpan checkpoint di awal setiap rangkaian. Bila pintu jebol, ulangi rangkaian yang gagal. Bekukan penghitung saat dialog. Fase akhir boleh memakai kembali serbuan Sataniel dan sorot Seraphiel dengan prasasti arena. Perintah sandi muncul sebagai label pendek/panjang dan bunyi, tanpa tes ketepatan ketukan.
 
 ## Konsekuensi wilayah
 
@@ -63,7 +86,7 @@ Contoh hubungan antarbab. Jika P05 melepaskan jiwa segera, pemain bisa meminta b
 
 ## Hubungan, camp dan memori keputusan
 
-Percakapan pertama setiap bab muncul otomatis saat istirahat. Adegan pribadi ditandai di jurnal dan bisa diulang sampai selesai. Camp bertambah ramai sesuai anggota yang hadir. Setiap hubungan berkembang lewat peristiwa yang diingat kedua pihak. Mengulang obrolan tidak memberi poin.
+Percakapan camp pertama yang tersedia pada tiap bab muncul saat istirahat. Adegan utama tetap dipicu di lokasi cerita. Adegan pribadi ditandai di jurnal dan bisa diulang sampai selesai. Camp bertambah ramai sesuai anggota yang hadir. Setiap hubungan berkembang lewat peristiwa yang diingat kedua pihak. Mengulang obrolan tidak memberi poin.
 
 - **Lilith dan Aether** mengingat sandi masa kecil. Titipkan giliran jaga terakhir di P07 untuk memperoleh **Percaya**.
 - **Elara dan Aria** berbicara atas izin Aether sejak P03. Dengarkan sampai selesai untuk memperoleh **Suara**.
