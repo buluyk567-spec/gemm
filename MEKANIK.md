@@ -59,7 +59,7 @@ Sekutu tumbang dapat ditolong dengan interaksi singkat. Kekalahan Aether mengula
 
 ### Aturan arena untuk sprite bebas
 
-Gunakan titik pijak untuk tabrakan. Serangan terbaca melalui bentuk di tanah, kilatan singkat yang bisa dinonaktifkan, dan label teknik. Satu animasi serang dapat dipakai ulang. Uji awal dengan durasi peringatan 0,9 detik untuk pukulan berat, lalu sesuaikan setelah uji main. Hindari menaruh informasi penting hanya pada warna atau suara.
+Hitung tabrakan dan jangkauan di koordinat dunia. Perubahan kamera tidak mengubah hitbox, arah hadap dunia, atau jumlah musuh. Lihat [aturan kamera](UI_PIXEL.md#kamera-per-konteks). Serangan terbaca melalui bentuk di tanah, kilatan singkat yang bisa dinonaktifkan, dan label teknik. Satu animasi serang dapat dipakai ulang. Uji awal dengan durasi peringatan 0,9 detik untuk pukulan berat, lalu sesuaikan setelah uji main. Hindari menaruh informasi penting hanya pada warna atau suara.
 
 Kedua sekutu aktif mengikuti titik di belakang pemain dan tidak menghalangi pintu. Bila tersangkut, pindahkan ke petak aman setelah keluar dari pandangan. Dalam arena, sekutu tidak mengaktifkan pelat, membayar utang Mammon atau mengubah sasaran pantulan secara otomatis. Pemain selalu dapat menyelesaikan mekanik wajib tanpa susunan tim tertentu.
 

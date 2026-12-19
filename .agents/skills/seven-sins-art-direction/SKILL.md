@@ -8,8 +8,8 @@ description: "Pilih arah visual Seven Sins, bandingkan gaya paket pixel art, per
 Baca UI_PIXEL.md dan satu bagian CERITA.md sesuai bab. Gunakan paket yang benar-benar ditemukan. Untuk audit awal tanpa aset, nyatakan standar sementara dan tandai bukti yang belum ada.
 
 1. Kelompokkan paket menurut perspektif, resolusi logis dan gaya bayangan. Pisahkan ukuran kanvas dari tinggi badan yang tampak. Bandingkan satu tokoh, pintu, peti, pohon dan ubin jalan pada pembesaran yang sama.
-2. Uji rancangan awal 320 × 180, tile 16 px dan kamera tiga perempat. Pertahankan ukuran pixel bulat dan filter nearest-neighbor. Bandingkan kandidat lain jika arah jalan, animasi atau lebar pintu tidak cocok. Laporkan konsekuensi untuk navigasi, formasi dan biaya penyesuaian sebelum mengganti perspektif.
-3. Pilih satu kelompok acuan. Nilai keterbacaan Aether di depan batu gelap, area terang dan efek sihir. Cek siluet saat bergerak dan diam. Warna aksen menuntun mata ke objek interaktif. Hindari menutupi bahaya dengan dekorasi atau kabut.
+2. Kamera fleksibel. Side view (dari samping), third person (mengikuti karakter dari belakang atau bahu) dan top-down (dari atas) setara dan boleh dikombinasikan. Jangan tetapkan satu perspektif wajib untuk seluruh game atau mengunci mode berdasarkan jenis adegan. Tidak ada keharusan menyediakan ketiganya di setiap lokasi. Uji skala pixel, arah gerak, formasi dan keterbacaan pada sampel yang tersedia per mode.
+3. Pilih kelompok acuan per tampilan. Nilai keterbacaan Aether di depan batu gelap, area terang dan efek sihir. Cek siluet saat bergerak dan diam. Warna aksen menuntun mata ke objek interaktif. Hindari menutupi bahaya dengan dekorasi atau kabut.
 4. Ambil tiga sampel dari aset yang tersedia. Reruntuhan menguji jalur dan skala, camp menguji keramaian, sel tujuh menguji kontras pembicara dan panel. Jika bahan kurang, sebutkan area yang belum bisa diuji.
 5. Untuk tugas penetapan standar, catat hasil di ART_DIRECTION.md dengan jalur berkas acuan, rasio karakter terhadap ubin, warna terukur, pengecualian dan alasan. Bedakan usulan dari keputusan yang telah disetujui.
 

@@ -14,6 +14,8 @@ Identifikasi implementasi yang benar-benar dapat dijalankan. SEL_TUJUH.html hany
 5. Ukur frame time saat bergerak dan bertarung, bukan dari layar dialog diam. Untuk target 30 FPS, periksa lonjakan di atas sekitar 33,3 ms. Nyatakan perangkat uji sebenarnya. Jika perangkat target tidak tersedia, tandai performa target belum terverifikasi.
 6. Laporkan langkah reproduksi, harapan, hasil aktual, screenshot jika ada, tingkat dampak dan hasil uji ulang. Bila hanya bisa membaca kode, jangan menyatakan tampilan lulus.
 
+Uji dua arah setiap transisi kamera yang sudah tersedia, termasuk saat bergerak, mengunci target dan membuka dialog. Laporkan sudut yang belum didukung secara terpisah.
+
 ## Bacaan opsional
 
 - [openai/plugins · game-playtest](https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/game-studio/skills/game-playtest/SKILL.md)

@@ -12,6 +12,8 @@ description: "Periksa sprite sheet dan animasi Seven Sins untuk frame bergeser, 
 5. Jika arah tidak lengkap, periksa tangan senjata dan simbol asimetris sebelum membalik sprite. Untuk karakter tanpa pose pelukan, gunakan pendekatan dua titik pijak seperti SEL_TUJUH.html. Jangan mengarang frame yang hilang.
 6. Laporkan path, animasi, indeks frame, gejala, bukti, usulan dan hasil retest. Gunakan hanya langkah inspeksi dari referensi generatif selama pengguna belum meminta pembuatan gambar.
 
+Periksa arah sprite dan orientasi senjata untuk setiap tampilan yang tersedia. Saat kamera beralih di tengah aksi, pertahankan fase animasi dan waktu kontak.
+
 ## Bacaan opsional
 
 - [openai/plugins · sprite-pipeline](https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/game-studio/skills/sprite-pipeline/SKILL.md)

@@ -768,7 +768,7 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 ### Camp terakhir · Giliran jaga
 
-*Gunakan sudut yang sama dengan camp P00. Jika Raven bertahan, mainkan dua baris ini.*
+*Ingatkan pemain pada camp P00 lewat panci dan api unggun. Sudut kamera bebas. Jika Raven bertahan, mainkan dua baris ini.*
 
 > **Raven** — Kaiden, ini sup atau air cucian zirah?
 

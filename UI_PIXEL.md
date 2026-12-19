@@ -1,12 +1,21 @@
-# Antarmuka dan penyutradaraan pixel 2D
+# Antarmuka dan penyutradaraan pixel
 
 [Indeks](INDEKS.md) · [Naskah](DIALOG.md) · [Mekanik](MEKANIK.md) · [Coba sel tujuh](SEL_TUJUH.html)
 
-**Draf 03.** Aturan produksi untuk RPG aksi 2D offline. Demo mandiri hanya memeragakan pertemuan P01. Buka file HTML yang sudah diunduh di browser. Seluruh gambar dalam demo dibuat dari bentuk pixel sederhana. Tidak perlu memasang font, mengunduh paket aset, atau menyalakan server.
+**Draf 04.** Aturan produksi untuk RPG aksi pixel offline. Demo mandiri hanya memeragakan pertemuan P01. Buka file HTML yang sudah diunduh di browser. Seluruh gambar dalam demo dibuat dari bentuk pixel sederhana. Tidak perlu memasang font, mengunduh paket aset, atau menyalakan server.
+
+## Kamera per konteks
+
+Kamera fleksibel. Side view (dari samping), third person (mengikuti karakter dari belakang atau bahu) dan top-down (dari atas) setara dan boleh dikombinasikan. Jangan tetapkan satu perspektif wajib untuk seluruh game atau mengunci mode berdasarkan jenis adegan. Tidak ada keharusan menyediakan ketiganya di setiap lokasi.
+
+- Simpan pengaturan tampilan terpisah dari logika dunia. Sebuah area dapat memakai beberapa sudut. Penentuan pemicu melalui pemain, kejadian, atau kombinasi keduanya masih terbuka. Demo sel tujuh hanya contoh komposisi.
+- Side view perlu siluet profil yang jelas. Third person perlu tampilan belakang, penanganan halangan kamera dan kedalaman yang meyakinkan. Top-down perlu jejak pijakan serta arah hadap yang terbaca. Catat kekurangan per mode. Sprite profil saja belum membuktikan dukungan kamera bebas.
+- Saat berpindah sudut, pertahankan posisi dunia, target, status serangan, progres dialog dan fokus pilihan. Petakan kembali input relatif terhadap kamera tanpa membalik gerak yang sedang ditahan. Periksa pintu, ancaman di luar layar, objek yang menutup karakter, serta posisi label.
+- Untuk adegan berulang seperti camp P00 dan P07, kesamaan komposisi bisa dibangun lewat posisi panci, api dan tokoh tanpa mengunci sudut pandang.
 
 ## Dua lapisan layar
 
-- **Dunia.** Usulan awal kamera atas tiga perempat, gerak empat arah, arena per ruang. Uji area 320 × 180 piksel logis dengan ubin 16 piksel. Gandakan skala bulat dan matikan penghalusan. Posisikan kaki sprite di titik pijak yang sama. Jika paket aset hanya mendukung dua arah, balik arah mendatar dan tandai sasaran interaksi. Kamera tetap bisa diganti tanpa menulis ulang percakapan.
+- **Dunia.** Untuk sampel berbasis ubin, coba 320 × 180 piksel logis dengan ubin 16 piksel, skala bulat dan nearest-neighbor. Ukuran, arah gerak dan proyeksi disesuaikan dengan aset tiap tampilan.
 - **Antarmuka.** Gambar teks pada resolusi layar. Untuk desktop mulai di 20 px, opsi besar 24 px, jarak baris 1,5. Kepala panel menampilkan pembicara. Sisakan warna emas untuk fokus dan interaksi. Nama, tanda dan bentuk harus tetap terbaca tanpa membedakan warna. Potret opsional. Pemain boleh memakai sprite bebas tanpa ekspresi wajah khusus.
 - **Komposisi.** Saat dialog utama, redupkan HUD, geser kamera agar pembicara berada di atas panel bawah. Jika ruang vertikal sempit, pakai susunan seperti demo dengan panggung terpisah di atas teks. Di camp cukup tampilkan orang yang sedang bicara dan satu lawan bicara, tokoh lain tetap bisa menyela dari luar bingkai dengan nama yang jelas.
 
@@ -37,7 +46,7 @@
 | P04 | Tunggu saat salinan menirukan gerakan. | Sisakan jejak pijakan. Saat Aether diam, salinan berhenti dan sosok asli tetap melangkah. |
 | P05 | Cocokkan kuitansi, tinggalkan ruangan untuk mendengar pendapat, kembali untuk memutuskan. | Catat pertanyaan yang sudah diajukan. Saat kembali, buka menu pertanyaan tanpa mengulang pengakuan. Sembunyikan slot Raven sesuai keputusan. |
 | P06 | Ikuti kunci yang jatuh dan hentikan duel. | Hentikan hitungan serangan sebelum Jo masuk. Setelah duel terakhir, kembalikan kontrol berjalan sampai pemain duduk. |
-| P07 | Dengarkan hitungan, lalu pilih kapan lanjut sesudah satu. | Tambahkan penanda suara lain dan nama sumber. Pakai kembali sudut camp P00 dengan jumlah mangkuk sesuai rombongan. |
+| P07 | Dengarkan hitungan, lalu pilih kapan lanjut sesudah satu. | Tambahkan penanda suara lain dan nama sumber. Ulangi motif api unggun P00 dengan jumlah mangkuk sesuai rombongan. |
 | P08 | Kenali sandi, lindungi pintu, pecahkan segel. | Indikator hitungan per kelompok. Saat Aria bicara, jeda gelombang. Saat keputusan akhir, tampilkan semua yang ikut termasuk cadangan. |
 | P09 | Berinteraksi dengan kunci, kursi atau lempeng sesuai jalur. | Gunakan kembali properti dan tempat lama. Setelah pemain siap, tampilkan keadaan wilayah dari catatan keputusan. |
 
