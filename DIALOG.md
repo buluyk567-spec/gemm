@@ -2,11 +2,15 @@
 
 [Indeks](INDEKS.md) · [Cerita](CERITA.md) · [Karakter](ENSIKLOPEDIA_KARAKTER.md) · [Mekanik](MEKANIK.md)
 
-**Draf 02 · Naskah adegan utama, camp dan cabang P00–P09**
+**Draf 03 · Naskah adegan utama, camp dan cabang P00–P09**
 
 [Prolog](#p00) · [Valtheria](#p01) · [Aurum](#p02) · [Velmora](#p03) · [Sylvaris](#p04) · [Vorath](#p05) · [Karnhold](#p06) · [Somnia](#p07) · [Elysium](#p08) · [Epilog](#p09)
 
 ### Cara memainkan adegan
+
+[Pedoman UI pixel](UI_PIXEL.md) · [Demo pertemuan Lilith](SEL_TUJUH.html)
+
+Satu giliran bisa memakai beberapa halaman. Beri prioritas pada batas kalimat. Nama pembicara tetap terlihat sampai gilirannya selesai. Untuk adegan tanpa animasi khusus, gunakan jarak tokoh, perubahan benda, teks bunyi, dan tindakan pemain.
 
 Setiap kutipan adalah satu giliran bicara. Pemain menekan lanjut saat siap. Arahan miring tidak tampil sebagai teks. Beri ruang untuk memeriksa benda, mendengarkan, atau pergi. Jangan gunakan hitung mundur pada pilihan dialog. Sediakan riwayat percakapan dan lewati adegan yang sudah ditonton sampai pilihan berikutnya.
 
@@ -322,6 +326,16 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 ### Belakang panggung · Suara Sera
 
+*Sebelum duel, semua jalur keluar dari ruang makan bertemu di lorong teater. Tampilkan teks bunyi meski pemain melewati cangkir.*
+
+> **Elara** — Dengar. Dua ketukan pendek, lalu satu panjang. Begitu cara Sera memanggilku dari balik panggung kalau aku tersesat.
+
+> **Aether** — Ada tiga pintu. Dari mana bunyinya?
+
+> **Elara** — Tunggu sampai mereka selesai menjawab. Sera selalu mengulangi pola yang sama.
+
+*Aktifkan duel. Berikan label pola di atas setiap pintu. Pemain bisa mendengarkan lagi atau membaca pola di jurnal.*
+
 *Setelah Asmodea kalah, Elara menemukan tali bel yang bisa membangunkan seluruh penonton.*
 
 > **Sera** — Dik, berhenti membeli tiket. Uang sewamu habis nanti.
@@ -481,7 +495,7 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 *Jika pertanyaan di P02 dilewati, gunakan “Sejak kapan kau tahu kami berasal dari Eldoria?”*
 
-> **Raven** — Sejak aku melihat cap Eldoria di surat kematian Lilith. Malam itu aku sempat mengepak barang sebelum kalian bangun.
+> **Raven** — Aku melihat cap Eldoria di surat kematian Lilith. Sebelum kita masuk bank, aku sudah tahu. Malam itu aku sempat mengepak barang sebelum kalian bangun.
 
 > **Lilith** — Kau tidur di jalan keluar.
 
