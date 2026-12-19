@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sel Tujuh • The Requiem of Heaven</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090a11;color:#f6ecd7;font:16px system-ui;min-height:100svh;display:grid;place-items:center}
+main{width:min(100%,940px);padding:16px}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{margin-bottom:14px}small,h2{font:bold 12px monospace;letter-spacing:2px;color:#d8b581;text-transform:uppercase}h1{font:normal 28px Georgia;margin:5px 0}
+button{cursor:pointer;font:inherit;background:#1c1d2b;color:inherit;border:1px solid #575166;padding:10px 15px;min-height:44px;border-radius:3px}
+button:hover,button:focus-visible{background:#373042;outline:2px solid #f3c989;outline-offset:1px}
+canvas{display:block;width:100%;image-rendering:pixelated;background:#191e31}
+article{background:linear-gradient(118deg,#191929,#10111b);border:1px solid #766043;padding:clamp(14px,3vw,28px);box-shadow:inset 0 0 0 4px #10101a}
+h2{margin:0 0 12px;line-height:1.5}p{font-size:var(--size,20px);line-height:1.55;min-height:4.65em;margin:0 0 16px;overflow-wrap:anywhere}
+#actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}#actions button{font-size:max(16px,calc(var(--size,20px) - 3px));text-align:left;border-color:#947554;color:#ffe6b3}
+footer{font-size:14px;color:#bebacb;margin-top:14px}dialog{color:inherit;background:#171725;border:1px solid #947554;width:min(90%,650px);max-height:78svh;line-height:1.6}dialog::backdrop{background:#070715dc}#log{white-space:pre-wrap;margin-top:20px;font-size:var(--size,20px)}
+@media(max-width:580px){main{padding:10px}h1{font-size:23px}#actions button{width:100%}nav button{padding:8px}p{font-size:var(--size,18px)}}
+@media(max-height:600px) and (min-width:620px){canvas{max-height:23vh;object-fit:contain}main{padding:6px}article{padding:12px}header,footer{margin:4px 0}}
+</style>
+<main><header><div><small>Bab I &nbsp; / &nbsp; Valtheria</small><h1>Ketukan terakhir</h1></div>
+<nav><button id="font">Teks +</button><button id="historyBtn">Riwayat</button></nav></header>
+<canvas width="320" height="104" aria-label="Lorong batu di depan sel tujuh, diterangi dua obor"></canvas>
+<article><div aria-live="polite"><h2 id="speaker"></h2><p id="line"></p></div><div id="actions"></div></article>
+<footer><span>Enter · pilih &nbsp; ↑ ↓ · pindah pilihan &nbsp; H · riwayat</span><span>Uji dialog · P01</span></footer>
+<dialog><form method="dialog"><button>Tutup riwayat</button></form><div id="log"></div></dialog></main>
+<script>
+const $=q=>document.querySelector(q),ctx=$('canvas').getContext('2d');
+const lines=[["Suara dari dalam","Kau terlambat."],["Aether","Oren baru memberitahuku tadi malam."],["Suara dari dalam","Oren selalu menjawab, “Jalannya menanjak.” Siapa di luar?"],["Aether","Kalau kau masih ingat sandinya, selesaikan."],["Suara dari dalam","Aku pernah menunggu semalaman di gudang tepung gara-gara anak yang mengarang sandi itu lupa bagiannya sendiri."],["Aether","Aku ingat. Ketukan terakhir dari sebelah dalam. Kau yang harus membukakan pintu."],["Lilith","Kau tahu apa yang paling menyebalkan?"],["Aether","Lilith…"],["Lilith","Selama lima tahun aku membayangkan apa yang akan kukatakan kalau kita bertemu lagi. Sekarang yang kuingat cuma tepung itu."],["Aether","Ada terowongan di belakang dapur. Kalau kita pergi sekarang…"],["Lilith","Berapa pasang sepatu yang bisa kau bawa?"],["Aether","Apa?"],["Lilith","Dua puluh tiga tahanan di bawah. Nama mereka sudah kupindahkan ke daftar orang mati. Sepatunya disita kemarin untuk dijual."],["Aether","Lorong dapur penuh pecahan kaca."],["Lilith","Ya. Makanya aku masih di sini."],["Aether","Kau urus pintunya. Aku cari sepatu."]];
+const rect=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(x,y,w,h)};
+function scene(open,near){
+ rect(0,0,320,104,'#101322');
+ for(let y=0;y<8;y++)for(let x=-1;x<15;x++){
+ let k=x*24+y%2*12,t=y*10,c=['#272a42','#30344e','#22263e','#272e46'][(x*17+y*7+36)%4];
+ rect(k,t,23,9,c);rect(k,t,22,1,'#3a3e56');rect(k+2,t+7,8,1,'#20233a')}
+ for(let x of [24,87,220,283])for(let y=0;y<80;y+=16){
+ rect(x-2,y,17,16,'#111425');rect(x,y,12,15,'#414058');rect(x+2,y,5,15,'#55516a');rect(x-2,y,16,2,'#696078')}
+ for(let y=82;y<104;y+=7)for(let x=-1;x<10;x++)rect(x*36+y%2*18,y,35,6,y===82?'#393950':'#23253b');
+ rect(129,14,62,68,'#151424');rect(124,10,72,6,'#635976');rect(126,16,5,66,'#4f4861');rect(189,16,5,66,'#4f4861');
+ rect(134,18,52,64,open?'#090c18':'#372938');
+ for(let i=0;i<6;i++)rect(135+9*i,18,2,64,open?'#121526':'#211c2c');
+ if(!open){rect(141,30,38,14,'#0b0b18');for(let i=0;i<5;i++)rect(143+i*8,30,2,14,'#6e6070');rect(134,55,52,4,'#181626');rect(176,54,5,6,'#bb8b54')}
+ rect(153,6,14,10,'#181727');rect(157,8,6,1,'#ffc481');for(let i=0;i<5;i++)rect(161-Math.floor(i/2),9+i,2,1,'#ffc481');
+ for(let x of [64,255]){for(let r=32;r>3;r-=4){ctx.fillStyle='#ff893116';ctx.beginPath();ctx.arc(x,41,r,0,7);ctx.fill()}
+ rect(x-1,44,3,14,'#251927');rect(x-4,43,9,4,'#93533a');rect(x-3,35,7,8,'#f88b36');rect(x,30,2,9,'#ff9944');rect(x-1,37,4,6,'#ffdf87')}
+ function actor(x,c,flip){rect(x-10,86,21,3,'#10101b');rect(x-5,78,4,9,'#090a14');rect(x+2,78,4,9,'#090a14');rect(x-6,66,13,14,'#121421');rect(x-5,67,11,10,c);rect(x-7,74,15,7,c);rect(x-5,56,11,11,'#151425');rect(x-4,55,9,4,c);rect(x+(flip?-5:1),60,5,5,'#db9d76');rect(x+(flip?-4:4),61,1,2,'#171529');rect(x-5,68,11,2,'#d8a467')}
+ actor(near?151:112,'#913747',false);if(open)actor(near?161:170,'#62578c',true)
+}
+let key,log=[],large=false;
+const nodes={start:['Sel tujuh','Kunci sel tergantung pada paku. Ada simpul kecil di ujung pitanya.',[['Ambil kunci','knock']]],
+knock:['Sandi Oren','Tiga ketukan pendek. Dua panjang.',[['Ketuk pintu','listen']]],
+listen:['Lorong sel','Dari balik pintu, langkah kaki berhenti.','l0'],unlock:['Balasan','Satu ketukan dari dalam. Kunci sudah ada di tanganmu.',[['Putar kunci','l6']]],
+choice:['Aether','Lilith menunggu di ambang pintu.',[['Peluk Lilith','hug'],['“Mana jalan keluarnya?”','ask']]],
+hug:['Lilith','Sebentar lagi. Terakhir kali aku bermimpi begini, aku sempat bangun sebelum bisa membalas.','l9'],
+ask:['Lilith','Lurus, lalu kiri.','wait'],
+wait:['Ambang pintu','Kau masih berdiri di ambang pintu.','look'],
+look:['Lilith','Kau boleh menatapku, Aeth. Aku juga sedang memastikan.','l9'],
+end:['Tujuan baru','Cari 23 pasang sepatu dan buka jalan keluar bagi para tahanan. Lilith akan bergabung setelah evakuasi.',[['Ulangi adegan','start']]]};
+lines.forEach(([n,t],i)=>nodes['l'+i]=[n,t,({5:'unlock',8:'choice',15:'end'})[i]||'l'+(i+1)]);
+for(let [id,[n,t,to]] of Object.entries(nodes)){
+ if(t.length<=85||typeof to!=='string')continue;
+ const pieces=t.split(/(?<=[.!?]) /);if(pieces.length<2)continue;
+ let first=pieces.shift();
+ while(pieces.length>1&&first.length+pieces[0].length<75)first+=' '+pieces.shift();
+ nodes[id]=[n,first,id+'_2'];nodes[id+'_2']=[n+' · lanjutan',pieces.join(' '),to];
+}
+function go(id){
+ key=id;if(id==='start')log=[];
+ const [name,t,next]=nodes[id];log.push(name+' — '+t);
+ $('#speaker').textContent=name;$('#line').textContent=t;
+ scene(!['start','knock','listen','unlock','l0','l1','l2','l3','l4','l5'].includes(id.split("_")[0]),id.startsWith('hug'));
+ let a=$('#actions');a.replaceChildren();
+ for(let [label,dest] of typeof next==='string'?[['Lanjut  ▸',next]]:next){
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>{if(Array.isArray(next)&&dest!=='start')log.push('› '+label);go(dest)};a.append(b)}
+ if(id!=='start'&&id!=='choice')a.firstChild.focus({preventScroll:true});
+ if(id==='start')a.firstChild.focus({preventScroll:true});if(id==='choice'){a.tabIndex=-1;a.focus({preventScroll:true})}
+}
+$('#font').onclick=()=>{large=!large;document.body.style.setProperty('--size',large?'24px':'');$('#font').textContent=large?'Teks −':'Teks +'};
+const modal=$('dialog');$('#historyBtn').onclick=()=>{$('#log').textContent=log.join('\n\n');modal.showModal();modal.scrollTop=0};
+document.addEventListener('keydown',e=>{
+ if(e.repeat){if(['Enter',' '].includes(e.key))e.preventDefault();return}
+ if(modal.open)return;
+ if(e.key.toLowerCase()==='h'){$('#historyBtn').click();return}
+ const bs=[...document.querySelectorAll('#actions button')],i=bs.indexOf(document.activeElement);
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();bs[i<0?0:(i+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length].focus()}
+ if(e.key==='Enter'&&i<0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();if(bs.length===1)bs[0].click();else bs[0].focus()}
+});
+go('start');
+</script></html>
