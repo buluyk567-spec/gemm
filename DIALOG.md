@@ -2,7 +2,7 @@
 
 [Indeks](INDEKS.md) · [Cerita](CERITA.md) · [Karakter](ENSIKLOPEDIA_KARAKTER.md) · [Mekanik](MEKANIK.md)
 
-**Draf 03 · Naskah adegan utama, camp dan cabang P00–P09**
+**Draf 04 · Naskah adegan utama, camp dan cabang P00–P09**
 
 [Prolog](#p00) · [Valtheria](#p01) · [Aurum](#p02) · [Velmora](#p03) · [Sylvaris](#p04) · [Vorath](#p05) · [Karnhold](#p06) · [Somnia](#p07) · [Elysium](#p08) · [Epilog](#p09)
 
@@ -18,78 +18,285 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 ## P00
 
-### Lonceng yang dicuri
+[Data dialog untuk build lokal](dialog/P00.id.json)
 
-*Di depan tungku, Oren membalik lonceng dengan penjepit. Pemain bisa membaca surat buruan. Upah hanya dibayar jika lonceng dikembalikan utuh.*
+*Pembuka otomatis sebelum pemain bergerak. Surat di jalan menambah detail. Tujuan dan motif utama tetap jelas bila surat dilewati. Semua kutipan dan keterangan benda berikut tampil di layar.*
 
-> **Aether** — Jauhkan dari api. Aku masih bisa mengembalikannya kalau cuma penyok.
+### Jalan makam · Lima tahun setelah jatuhnya Eldoria
 
-> **Oren** — Kau dibayar berapa?
+> **Aether** — Namaku Aether. Dulu aku tinggal di Eldoria, di rumah kecil di belakang bengkel besi ayahku.
 
-> **Aether** — Cukup untuk makan sampai perbatasan.
+> **Aether** — Lima tahun lalu, delapan malaikat membakar kota kami. Aku sempat membawa adikku, Aria, sampai ke hutan.
 
-> **Oren** — Di kantong sebelah kiriku ada enam keping. Ambillah. Aku perlu satu menit lagi.
+> **Aether** — Lucifer menunggu di sana. Katanya, asal aku meletakkan pedang, Aria boleh pergi.
 
-> **Aether** — Untuk apa seorang pendeta mencuri lonceng makam?
+> **Aether** — Aku menurut. Lucifer malah merenggut jiwa Aria di depan mataku. Sejak itu, setiap kali aku nyaris mati, aku mendengar suaranya.
 
-> **Oren** — Dulu tugasku membacakannya. Setiap kali lonceng ini berdentang, aku harus selesai membaca satu nama.
+> **Aether** — Sejak malam itu aku terus mencari Aria. Kalau uangku habis, kuambil pekerjaan apa saja yang kutemui di jalan.
 
-> **Aether** — Membacakan nama siapa?
+> **Surat dari penjaga makam** — Lonceng perunggu di makam perbatasan hilang tadi malam. Upah dibayar penuh kalau lonceng kembali utuh.
 
-*Logam tipis lepas dari dinding lonceng. Pemain membalik lempeng. Tulisan pada sisi belakang muncul satu baris setiap kali diperiksa.*
+*Baca keterangan saksi*
 
-> **Aether** — …Eldoria.
+> **Aether** — Penjaga malam melihat seorang lelaki bernama Oren mendorong gerobak ke tempat peleburan di timur.
 
-> **Oren** — Waktu mereka menyuruhku menghapus daftarnya, cuma ini tempat yang terpikir olehku. Tak ada orang yang mau memanjat menara dua kali sehari untuk memeriksa hasil kerjaku.
+> **Aether** — Mudah-mudahan aku belum terlambat. Kalau lonceng itu sudah jadi batangan, aku jalan ke Valtheria dengan perut kosong.
 
-> **Aether** — Kau dapat tulisan ini dari mana?
+*Susuri jalan ke timur*
 
-> **Oren** — Kertas penerimaan pasien. Kenapa?
+### Surat buruan di tepi jalan
 
-> **Aether** — Huruf R-nya jatuh ke kiri. Ibu selalu menyuruhku menulis yang benar, padahal punya dia sendiri begini.
+> **Penjaga makam** — Dicari satu lonceng perunggu. Ada retakan kecil di bibirnya dan bekas patri di bagian dalam. Hati-hati saat mengangkatnya.
 
-*Pemain mengusap jelaga pada nama Aria.*
+*Balik surat*
 
-> **Aether** — Yang ini masih panas.
+> **Catatan di balik surat** — Tolong kembalikan sebelum pemakaman besok. Anakku yang akan membunyikannya untuk pertama kali.
 
-> **Oren** — Sudah lima tahun begitu. Pegang, lalu panggil namanya.
+*Lipat surat*
 
-**Pilih cara memanggil.**
+### Di depan tungku
 
-- **“Aria?”** Oren berbisik, “Sekali lagi. Seperti kalau kau memanggilnya pulang.”
-- **“Sudah sore, Ri. Ayo pulang.”** Oren melepaskan penjepit dan mendekatkan telinga.
+> **Di tempat peleburan** — Seorang lelaki sedang memanaskan bagian dalam lonceng perunggu. Dengan penjepit besi, ia mengorek sesuatu di balik bibir lonceng.
 
-*Di balik suara tungku terdengar seorang anak berbisik, “Sepuluh.”*
+*Panggil Oren*
 
-> **Aether** — Kau dengar angka berapa?
+> **Aether** — Oren! Angkat dulu lonceng itu dari api!
 
-> **Oren** — Sepuluh. Kenapa tanganmu gemetar?
+> **Oren** — Sebentar, sebentar… Nah, pegang gagang yang sebelah sana.
 
-> **Aether** — Biasanya aku harus hampir mati dulu untuk mendengarnya.
+> **Aether** — Aku datang buat membawa lonceng ini pulang. Kalau sampai meleleh, aku tak dapat upah dari penjaga makam.
 
-> **Oren** — Boleh kulihat telapak tanganmu?
+> **Oren** — Kalau begitu, bantu aku memiringkannya. Kau mau loncengnya, aku cuma mau lempeng kecil yang kupatri di dalamnya.
 
-*Oren membuka manuskrip. Pemain mencocokkan tanda dengan gambar di antara tujuh lubang kunci.*
+> **Aether** — Kau sendiri yang memasangnya?
 
-> **Oren** — Penerjemahku tahu cara membaca bagian yang terbakar. Kemarin aku masih bisa menyelundupkan surat ke selnya.
+> **Oren** — Iya. Waktu itu aku masih jadi pendeta di makam ini. Coba geser sedikit ke kiri. Nah, tahan begitu.
 
-> **Aether** — Kemarin?
+*undefined*
 
-> **Oren** — Pagi ini suratku kembali. Di belakangnya ada jadwal hukuman mati. Valtheria, besok pagi.
+> **Aether** — Apa yang kau sembunyikan di dalam lonceng makam?
 
-> **Aether** — Namanya?
+> **Oren** — Nama orang-orang dari Eldoria. Yang tewas sewaktu kota itu dibakar.
 
-> **Oren** — Di penjara dia pakai tiga nama. Kau cari sel tujuh. Ketuk tiga kali pendek, dua kali panjang.
+> **Aether** — …Kau kenal orang-orang di sana?
 
-> **Aether** — …Siapa yang mengajarimu itu?
+> **Oren** — Beberapa. Tapi kebanyakan baru kukenal setelah keluarga mereka datang kemari, minta dibuatkan makam.
 
-### Camp · Satu mangkuk
+> **Oren** — Banyak yang pulang tanpa membawa jenazah. Jadi tiap senja aku berdiri di tangga kapel dan membacakan nama-nama yang berhasil kami kumpulkan.
 
-*Pemain bebas memeriksa manuskrip, menghitung uang jalan, atau menyendok sup. Saat panci diangkat, masih ada satu porsi.*
+> **Oren** — Satu nama, satu dentang. Kadang ada yang menyahut dari belakang, “Itu anak saya, Bapa.”
+
+> **Oren** — Kalau begitu, biasanya kubunyikan sekali lagi.
+
+*undefined*
+
+> **Aether** — Aku pernah lihat buku makam itu. Tak ada satu nama pun dari Eldoria di sana.
+
+> **Oren** — Sekarang memang tak ada. Dulu, kami sampai perlu tiga buku.
+
+> **Aether** — Tiga buku? Ke mana semuanya?
+
+> **Oren** — Seminggu setelah pembantaian, kepala gereja Valtheria mengirim perintah. Hapus semua nama dari buku makam. Bakar daftar yang dibawa para pengungsi.
+
+> **Aether** — Apa salah keluarga yang datang ke sini?
+
+> **Oren** — Mereka bisa bersaksi. Gereja mengumumkan Eldoria sudah kosong waktu para malaikat membakarnya.
+
+> **Aether** — Kosong? Ibuku masih merawat pasien waktu atap rumah pengobatan runtuh.
+
+> **Oren** — Itulah sebabnya aku menyalin nama mereka ke lempeng ini. Biar suatu hari, kalau ada yang membantah perkataanmu, kau punya bukti.
+
+> **Aether** — Kenapa baru sekarang kau ambil?
+
+> **Oren** — Besok pagi gereja akan melebur lonceng lama ini. Kalau lempengnya ikut mencair, habislah satu-satunya salinan yang tersisa. Semalam aku meminjam gerobak dan…
+
+> **Aether** — Mencuri loncengnya.
+
+> **Oren** — Gerobaknya sudah kukembalikan.
+
+*undefined*
+
+> **Di mulut tungku** — Patrinya melunak. Oren menarik lempeng tembaga dari dalam lonceng. Lempeng itu terlepas dari penjepit dan jatuh di dekat kaki Aether.
+
+*Lihat ke bawah*
+
+> **Oren** — Awas, masih panas! Tunggu, kubasahi dulu. Loncengnya sudah aman. Bantu aku baca baris paling bawah, ya? Mataku sudah tak setajam dulu.
+
+### Nama di balik jelaga
+
+> **Lempeng tembaga** — Air dari kain Oren sudah berhenti berdesis. Pada sisi yang bersih, kau bisa membaca satu kata.
+
+*Balik lempeng*
+
+> **Aether** — Eldoria. Ini… nama-nama pasien ibu. Ini tukang roti di ujung jalan. Dulu dia selalu pura-pura batuk supaya boleh mampir makan siang.
+
+> **Oren** — Kau anak penyembuh itu? Aku menyalin lembar terakhir persis seperti tulisan aslinya. Ada nama yang tak bisa kubaca, jadi kujiplak saja.
+
+> **Aether** — Pantas saja huruf R-nya miring ke kiri. Ibu pernah menyuruhku menulis satu halaman penuh gara-gara huruf R-ku begitu.
+
+> **Oren** — Kau tunjukkan tulisan ibumu sendiri padanya?
+
+> **Aether** — Pernah. Besoknya jadi dua halaman.
+
+> **Lempeng tembaga** — Di bawah daftar pasien ada catatan kecil. “Anakku yang bungsu belum pulang. Kalau ada yang melihatnya, tolong antar ke rumah pengobatan.”
+
+*Usap sisa jelaga*
+
+> **Tulisan ibu** — Aria.
+
+*Sentuh nama Aria*
+
+> **Aether** — Jadi Ibu sempat menulis ini… Kupikir dia tahu Aria sudah bersamaku.
+
+> **Oren** — Baris itu sengaja kubiarkan terpisah. Ibumu mencarinya. Tak ada yang datang mengabarkan dia meninggal.
+
+> **Aether** — Aria itu adikku. Aku yang membawanya keluar dari kota.
+
+> **Aether** — Tunggu… seluruh lempengnya sudah dingin. Kenapa cuma nama Aria yang masih hangat?
+
+> **Oren** — Waktu pertama kali kupatri, baris itu juga tak mau dingin. Pernah kudengar suara anak kecil dari dalam lonceng saat kubaca namanya.
+
+> **Aether** — Apa katanya?
+
+> **Oren** — Tak begitu jelas. Coba kau panggil. Aku ingin tahu apa dia mengenali suaramu.
+
+**Pilih** — Kau dekatkan lempeng itu ke bibir. Bagaimana kau memanggil adikmu?
+
+**“Aria?”**
+
+> **Oren** — Pelan saja, Nak. Seperti waktu memanggilnya pulang.
+
+> **Aether** — Ri… sudah boleh keluar. Aku menyerah. Kau menang.
+
+**“Sudah sore, Ri. Ayo pulang.”**
+
+> **Aether** — Aku janji tak akan bilang ke Ibu kau sembunyi di mana.
+
+> **Di depan tungku** — Oren menaruh penjepitnya. Hanya desis bara yang masih terdengar.
+
+*Kedua jalur bertemu di sini.*
+
+> **Suara dari lempeng** — Sepuluh.
+
+> **Aether** — Oren. Tolong katakan kau juga dengar tadi.
+
+> **Oren** — Ada anak perempuan bilang “sepuluh”.
+
+> **Aether** — Kalau kami main petak umpet, dia selalu mulai menghitung sebelum aku sempat lari.
+
+> **Aether** — Sejak malam itu, setiap kali aku hampir mati, aku dengar dia menghitung lagi. Selama ini kukira aku cuma teringat suaranya.
+
+> **Oren** — Aku juga dengar, Nak. Kau tak membayangkannya.
+
+> **Aether** — Kalau suaranya bisa sampai ke sini… apa dia juga bisa dengar aku?
+
+> **Oren** — Aku tak tahu. Tapi coba buka tanganmu. Sejak kau memanggilnya, bekas luka di telapakmu itu menyala.
+
+> **Aether** — Lucifer meninggalkan tanda ini malam dia merenggut Aria. Kau pernah melihatnya?
+
+> **Oren** — Di buku yang sedang diterjemahkan kawanku. Di atas meja, dekat tungku. Buka halaman yang tepinya hangus.
+
+### Tujuh kunci
+
+**Pilih** — Di halaman yang hangus, ada gambar tujuh lubang kunci. Mana yang bentuknya sama dengan tanda di tanganmu?
+
+*Lingkaran utuh memberi kesempatan mencoba lagi. Lingkaran terbelah melanjutkan adegan.*
+
+> **Aether** — Lingkaran terbelah. Bahkan ujung garisnya bengkok di tempat yang sama.
+
+> **Oren** — Kawanku baru sempat menerjemahkan beberapa baris. Katanya, ada tujuh kunci yang bisa membuka jalan ke tempat jiwa-jiwa yang direnggut malaikat ditahan.
+
+> **Aether** — Kalau tanda ini ada di halaman yang sama, mungkin dia tahu cara membawaku ke sana. Di mana aku bisa menemuinya?
+
+> **Oren** — Di penjara Valtheria. Penjaga gereja menangkapnya saat dia menyalin halaman terakhir buku ini.
+
+> **Oren** — Tadinya aku mau membawa lempeng itu kepadanya. Tapi pagi ini suratku dikembalikan. Ada pemberitahuan dari kepala penjara.
+
+*Kembalikan surat*
+
+> **Surat dari penjara** — Hukuman mati bagi tahanan sel tujuh akan dilaksanakan besok saat matahari terbit.
+
+*Kembalikan surat*
+
+> **Aether** — Berapa jauh dari sini?
+
+> **Oren** — Lewat jalan timur, kau bisa sampai di perbatasan malam ini. Gerbang luar penjara baru dibuka waktu pergantian jaga, sebelum fajar.
+
+> **Aether** — Baik. Biar aku yang pergi. Siapa namanya?
+
+> **Oren** — Dia sering ganti nama. Pesannya cuma satu. Kalau aku mengirim orang, ketuk pintu selnya tiga kali pendek, lalu dua kali panjang.
+
+> **Aether** — Ulangi, Oren. Persis seperti yang dia bilang.
+
+> **Oren** — Tiga pendek. Dua panjang. Kenapa?
+
+> **Aether** — Dulu aku dan seorang teman punya sandi begitu. Ada satu ketukan lagi, dari orang di dalam.
+
+> **Oren** — Kau pikir dia temanmu?
+
+> **Aether** — Lima tahun aku mengira dia mati. Aku takut kalau sampai di sana nanti… tak ada yang membalas.
+
+> **Oren** — Kalau begitu, berangkatlah. Bawa buku dan lempengnya. Biar aku yang mengantar lonceng itu pulang.
+
+> **Aether** — Kalau penjaga makam bertanya soal upahku?
+
+> **Oren** — Kubilang kau sudah bekerja keras. Dan kalau dia tak percaya, kusuruh dia angkat lonceng ini sendiri.
+
+### Ke perbatasan
+
+> **Perbatasan Valtheria** — Di seberang lembah, obor penjaga penjara sudah menyala. Masih ada beberapa jam sebelum pergantian jaga.
+
+*Nyalakan api kecil*
+
+### Manuskrip
+
+> **Catatan Aether** — Penjara Valtheria, sel tujuh. Masuk saat pergantian jaga, sebelum matahari terbit. Tiga ketukan pendek, dua panjang.
+
+*Baca catatan berikutnya*
+
+> **Aether** — Tanya dia soal tujuh kunci. Soal suara Aria. Dan kalau benar dia orangnya…
+
+> **Aether** — Ah, sudahlah. Ketuk dulu pintunya.
+
+*Tutup buku*
+
+### Uang jalan
+
+> **Kantong uang** — Dua keping tersisa. Cukup untuk sepotong roti di gerbang kota.
+
+> **Aether** — Mudah-mudahan Oren ingat menagih upahku.
+
+*Simpan uang*
+
+### Satu mangkuk
+
+> **Panci sup** — Setelah mangkukmu penuh, masih ada satu porsi di dasar panci.
+
+*Angkat panci*
 
 > **Aether** — Kebanyakan lagi.
 
-*Interaksi opsional dengan lempeng. Aether mengetuk sandi pada logam. Beri pemain kesempatan menunggu jawaban. Hanya terdengar kayu terbakar. Pemain sendiri yang memadamkan api.*
+> **Aether** — Tiap kali kubuat pas untuk dua orang, kau selalu minta tambah, Ri. Sekarang masak untuk satu orang saja aku tak bisa.
+
+### Menunggu balasan
+
+> **Lempeng nama** — Kau letakkan lempeng di atas lutut. Ibu jarimu menyusuri nama Aria.
+
+*Coba sandi pintu sel*
+
+> **Sandi pada logam** — Tiga ketukan pendek. Dua panjang. Kau menunggu ketukan keenam.
+
+*Dengarkan*
+
+> **Api unggun** — Sebatang ranting patah di tengah bara. Selebihnya hening.
+
+> **Aether** — Besok kucoba di pintu sungguhan.
+
+*Simpan lempeng*
+
+### Menjelang fajar
+
+**Pilih** — Sebentar lagi penjaga berganti. Kalau kau berangkat sekarang, masih ada waktu untuk mencapai sel tujuh sebelum hukuman dilaksanakan.
 
 ## P01
 

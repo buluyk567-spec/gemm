@@ -13,7 +13,11 @@ Di batas hutan, Lucifer menjanjikan keselamatan Aria jika Aether meletakkan peda
 
 ## P00 · Pengembara tunggal
 
-Permainan dimulai lima tahun kemudian. Aether menerima upah mencari pencuri lonceng makam. Pelakunya, mantan pendeta Oren, sedang melebur lonceng untuk mengambil lempeng nama Eldoria yang disembunyikan di dalamnya. Nama Aria masih hangat. Oren mengenali tanda pada tangan Aether dari manuskrip tentang tujuh kunci. Penerjemah halaman terakhir akan dihukum mati besok di Valtheria. Malam itu Aether makan sendiri.
+Lima tahun kemudian, Aether mencari nafkah di jalan sambil mencari Aria. Penjaga makam menjanjikan upah jika ia mengembalikan lonceng perunggu dalam keadaan utuh. Di tungku timur, mantan pendeta Oren memanaskan patri di dalam lonceng untuk menyelamatkan lempeng nama sebelum gereja melebur lonceng keesokan harinya.
+
+Dulu Oren membacakan nama korban Eldoria untuk keluarga yang tak punya jenazah untuk dimakamkan. Kepala gereja Valtheria memerintahkan pemusnahan daftar karena gereja mengumumkan bahwa kota itu kosong saat para malaikat menyerang. Oren menyembunyikan salinan pada lempeng. Di bawah daftar pasien ada pesan ibu Aether yang mencari Aria. Nama Aria bukan catatan kematian. Hanya namanya yang tetap hangat setelah lempeng didinginkan.
+
+Oren ikut mendengar suara Aria untuk pertama kalinya bersama Aether. Tanda Lucifer di tangan Aether cocok dengan gambar di manuskrip tentang tujuh kunci. Penerjemah yang mungkin memahami kaitannya ditahan di sel tujuh Valtheria dan akan dieksekusi saat matahari terbit. Sandinya mengingatkan Aether pada teman masa kecil. Oren mengembalikan lonceng, sedangkan Aether menunggu pergantian jaga sebelum fajar di perbatasan.
 
 ## P01 · Valtheria — Pride
 

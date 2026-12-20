@@ -156,10 +156,10 @@ Mantan panglima surgawi yang ikut memilih korban eksperimen Lucifer. Membelot sa
 
 *Mantan pendeta*
 
-Melebur lonceng makam untuk mengambil lempeng nama Eldoria yang disembunyikan di dalamnya.
+Mantan pembaca nama korban Eldoria. Ia menyelamatkan salinan daftar yang diperintahkan kepala gereja Valtheria untuk dimusnahkan. Sebelum lonceng makam dilebur, ia mencurinya dan memanaskan patri untuk mengambil lempeng di dalamnya.
 
 - **Sifat** — Nekat, jeli membaca tanda, rela dituduh mencuri demi menyelamatkan bukti.
-- **Hubungan dengan Aether** — Semula target pekerjaan Aether. Menjadi orang pertama yang bisa menjelaskan kenapa lempeng Aria masih hangat.
+- **Hubungan dengan Aether** — Semula target pekerjaan Aether. Mendengar suara Aria bersama Aether dan mengakui bahwa ia sendiri belum tahu mengapa namanya masih hangat.
 - **Fungsi** — Mengenali kutukan dari manuskrip dan mengarahkan pemain ke penerjemah yang akan dieksekusi.
 - **Lokasi dan kemunculan** — P00 di tempat peleburan lonceng. Nama wilayah prolog belum ditetapkan.
 

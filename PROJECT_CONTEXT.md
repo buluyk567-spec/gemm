@@ -1,6 +1,8 @@
 # SEVEN SINS — The Requiem of Heaven
 
-**Posisi saat ini:** praproduksi untuk RPG aksi pixel single-player yang dapat dimainkan offline di browser desktop. Dokumen P00–P09 dan demo dialog P01 sudah ada. Koleksi seni sudah tersedia di workspace lokal. Pekerjaan berikut saat diminta mulai adalah [build P00](BUILD_P00.md). Gunakan [panduan seni](ART_DIRECTION.md) dan [lingkungan lokal](DEVELOPMENT_ENVIRONMENT.md) seperlunya.
+**Pembaruan P00.** Build v0.1 ditemukan di checkout lokal sebagai file yang belum dilacak Git. Versi uji 0.1.1 dibuat terpisah dengan [data prolog](dialog/P00.id.json) dan pembuka otomatis. Jika melanjutkan di checkout lokal, cocokkan game/src/story.js dan game/src/game.js dengan data ini sebelum mengerjakan ulang prolog. Jangan menimpa pekerjaan lokal.
+
+**Baseline yang dilacak Git sebelum revisi P00:** praproduksi untuk RPG aksi pixel single-player yang dapat dimainkan offline di browser desktop. Dokumen P00–P09 dan demo dialog P01 sudah ada. Koleksi seni sudah tersedia di workspace lokal. Pekerjaan berikut saat diminta mulai adalah [build P00](BUILD_P00.md). Gunakan [panduan seni](ART_DIRECTION.md) dan [lingkungan lokal](DEVELOPMENT_ENVIRONMENT.md) seperlunya.
 
 ## Pegangan cerita
 
