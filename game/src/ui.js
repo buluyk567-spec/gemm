@@ -46,7 +46,7 @@ P00.UI=class{
    this.prompt.hidden=!o;
    if(o){if(this.currentPrompt!==o){this.prompt.replaceChildren();this.text("kbd","E",this.prompt);this.prompt.append(o.label);}
      const half=this.prompt.offsetWidth/2+4,pos=cam.screen(o.x)/cam.width*innerWidth;
-     this.prompt.style.left=Math.max(half,Math.min(innerWidth-half,pos))+"px";this.prompt.style.top=(o.y-60-(cam.top??28))/P00.config.height*100+"%";
+     this.prompt.style.left=Math.max(half,Math.min(innerWidth-half,pos))+"px";this.prompt.style.top=(o.y-74-(cam.top??28))/P00.config.height*100+"%";
    }this.currentPrompt=o;
  }
 };

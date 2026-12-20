@@ -206,4 +206,8 @@ def land(night):
 if __name__=='__main__':
     land(False)
     land(True)
-    build_cast(ART,DEST,BASE)
+    if not BASE and (ART/'CHARACTER'/'Seven Sins P00').is_dir():
+        import subprocess
+        subprocess.run(['node',str(ROOT/'tools'/'pack_characters.cjs')],check=True)
+    else:
+        build_cast(ART,DEST,BASE)

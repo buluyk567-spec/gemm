@@ -1,5 +1,11 @@
 # Riwayat perubahan
 
+## P00 · 0.1.4
+
+- Edisi lokal memakai atlas Aether dan Oren dari pemilik proyek untuk tubuh dan potret. Pose diam memiliki gerak napas, kedipan tampak depan dan anggukan saat berbicara. Oren melangkah untuk memberi ruang. Variasi lari memakai siklus jalan dengan ritme, panjang langkah, kemiringan serong dan angkatan tubuh yang berbeda.
+- Galeri di menu utama dan jeda menampilkan dua karakter, empat sudut, tiga mode gerak, jeda dan kontrol per frame. Kiri dan kanan merupakan adaptasi tampak depan. Dunia dan naskah tidak berubah.
+- Edge offline lulus dua cabang prolog lokal dan jalur pendek grafis dasar sampai ulang. Uji galeri lulus termasuk layar sempit dan kembali ke dialog. Teramati enam fase untuk tiap arah utara dan selatan. Sampel gerak Intel UHD 5,15 detik mencatat 742 interval, p95 7,1 ms tanpa interval di atas 33,3 ms. Bukti lokal di `audit-local/qa-014/`.
+
 ## P00 · 0.1.3
 
 - Game offline dengan dialog revisi 0.1.1, eksplorasi, dua respons Aria, interaksi camp, jeda, kredit dan ulang.

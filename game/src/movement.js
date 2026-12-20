@@ -24,6 +24,8 @@ P00.walk = function(s,dx,dy,dt,run=false) {
    const stride=run?22:P00.config.animationStride;
    h.distance+=moved;
    h.gait+=moved/stride;
+ }else{
+   h.gait=0;h.settle=0;
  }
 };
 P00.Camera = class {

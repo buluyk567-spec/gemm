@@ -4,22 +4,30 @@
  let art;
  try{art=await P00.loadArt();}catch(error){loading.textContent=error.message+". Buka game dari folder proyek yang lengkap.";return;}
  const ui=new P00.UI(),renderer=new P00.Renderer(canvas,art),sound=new P00.Sound();
+ let showcase=null;
+ function gallery(back){
+   origin=back;freeze();ui.menuName="gallery";ui.overlay.hidden=false;ui.page.replaceChildren();
+   ui.text("div","Seven Sins   ◆   Prolog",ui.page,"eyebrow");
+   ui.text("h2","Galeri karakter",ui.page);
+   showcase=new P00.Gallery(ui,art,back,quiet);
+ }
+ const galleryLink=back=>P00.hasCast(art)?[["Galeri karakter",()=>gallery(back)]]:[];
  let s=P00.newState(),scene=null,target=null,quiet=matchMedia("(prefers-reduced-motion: reduce)").matches,large=false;
  let origin=null,previousTime=performance.now(),clock=0,snap=true,endTimer=0;
  const keys=new Set(),buttons=(...items)=>items;
  const freeze=()=>{keys.clear();target=null;s.hero.moving=false;s.hero.settle=0;s.hero.gait=0;};
  const audioState=()=>sound.update(!document.hidden&&!ui.menuName);
- function show(name,details){freeze();ui.showMenu(name,details);audioState();}
+ function show(name,details){showcase=null;freeze();ui.showMenu(name,details);audioState();}
  function title(){
    scene=null;s=P00.newState();endTimer=0;snap=true;
    show("title",{eyebrow:"Prolog  /  Eldoria",title:"Seven Sins",text:"Lonceng yang dicuri",buttons:buttons(
-     ["Mulai perjalanan",start],["Pengaturan",()=>settings(title)],["Kredit",()=>credits(title)]),
+     ["Mulai perjalanan",start],...galleryLink(title),["Pengaturan",()=>settings(title)],["Kredit",()=>credits(title)]),
      hint:"WASD / Panah  ·  Bergerak       Shift  ·  Lari       E  ·  Periksa       Esc  ·  Jeda"});
  }
  function start(){s=P00.newState();renderer.fx.resetSteps();scene=null;endTimer=0;clock=0;snap=true;freeze();scene={id:"intro",index:0,nodes:P00.story.intro.slice(),retry:false};present(true);audioState();}
  function resume(){ui.hideMenu();freeze();if(scene)present(false);else ui.exploration(s,P00.nearest(s),renderer.camera);audioState();}
  function pause(){show("pause",{eyebrow:"Seven Sins",title:"Perjalanan dijeda",buttons:buttons(
-   ["Lanjutkan",resume],["Pengaturan",()=>settings(pause)],["Riwayat",()=>history(pause)],["Kredit",()=>credits(pause)],["Ulang dari awal",()=>confirmRestart(pause)])});}
+   ["Lanjutkan",resume],...galleryLink(pause),["Pengaturan",()=>settings(pause)],["Riwayat",()=>history(pause)],["Kredit",()=>credits(pause)],["Ulang dari awal",()=>confirmRestart(pause)])});}
  function confirmRestart(back){origin=back;show("confirm",{eyebrow:"Prolog",title:"Ulang perjalanan?",text:"Pilihan dan riwayat perjalanan ini akan dimulai kembali.",buttons:buttons(["Kembali",back],["Mulai lagi",start])});}
  function settings(back){origin=back;show("settings",{eyebrow:"Perjalanan",title:"Pengaturan",buttons:buttons(
    ["Ukuran teks · "+(large?"24 px":"20 px"),()=>{large=!large;document.documentElement.style.setProperty("--read",large?"24px":"20px");settings(back);}],
@@ -28,8 +36,9 @@
    ["Kembali",back])});}
  function credits(back){origin=back;show("credits",{eyebrow:"The Requiem of Heaven",title:"Kredit",entries:[
    ["GandalfHardcore","Pepohonan, batu, jalan makam, bangunan, tungku, tenda dan properti lingkungan dari FREE Platformer Assets."],
+   ...(P00.hasCast(art)?[["Aether dan Oren","Atlas karakter dari pemilik proyek Seven Sins. Potret, pose diam dan gerak serong diadaptasi dari kedua atlas."]]:[
    ["GegX","Six Kingdoms — Free Knight Sampler. Zirah Thorn Knight diolah untuk Aether."],
-   ["elie automata","Dark Fantasy Static Bundle. Pilgrim Priest untuk Oren. Wajah Elven Axe Scout dan Pilgrim Priest untuk sprite dan potret dialog."],
+   ["elie automata","Dark Fantasy Static Bundle. Pilgrim Priest untuk Oren. Wajah Elven Axe Scout dan Pilgrim Priest untuk sprite dan potret dialog."]]),
    ["Seven Sins","Naskah, komposisi lokasi, properti cerita, ilustrasi lempeng, efek, bunyi sintetis dan permainan P00."]],
    buttons:buttons(["Kembali",back])});}
  function history(back){origin=back;show("history",{eyebrow:"Perjalanan",title:"Riwayat percakapan",text:s.history.length?"":"Belum ada percakapan.",entries:s.history,buttons:buttons(["Kembali",back])});
@@ -66,7 +75,7 @@
    if(endTimer){e.preventDefault();return;}
    if(e.repeat&&(k==="enter"||k===" "||k==="e"||k==="escape"||k==="h")){e.preventDefault();return;}
    if(k==="escape"){
-     e.preventDefault();if(menu==="pause")resume();else if(["history","credits","settings","confirm"].includes(menu))origin?.();else if(!menu)pause();return;}
+     e.preventDefault();if(menu==="pause")resume();else if(["history","credits","settings","confirm","gallery"].includes(menu))origin?.();else if(!menu)pause();return;}
    if(k==="h"&&!menu){e.preventDefault();history(resume);return;}
    if(menu||scene){
      const container=menu?ui.page:ui.answers,items=[...container.querySelectorAll("button")],idx=items.indexOf(document.activeElement);
@@ -105,6 +114,7 @@
  }
  function frame(now){
    const dt=Math.min(.045,Math.max(0,(now-previousTime)/1000));previousTime=now;
+   if(ui.menuName==="gallery"){if(!document.hidden)showcase.draw(dt);requestAnimationFrame(frame);return;}
    if(!document.hidden){
      if(!ui.menuName||ui.menuName==="title")clock+=dt;
      if(endTimer){endTimer-=dt;if(endTimer<=0){endTimer=0;end();}}
@@ -115,5 +125,7 @@
    }
    requestAnimationFrame(frame);
  }
- window.addEventListener("resize",()=>{renderer.resize();snap=true;});loading.hidden=true;title();requestAnimationFrame(frame);
+ window.addEventListener("resize",()=>{renderer.resize();snap=true;});loading.hidden=true;title();
+ if(location.hash==="#galeri"&&P00.hasCast(art))gallery(title);
+ requestAnimationFrame(frame);
 })();

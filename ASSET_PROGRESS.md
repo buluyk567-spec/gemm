@@ -69,6 +69,10 @@ Gunakan bagian pemain dari `ASSETS/CREDITS_GAME.md` sebagai sumber menu. Simpan 
 
 Dua paket Elie memiliki LICENSE, GandalfHardcore memiliki READ ME, Malek memiliki LICENSE, GegX mencantumkan ketentuan di README, Frostwindz menyertakan perjanjian DOCX dan Sky-Isle memiliki LICENSE. File izin CraftPix menunjuk ke halaman lisensi kreator. Status bukti yang masih terbuka ada di [KNOWN_ISSUES.md](KNOWN_ISSUES.md). Dokumen kredit menyebut “4 paket” tanpa dokumentasi tetapi merinci lima. Kelimanya masuk daftar tindak lanjut.
 
+## Atlas lokal 0.1.4
+
+Simpan `Aether’s six-step front-and-back walk cycle-2.png` dan `Oren’s Twelve-Pose Walking Sprite Atlas.png` di `ASSETS/CHARACTER/Seven Sins P00/`. Keduanya PNG RGBA 2172 × 724 kiriman pengguna. Izin redistribusi belum diverifikasi. Semua sumber dan hasil visual tetap lokal. [Pengemas](tools/pack_characters.cjs) menyelaraskan enam langkah depan dan enam belakang per karakter, membentuk pose diam dari kaki yang menapak dan menghasilkan variasi serong serta potret. Tanpa direktori ini, build lokal menggunakan pemeran 0.1.3.
+
 ## Titik lanjut
 
 Prioritaskan kandidat untuk Aether, Oren, Lilith, warga Valtheria serta tungku, lonceng, lempeng nama, kunci dan sel. Uji satu skala dan pijakan bersama, tes side view serta top-down dengan kelompok aset yang sesuai. Untuk third person, periksa kecukupan tampak belakang, kedalaman dan oklusi secara tersendiri. Skor pemilihan per peran, katalog interaktif, prototipe visual dan pemetaan final 27 tokoh masuk tahap selanjutnya.

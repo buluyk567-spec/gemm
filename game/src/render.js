@@ -35,7 +35,10 @@ P00.drawRelic = function(c,kind) {
 P00.Renderer=class{
  constructor(canvas,art){
   this.canvas=canvas;this.c=canvas.getContext("2d",{alpha:false});this.camera=new P00.Camera();this.art=art;this.fx=new P00.Effects();
-  art.litTraveller=P00.litSheet(art.traveller);this.resize();
+  this.hd=P00.hasCast(art);
+  art.litTraveller=P00.litSheet(art.traveller);
+  if(this.hd)art.litKeeper=P00.litSheet(art.keeper);
+  this.resize();
  }
  resize(){
   const aspect=this.canvas.clientWidth/Math.max(1,this.canvas.clientHeight);
@@ -74,12 +77,23 @@ P00.Renderer=class{
    if(!quiet&&!reading&&Math.abs(s.hero.x-598)>68)c.rotate(Math.sin(t*2.9)*.085);
    this.icon(c,"bell",0,0,.54);c.restore();
    this.fx.fire(c,633,163,t,.86,quiet);
-   const obscured=!reading&&!title&&Math.abs(actor.x-598)<31&&actor.y<226;
-   const shiftOren=obscured?-39:0;
-   this.orenOffset=quiet||snap||reading?shiftOren:(this.orenOffset||0)+(shiftOren-(this.orenOffset||0))*(1-Math.exp(-dt*8));
+   const gap=actor.x-598;
+   // Make room on approach without crossing in front of the visitor.
+   const clearance=!reading&&!title?Math.max(0,35-Math.abs(gap)):0;
+   const shiftOren=gap<0?clearance:-clearance;
+   const before=this.orenOffset||0;
+   const step=Math.max(-dt*80,Math.min(dt*80,shiftOren-before));
+   this.orenOffset=quiet||snap||reading?shiftOren:before+step;
+   const walking=!quiet&&!reading&&!snap&&Math.abs(step)>.01;
+   this.orenGait=walking?(this.orenGait||0)+Math.abs(step)/16:0;
    c.save();
-   c.translate(Math.round(this.orenOffset),0);
-   P00.drawOren(c,this.art,t,{...actor,x:actor.x-this.orenOffset},quiet,reading,speaker);
+   c.translate(Math.round(this.orenOffset*3)/3,0);
+   if(this.hd){
+     const work=!reading&&Math.abs(actor.x-598)>68;
+     const face=walking?(step<0?6:2):work?(quiet||t%8<5?4:2):actor.x<598+this.orenOffset?6:2;
+     P00.drawCast(c,this.art.keeper,{x:598,y:190,face,moving:walking,gait:this.orenGait},t,
+       {height:63,oren:true,quiet,speaking:speaker==="Oren",lit:this.art.litKeeper,light:.54});
+   }else P00.drawOren(c,this.art,t,{...actor,x:actor.x-this.orenOffset},quiet,reading,speaker);
    c.restore();
    // Small oil torch near the letter, with a metal bracket and a local amber pool.
    c.fillStyle="#4f3930";c.fillRect(97,169,3,16);c.fillStyle="#a58256";c.fillRect(95,169,7,2);this.fx.fire(c,98,169,t,.42,quiet);
@@ -90,7 +104,8 @@ P00.Renderer=class{
    const sourceX=night?341:633;
    const light=s.extinguished?0:Math.max(0,1-Math.hypot(actor.x-sourceX,actor.y-(night?193:164))/95);
    this.fx.steps(c,s,t,quiet);
-   P00.drawAether(c,this.art,actor,t,quiet,speaker==="Aether",light);
+   if(this.hd)P00.drawCast(c,this.art.traveller,actor,t,{quiet,speaking:speaker==="Aether",lit:this.art.litTraveller,light});
+   else P00.drawAether(c,this.art,actor,t,quiet,speaker==="Aether",light);
 
   }
   c.restore();this.fx.haze(c,cam.width,t,night,quiet,left);this.fx.air(c,cam.width,t,night,quiet,left);
