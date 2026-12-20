@@ -55,21 +55,25 @@ function plantBoot(buffer,right){
     return points.at(-1)[1];
   };
   const line=right?[[257,150],[273,155],[288,149],[312,146],[330,148],[352,144]]:
-    [[215,126],[227,123],[236,119],[248,120],[260,126],[272,139],[291,162],[304,171],[328,167],[341,146]];
-  const ankle=right?[[259,164],[268,161],[278,153],[300,149],[321,147],[339,148],[349,152]]:
+    [[261,126],[273,139],[284,157],[304,171],[328,167],[341,146]];
+  // Extend the far knee underneath the tunic, before the upper rim of
+  // the greave. Never use the transparent heel of the raised boot as a seam.
+  const ankle=right?[[238,172],[249,163],[258,162],[268,159],[278,153],[300,149],[321,147],[339,148],[349,152]]:
     [[259,155],[271,158],[284,165],[300,172],[324,169],[333,165],[337,150],[347,146],[349,150]];
-  for(let y=line[0][0];y<=pivot;y++){
+  for(let y=ankle[0][0];y<=pivot;y++){
     const cut=edge(line,y),far=right?245:Math.round(Math.min(210,201+(y-251)*.23));
-    const shift=right?-32:-27;
+    const shift=right?edge([[238,-24],[256,-25],[276,-27],[300,-29]],y):-27;
     for(let x=70;x<226;x++){
       const dst=4*(y*sideWidth+x);
-      if(x<cut||(!right&&y>=277&&x>=far))out.writeUInt32LE(0,dst);
-      if(y<(right?257:259)||y>349||out[dst+3])continue;
+      if(y>=line[0][0]&&(x<cut||(!right&&y>=277&&x>=far)))out.writeUInt32LE(0,dst);
+      if(y>349||out[dst+3]===255)continue;
       const sample=x-shift;
       if(sample<edge(ankle,y)||sample>far)continue;
       const src=4*((y+3)*sideWidth+sample);
-      for(let k=0;k<3;k++)out[dst+k]=Math.round(buffer[src+k]*.68);
-      out[dst+3]=buffer[src+3];
+      const top=out[dst+3]/255,under=(1-top)*buffer[src+3]/255;
+      if(!under)continue;
+      for(let k=0;k<3;k++)out[dst+k]=Math.round((out[dst+k]*top+buffer[src+k]*.68*under)/(top+under));
+      out[dst+3]=Math.round((top+under)*255);
     }
   }
   // Straighten the shin beneath the knee and bring the shoulders back over

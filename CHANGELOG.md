@@ -1,5 +1,9 @@
 # Riwayat perubahan
 
+## P00 · 0.1.6
+
+- Perbaiki sambungan lutut dan sepatu belakang Aether saat diam menghadap kanan atau kiri. Uji galeri offline di Edge dan perbandingan piksel terhadap 0.1.5 menunjukkan perubahan terbatas pada kaki dalam dua pose tersebut.
+
 ## P00 · 0.1.5
 
 - Profil samping kanan dan kiri dari dua atlas pengguna. Galeri langsung menampilkan profil bila aset tersedia. Fase langkah samping mengikuti jarak tempuh. Gerak rambut dan kain mereda sesudah berhenti.
