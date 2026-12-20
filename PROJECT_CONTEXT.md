@@ -1,8 +1,6 @@
 # SEVEN SINS — The Requiem of Heaven
 
-**Pembaruan P00.** Build v0.1 ditemukan di checkout lokal sebagai file yang belum dilacak Git. Versi uji 0.1.1 dibuat terpisah dengan [data prolog](dialog/P00.id.json) dan pembuka otomatis. Jika melanjutkan di checkout lokal, cocokkan game/src/story.js dan game/src/game.js dengan data ini sebelum mengerjakan ulang prolog. Jangan menimpa pekerjaan lokal.
-
-**Baseline yang dilacak Git sebelum revisi P00:** praproduksi untuk RPG aksi pixel single-player yang dapat dimainkan offline di browser desktop. Dokumen P00–P09 dan demo dialog P01 sudah ada. Koleksi seni sudah tersedia di workspace lokal. Pekerjaan berikut saat diminta mulai adalah [build P00](BUILD_P00.md). Gunakan [panduan seni](ART_DIRECTION.md) dan [lingkungan lokal](DEVELOPMENT_ENVIRONMENT.md) seperlunya.
+**Build P00 v0.1.3** dapat dimainkan offline lewat [START_GAME.bat](START_GAME.bat) atau [game/index.html](game/index.html). Lihat [cara menjalankan dan membuat edisi lokal](README.md). Naskah [P00.id.json](dialog/P00.id.json) sama dengan sumber HTML revisi 0.1.1. Prolog mencakup pembuka otomatis, Oren, lempeng, dua panggilan Aria, manuskrip dan camp sampai api padam.
 
 ## Pegangan cerita
 
@@ -25,9 +23,7 @@ Perjalanan melewati Valtheria, Aurum, Velmora, Sylvaris, Vorath, Karnhold dan So
 
 ## Arsitektur dan verifikasi
 
-Demo berdiri dalam satu HTML. Canvas 2D menggambar lorong, pintu dan dua tokoh. Simpul percakapan, cabang dan riwayat hidup di memori JavaScript. Teks, pilihan dan riwayat menggunakan elemen HTML. Membuka ulang halaman memulai adegan dari awal. Belum ada implementasi dunia, sistem party, pertarungan, penyimpanan permanen atau menu Kredit. Contoh Godot dan Unity milik paket seni merupakan materi impor.
-
-Arah arsitektur dalam desain memisahkan koordinat dunia, gerak dan hitbox dari proyeksi kamera. Simpul naskah ber-ID stabil menyimpan syarat, cabang dan efek. Perubahan permanen diterapkan sekali dan dapat dipulihkan bersama checkpoint. Pemilihan engine dan modul produksi masih terbuka.
+Canvas 2D menggambar dunia. Modul game/src memisahkan data percakapan, quest, gerak, proyeksi kamera, aktor, efek, audio dan UI. DOM menangani pilihan, riwayat dan fokus. Progres disimpan selama sesi. Saat dialog di tungku, komposisi aktor berganti tanpa memindah koordinat collision. P01 masih berupa demo terpisah.
 
 Baseline demo diuji dari file lokal pada Chromium 159.0.8154.6 offline. Di 1366 × 768 dan 390 × 844, kedua respons Lilith mencapai tujuan 23 pasang sepatu. Nama pembicara tetap tersembunyi sebelum pintu dibuka, panah dan Enter memilih respons, H membuka riwayat cabang, Esc menutupnya, dan ulang adegan membersihkan riwayat. Pada layar sempit dengan teks besar, kedua pilihan tersusun vertikal dan utuh. Bukti lokal ada di `audit-local/dialog-1366.png` dan `audit-local/dialog-390.png`.
 

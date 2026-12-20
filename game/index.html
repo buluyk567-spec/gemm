@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171b">
+<title>Seven Sins — The Requiem of Heaven</title><link rel="icon" href="data:,"><link rel="stylesheet" href="game.css">
+<main id="stage" aria-label="Seven Sins — The Requiem of Heaven">
+<canvas id="world" width="512" height="288" aria-label="Jalur peleburan lonceng di perbatasan"></canvas>
+<div class="vignette"></div>
+<header id="hud" hidden><div class="chapter"><i class="diamond"></i><div><small id="location"></small><strong id="objective"></strong></div></div><button id="pause" aria-label="Jeda permainan">Ⅱ</button></header>
+<button id="prompt" hidden></button>
+<div id="reader" hidden><article><div class="reader-head"><span id="speaker"></span><button id="openLog" aria-label="Buka riwayat dialog">Riwayat · H</button></div><div class="words"><canvas width="128" height="144" id="illustration"></canvas><p id="line" aria-live="polite"></p></div><div id="answers"></div></article></div>
+<section id="overlay" hidden aria-label="Menu permainan"><div id="page"></div></section>
+<div id="loading">Membuka jalan ke perbatasan…</div>
+</main>
+<script src="src/config.js"></script><script src="src/dialogue-data.js"></script><script src="src/story.js"></script><script src="src/world.js"></script><script src="src/movement.js"></script><script src="src/audio.js"></script><script src="src/effects.js"></script><script src="src/actors.js"></script><script src="src/render.js"></script><script src="src/ui.js"></script><script src="src/game.js"></script>
+</html>

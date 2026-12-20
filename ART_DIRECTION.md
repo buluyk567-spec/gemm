@@ -1,5 +1,11 @@
 # Arah seni Seven Sins
 
+## Hasil uji P00 0.1.3
+
+Kamera P00 memandang perjalanan dari samping dengan ruang gerak kedalaman. Tinggi tampilan logis 240, render 3×, tokoh sekitar 53 unit dan pintu bengkel 49 unit. Aether berpijak pada titik tengah bawah sel 144 × 144, dekat baris 134. Uji potret memakai satu sumber wajah untuk tiap tokoh. Rambut cokelat, mantel merah tua, tepi perunggu dan baja redup membedakan Aether dari tudung serta celemek Oren. Pertahankan render piksel tajam saat bergerak.
+
+Uji frame aktual memperlihatkan 12 pose per arah utara dan selatan. Mantel dipendekkan untuk membuka kedua betis. Dialog memakai posisi terpisah agar kedua wajah terbaca ketika pemain berasal dari posisi bertumpuk. Pilihan mode kamera untuk bab berikutnya tetap terbuka.
+
 Children of Morta menjadi referensi umum tingkat detail, kedalaman, cahaya lokal dan kejelasan aksi. Bangun bahasa visual orisinal dari cerita Eldoria. Jangan menyalin desain tokoh, aset, lokasi, tampilan antarmuka atau adegan game rujukan.
 
 **Motif.** Gunakan bekas logam yang pernah dipanaskan, goresan huruf pada lempeng dan lingkaran lonceng. Ulangi secukupnya pada penanda interaksi dan ujung panel. Biarkan huruf R tulisan ibu menonjol pada saat pemain memeriksa nama.

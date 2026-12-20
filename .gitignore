@@ -1,3 +1,6 @@
 # Koleksi lokal kreator dan keluaran audit yang dapat dibuat ulang.
 /ASSETS/
 /audit-local/
+/game/art/
+/SevenSins_v*.html
+/tools/__pycache__/

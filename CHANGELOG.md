@@ -1,5 +1,11 @@
 # Riwayat perubahan
 
+## P00 · 0.1.3
+
+- Game offline dengan dialog revisi 0.1.1, eksplorasi, dua respons Aria, interaksi camp, jeda, kredit dan ulang.
+- Aether dan Oren memakai sumber wajah bersama antara dunia dan panel. Rangka kaki, mantel dan zirah Aether dikomposisi ulang. Tambah cahaya, bayangan, debu, kabut dan gerak di tungku.
+- Uji Edge offline berhasil pada 1366 × 768 dan 390 × 844 (teks besar). Jalur dengan semua objek opsional dan jalur pendek masing-masing mencapai penutup. Edisi grafis dasar juga lulus jalur pendek. Nol error konsol pada tiga perjalanan. Pengujian gerak di Intel UHD mencatat 743 interval selama 5,17 detik, median 6,9 ms dan p95 7,1 ms, nol interval melampaui 33,3 ms. Screenshot dan data ukur lokal berada di `audit-local/qa-p00/`.
+
 ## P00 · Revisi naratif 0.1.1
 
 - Tambah pembuka Aether, tugas mengambil lonceng, asal daftar, penghapusan oleh gereja, catatan ibu dan alasan mengejar pergantian jaga. Dua pilihan panggilan Aria mendapat jawaban masing-masing.

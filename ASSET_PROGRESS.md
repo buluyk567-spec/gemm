@@ -1,5 +1,11 @@
 # Progres pemeriksaan aset
 
+## Implementasi lokal P00 · 0.1.3
+
+- [p00_cast.py](tools/p00_cast.py) menyusun wajah dari papan Skill-Art 101 dan 069 milik elie automata. Wajah yang sama mengisi potret dan kepala sprite. Oren memakai dasar Pilgrim Priest dengan celemek. Aether memakai bagian zirah Thorn Knight dari Six Kingdoms oleh GegX. Mantel merah tua, perunggu hangat, bilah baja dan gerak kaki digambar melalui kode.
+- [bake_p00.py](tools/bake_p00.py) menggabungkan pepohonan, tanah berbatu, ornamen, patung, tungku dan tenda GandalfHardcore dengan pemandangan serta properti prosedural. Lihat kredit di menu. Semua hasil yang mengandung gambar paket berada di folder lokal yang diabaikan Git.
+- Edisi dasar di repo dibuat dengan `--base` memakai [p00_base.py](tools/p00_base.py) dan komposisi prosedural tanpa memuat paket pihak ketiga. Potret dan lingkungan edisi ini lebih sederhana.
+
 ## Cakupan inisialisasi
 
 Empat folder lokal memuat 23 paket dengan 22.465 file. Dua dokumen di root membuat total 22.467 file (549.989.497 byte). Semua file dibaca untuk hash SHA-256. Ada 2.969 salinan tambahan yang identik per byte. Perhitungan ini mencakup metadata dan file kosong. Tidak ada penghapusan.
