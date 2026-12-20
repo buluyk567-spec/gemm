@@ -15,7 +15,7 @@
  let s=P00.newState(),scene=null,target=null,quiet=matchMedia("(prefers-reduced-motion: reduce)").matches,large=false;
  let origin=null,previousTime=performance.now(),clock=0,snap=true,endTimer=0;
  const keys=new Set(),buttons=(...items)=>items;
- const freeze=()=>{keys.clear();target=null;s.hero.moving=false;s.hero.settle=0;s.hero.gait=0;};
+ const freeze=()=>{keys.clear();target=null;s.hero.moving=false;s.hero.settle=0;s.hero.gait=0;s.hero.flow=0;};
  const audioState=()=>sound.update(!document.hidden&&!ui.menuName);
  function show(name,details){showcase=null;freeze();ui.showMenu(name,details);audioState();}
  function title(){
@@ -36,7 +36,7 @@
    ["Kembali",back])});}
  function credits(back){origin=back;show("credits",{eyebrow:"The Requiem of Heaven",title:"Kredit",entries:[
    ["GandalfHardcore","Pepohonan, batu, jalan makam, bangunan, tungku, tenda dan properti lingkungan dari FREE Platformer Assets."],
-   ...(P00.hasCast(art)?[["Aether dan Oren","Atlas karakter dari pemilik proyek Seven Sins. Potret, pose diam dan gerak serong diadaptasi dari kedua atlas."]]:[
+   ...(P00.hasCast(art)?[["Aether dan Oren","Atlas karakter dari pemilik proyek Seven Sins. Potret dan pose diam diadaptasi dari ilustrasi yang sama."]]:[
    ["GegX","Six Kingdoms — Free Knight Sampler. Zirah Thorn Knight diolah untuk Aether."],
    ["elie automata","Dark Fantasy Static Bundle. Pilgrim Priest untuk Oren. Wajah Elven Axe Scout dan Pilgrim Priest untuk sprite dan potret dialog."]]),
    ["Seven Sins","Naskah, komposisi lokasi, properti cerita, ilustrasi lempeng, efek, bunyi sintetis dan permainan P00."]],
@@ -96,8 +96,10 @@
    if(ui.menuName||scene||endTimer)return;
    const r=canvas.getBoundingClientRect(),room=P00.areas[s.area];
    const x=renderer.camera.x+(e.clientX-r.left)/r.width*renderer.camera.width,y=(e.clientY-r.top)/r.height*P00.config.height+(renderer.camera.top??28);
-   const dest=room.objects.find(o=>P00.available(s,o)&&Math.abs(o.x-x)<17&&y>=o.y-38&&y<o.y+10);
-   target={x:dest?dest.x:Math.max(15,Math.min(room.width-15,x)),y:dest?Math.max(205,dest.y+12):Math.max(room.minY+1,Math.min(room.maxY-1,y)),id:dest?.id};
+   const dest=room.objects.find(o=>P00.available(s,o)&&Math.abs(o.x-x)<17&&y>=o.y-(o.id==="oren"?63:38)&&y<o.y+10);
+   if(dest?.id==="oren"&&P00.nearest(s)===dest){interact();return;}
+   const standOff=dest?.id==="oren"?(s.hero.x<dest.x?-22:22):0;
+   target={x:dest?dest.x+standOff:Math.max(15,Math.min(room.width-15,x)),y:dest?Math.max(205,dest.y+12):Math.max(room.minY+1,Math.min(room.maxY-1,y)),id:dest?.id};
  });
  function update(dt){
    const down=(a,b)=>keys.has(a)||keys.has(b);
@@ -110,6 +112,7 @@
      else if(Math.abs(target.y-h.y)>2){dx=0;dy=Math.sign(target.y-h.y);}
      else{const id=target.id;target=null;if(id&&P00.nearest(s)?.id===id)interact();return;}
    }
+   s.hero.profiles=art.traveller.width===2464;
    P00.walk(s,dx,dy,dt,keys.has("shift"));
  }
  function frame(now){

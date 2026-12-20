@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 target = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT/'game/index.html'
-out = ROOT/'audit-local/qa-014'
+out = ROOT/'audit-local/qa-015'
 out.mkdir(parents=True, exist_ok=True)
 
 with sync_playwright() as pw:

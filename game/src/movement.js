@@ -1,9 +1,15 @@
 "use strict";
+P00.stride=(run,side)=>side?(run?31:26):(run?22:P00.config.animationStride);
+P00.flow=(previous,moving,run,dt)=>{
+ const target=moving?(run?1.3:1):0;
+ return target+((previous??0)-target)*Math.exp(-dt*(moving?8:5));
+};
 P00.walk = function(s,dx,dy,dt,run=false) {
  const h=s.hero,room=P00.areas[s.area],m=Math.hypot(dx,dy);
  const wasMoving=h.moving;
  h.moving=false;
  if (!m) {
+   h.flow=P00.flow(h.flow,false,false,dt);
    if(wasMoving)h.settle=.09;
    h.settle=Math.max(0,(h.settle||0)-dt);
    if(!h.settle)h.gait=0;
@@ -19,9 +25,10 @@ P00.walk = function(s,dx,dy,dt,run=false) {
  const moved=Math.hypot(h.x-oldX,h.y-oldY);
  h.face=(Math.round(Math.atan2(dx,dy)/(Math.PI/4))+8)%8;
  h.moving=moved>.01;
+ h.flow=P00.flow(h.flow,h.moving,run,dt);
  if(h.moving){
    h.settle=0;
-   const stride=run?22:P00.config.animationStride;
+   const stride=P00.stride(run,h.profiles&&[1,2,6,7].includes(h.face));
    h.distance+=moved;
    h.gait+=moved/stride;
  }else{

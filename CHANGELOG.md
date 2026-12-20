@@ -1,5 +1,11 @@
 # Riwayat perubahan
 
+## P00 · 0.1.5
+
+- Profil samping kanan dan kiri dari dua atlas pengguna. Galeri langsung menampilkan profil bila aset tersedia. Fase langkah samping mengikuti jarak tempuh. Gerak rambut dan kain mereda sesudah berhenti.
+- Oren tetap di tungku ketika Aether mendekat. Klik menuju jarak bicara dari sisi terdekat. Saat dialog, Aether tampil di samping Oren tanpa memindahkan posisi simulasi.
+- Uji Edge offline melalui keyboard dan klik dari dua sisi, termasuk mode minim gerak. Koordinat Oren tetap (598, 190). Gerak satu detik pada simulasi 30 dan 60 FPS memberi jarak dan fase yang sama. Bukti lokal di `audit-local/qa-015/`.
+
 ## P00 · 0.1.4
 
 - Edisi lokal memakai atlas Aether dan Oren dari pemilik proyek untuk tubuh dan potret. Pose diam memiliki gerak napas, kedipan tampak depan dan anggukan saat berbicara. Oren melangkah untuk memberi ruang. Variasi lari memakai siklus jalan dengan ritme, panjang langkah, kemiringan serong dan angkatan tubuh yang berbeda.

@@ -69,6 +69,10 @@ Gunakan bagian pemain dari `ASSETS/CREDITS_GAME.md` sebagai sumber menu. Simpan 
 
 Dua paket Elie memiliki LICENSE, GandalfHardcore memiliki READ ME, Malek memiliki LICENSE, GegX mencantumkan ketentuan di README, Frostwindz menyertakan perjanjian DOCX dan Sky-Isle memiliki LICENSE. File izin CraftPix menunjuk ke halaman lisensi kreator. Status bukti yang masih terbuka ada di [KNOWN_ISSUES.md](KNOWN_ISSUES.md). Dokumen kredit menyebut “4 paket” tanpa dokumentasi tetapi merinci lima. Kelimanya masuk daftar tindak lanjut.
 
+## Profil samping 0.1.5
+
+Tambahkan `Aether’s six-step side-profile sprite sheet-2.png` dan `Oren’s Side-View Walking Sprite Sheet-1.png` ke folder atlas di bawah. Keduanya berasal dari pengguna, berformat RGBA 2172 × 724, enam pose kanan di atas dan enam kiri di bawah. Jaga kedua berkas tetap lokal. Set lengkap menghasilkan lembar 2464 × 1440 per karakter. Tanpa kedua profil, pengemas tetap mendukung set 0.1.4. Jika hanya satu profil tersedia, pengemas berhenti sebelum menulis hasil.
+
 ## Atlas lokal 0.1.4
 
 Simpan `Aether’s six-step front-and-back walk cycle-2.png` dan `Oren’s Twelve-Pose Walking Sprite Atlas.png` di `ASSETS/CHARACTER/Seven Sins P00/`. Keduanya PNG RGBA 2172 × 724 kiriman pengguna. Izin redistribusi belum diverifikasi. Semua sumber dan hasil visual tetap lokal. [Pengemas](tools/pack_characters.cjs) menyelaraskan enam langkah depan dan enam belakang per karakter, membentuk pose diam dari kaki yang menapak dan menghasilkan variasi serong serta potret. Tanpa direktori ini, build lokal menggunakan pemeran 0.1.3.

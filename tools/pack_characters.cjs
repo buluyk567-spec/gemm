@@ -1,4 +1,4 @@
-// Pack the two player-supplied 2172×724 atlases. The original PNGs stay local.
+// Pack the player-supplied 2172×724 atlases. The original PNGs stay local.
 const path = require('node:path');
 const fs = require('node:fs/promises');
 const sharp = require(require.resolve('sharp', {paths:[__dirname,'C:/GameDev/gemm/npm']}));
@@ -7,6 +7,82 @@ const source = path.join(root, 'ASSETS', 'CHARACTER', 'Seven Sins P00');
 const target = path.join(root, 'game', 'art');
 const width = 224, height = 360, pivot = 352;
 const raw = {width, height, channels:4};
+const sideWidth=352;
+const profiles={
+  traveller:{
+    file:'Aether’s six-step side-profile sprite sheet-2.png',
+    centers:[[214,577,938,1303,1664,2027],[169,533,895,1257,1619,1982]],
+    soles:[[343,345,345,345,345,345],[346,347,347,346,347,347]],
+    stand:[2,5]
+  },
+  keeper:{
+    file:'Oren’s Side-View Walking Sprite Sheet-1.png',
+    centers:[[203,566,927,1289,1652,2015],[202,566,931,1289,1653,2014]],
+    soles:[[348,349,349,348,349,349],[347,348,348,347,348,348]],
+    stand:[2,2]
+  }
+};
+
+function profile(pixels,meta,row,i,standing){
+  const buffer=Buffer.alloc(sideWidth*height*4);
+  const foot=meta.soles[row][i],center=meta.centers[row][i];
+  // Give the planted foot a fixed baseline. The head rises at each passing pose.
+  const rise=standing?0:[0,2,5,0,2,5][i];
+  for(let y=0;y<=pivot;y++){
+    const sy=Math.round(y*foot/pivot+rise*(1-Math.max(0,y-150)/(pivot-150)));
+    for(let x=0;x<sideWidth;x++){
+      const sx=center+x-sideWidth/2;
+      if(sx<0||sx>=2172)continue;
+      const src=4*((row*362+sy)*2172+sx),alpha=pixels[src+3];
+      if(alpha<88)continue;
+      const dst=4*(y*sideWidth+x);
+      buffer.writeUInt32LE(pixels.readUInt32LE(src),dst);
+      buffer[dst+3]=alpha>=187?255:Math.round(255*(alpha-88)/99);
+    }
+  }
+  return standing&&meta===profiles.traveller?plantBoot(buffer,row===0):buffer;
+}
+
+// The passing poses have a raised rear heel. Retain the near leg, then place
+// another copy of its greave behind it in shadow for a relaxed stance.
+function plantBoot(buffer,right){
+  const out=Buffer.from(buffer);
+  const edge=(points,y)=>{
+    for(let i=1;i<points.length;i++){
+      const [a,b]=points[i-1],[c,d]=points[i];
+      if(y<=c)return Math.round(b+(d-b)*(y-a)/(c-a));
+    }
+    return points.at(-1)[1];
+  };
+  const line=right?[[257,150],[273,155],[288,149],[312,146],[330,148],[352,144]]:
+    [[215,126],[227,123],[236,119],[248,120],[260,126],[272,139],[291,162],[304,171],[328,167],[341,146]];
+  const ankle=right?[[259,164],[268,161],[278,153],[300,149],[321,147],[339,148],[349,152]]:
+    [[259,155],[271,158],[284,165],[300,172],[324,169],[333,165],[337,150],[347,146],[349,150]];
+  for(let y=line[0][0];y<=pivot;y++){
+    const cut=edge(line,y),far=right?245:Math.round(Math.min(210,201+(y-251)*.23));
+    const shift=right?-32:-27;
+    for(let x=70;x<226;x++){
+      const dst=4*(y*sideWidth+x);
+      if(x<cut||(!right&&y>=277&&x>=far))out.writeUInt32LE(0,dst);
+      if(y<(right?257:259)||y>349||out[dst+3])continue;
+      const sample=x-shift;
+      if(sample<edge(ankle,y)||sample>far)continue;
+      const src=4*((y+3)*sideWidth+sample);
+      for(let k=0;k<3;k++)out[dst+k]=Math.round(buffer[src+k]*.68);
+      out[dst+3]=buffer[src+3];
+    }
+  }
+  // Straighten the shin beneath the knee and bring the shoulders back over
+  // the grounded boots. Keep the toes and the sword at their original angle.
+  const stand=Buffer.alloc(out.length);
+  for(let y=0;y<=pivot;y++){
+    const shift=right?edge([[0,-10],[70,-10],[152,-3],[256,-4],[300,15],[352,15]],y)
+       :edge([[0,9],[65,9],[175,0],[265,0],[308,-14],[352,-14]],y);
+    const start=y*sideWidth*4;
+    out.copy(stand,start+4*(25+shift),start+4*25,start+4*(sideWidth-25));
+  }
+  return stand;
+}
 
 // The rows on these boards are drawn by eye. Track the head and the planted boot independently.
 const actors = [
@@ -99,29 +175,43 @@ function turn(input,actor,i,side){
   return out;
 }
 
-async function pack(actor){
+async function pack(actor,withProfiles){
   const {data,info}=await sharp(path.join(source,actor.file)).ensureAlpha().raw().toBuffer({resolveWithObject:true});
   if(info.width!==2172||info.height!==724)throw Error('Periksa ukuran dan pivot '+actor.file);
-  const layers=[];
+  const layers=[],cell=withProfiles?sideWidth:width;
+  if(withProfiles){
+    const meta=profiles[actor.name];
+    const side=await sharp(path.join(source,meta.file)).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+    if(side.info.width!==2172||side.info.height!==724)throw Error('Periksa ukuran dan pivot '+meta.file);
+    for(let row=0;row<2;row++){
+      [meta.stand[row],0,1,2,3,4,5].forEach((i,col)=>{
+        const input=profile(side.data,meta,row,i,col===0);
+        layers.push({input,raw:{...raw,width:cell},left:col*cell,top:height*(3-row)});
+      });
+    }
+  }
   let portrait;
   for(let row=0;row<2;row++){
     const steps=actor.centers[row].map((_,i)=>register(data,actor,row,i));
     const idle=rest(steps,actor,row);
-    [idle,...steps].forEach((input,i)=>layers.push({input,raw,left:width*i,top:height*row}));
+    [idle,...steps].forEach((input,i)=>layers.push({input,raw,left:cell*i+(cell-width)/2,top:height*row}));
     if(row===0){
-      for(const side of [-1,1]){
+      if(!withProfiles)for(const side of [-1,1]){
         [idle,...steps].forEach((frame,i)=>layers.push({input:turn(frame,actor,i,side),raw,left:width*i,top:height*(side<0?2:3)}));
       }
       portrait=await sharp(idle,{raw}).extract({left:48,top:0,width:128,height:144}).png().toBuffer();
     }
   }
-  const atlas=await sharp({create:{width:width*7,height:height*4,channels:4,background:'#00000000'}})
+  const atlas=await sharp({create:{width:cell*7,height:height*4,channels:4,background:'#00000000'}})
     .composite(layers).png({compressionLevel:9}).toBuffer();
   return {atlas,portrait,name:actor.name};
 }
 
 async function main(){
-  const cast=await Promise.all(actors.map(pack));
+  const files=await fs.readdir(source);
+  const found=Object.values(profiles).filter(p=>files.includes(p.file)).length;
+  if(found===1)throw Error("Atlas samping belum lengkap. Periksa nama kedua PNG.");
+  const cast=await Promise.all(actors.map(actor=>pack(actor,found===2)));
   const faces=await sharp({create:{width:256,height:144,channels:4,background:'#00000000'}})
     .composite(cast.map(({portrait},i)=>({input:portrait,left:i*128,top:0}))).png().toBuffer();
   await fs.mkdir(target,{recursive:true});

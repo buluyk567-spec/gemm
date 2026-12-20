@@ -1,6 +1,7 @@
 "use strict";
 // Cell [0] is a two-footed stance. The animation phase is measured in footsteps.
-P00.hasCast = art => [art.traveller,art.keeper].every(img=>img.width===1568 && img.height===1440);
+P00.hasCast = art => [1568,2464].includes(art.traveller.width) &&
+ [art.traveller,art.keeper].every(img=>img.width===art.traveller.width && img.height===1440);
 P00.castFrame = h => h.moving ? 1+Math.floor(h.gait*3)%6 :
   h.settle>0 ? (h.gait%2<1?2:5) : 0;
 P00.castRow = face => [0,3,3,1,1,1,2,2][face];
@@ -12,7 +13,7 @@ P00.drawCast = function(c,sheet,h,t,{height=66,quiet=false,speaking=false,lit,li
  const rise=idle?Math.round(Math.sin(cycle)*3+nod):0;
  const sway=idle?Math.round(Math.cos(cycle*.5)*2):0;
  const lift=fast&&!quiet?Math.round(Math.abs(Math.sin(h.gait*Math.PI))*7):0;
- const left=frame*224,top=row*360;
+ const width=sheet.width/7,left=frame*width,top=row*360;
  const scale=height/352;
  c.save();
  c.translate(Math.round(h.x*3)/3,Math.round(h.y*3)/3);
@@ -27,14 +28,17 @@ P00.drawCast = function(c,sheet,h,t,{height=66,quiet=false,speaking=false,lit,li
  // Keep the planted soles fixed while the chest takes a breath.
  c.imageSmoothingEnabled=scale<.95;
  c.imageSmoothingQuality="low";
+ const breeze=width===352&&!quiet;
+ const pose=breeze?P00.clothPose(sheet,left,top,row,h,t,oren):sheet;
  function paint(img){
-   if(!idle){c.drawImage(img,left,top,224,360,-112,0,224,360);return;}
+   const x=breeze?0:left,y=breeze?0:top;
+   if(!idle){c.drawImage(img,x,y,width,360,-width/2,0,width,360);return;}
    const joint=175;
-   c.drawImage(img,left,top+joint,224,360-joint,-112,joint,224,360-joint);
+   c.drawImage(img,x,y+joint,width,360-joint,-width/2,joint,width,360-joint);
    c.save();
    c.transform(1,0,-sway/joint,1-rise/joint,sway,rise);
-   c.drawImage(img,left,top,224,joint,-112,0,224,joint);
-   if(img===sheet&&row===0&&(t+(oren?2.27:0))%4.63<.115){
+   c.drawImage(img,x,y,width,joint,-width/2,0,width,joint);
+   if(img===pose&&row===0&&(t+(oren?2.27:0))%4.63<.115){
      const y=oren?46:55;
      for(const x of (oren?[-5,11]:[-7,10])){
        c.fillStyle=oren?"#bd7953":"#d29376";c.fillRect(x-4,y-2,8,4);
@@ -43,11 +47,11 @@ P00.drawCast = function(c,sheet,h,t,{height=66,quiet=false,speaking=false,lit,li
    }
    c.restore();
  }
- paint(sheet);
+ paint(pose);
  if(light>.05&&lit){
    c.globalCompositeOperation="screen";
    c.globalAlpha=light*(quiet?.23:.23+.035*Math.sin(t*4.4));
-   paint(lit);
+   paint(breeze?P00.clothPose(lit,left,top,row,h,t,oren):lit);
  }
  c.restore();
 };

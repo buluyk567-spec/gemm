@@ -8,7 +8,8 @@
 | Selesai | Uji dua jalur dialog Lilith | Kedua jalur mencapai tujuan evakuasi pada dua viewport |
 | Selesai | [Build P00](BUILD_P00.md) | v0.1.3 diuji dua jalur di Edge offline hingga akhir camp dan ulang |
 | Selesai | Karakter lokal 0.1.4 | Dua atlas, potret, pose diam, enam fase langkah per arah dan galeri interaktif |
-| Aktif | Tinjauan Aether dan Oren | Nilai pose, langkah, siluet dan ukuran lewat galeri dan percakapan sebelum melanjutkan dunia. Kandidat berikutnya adalah profil samping dan siklus lari khusus |
+| Selesai | Profil samping 0.1.5 | Dua atlas profil, gerak rambut dan kain, Oren tetap di tungku dan Aether diposisikan saat dialog |
+| Aktif | Tinjauan Aether dan Oren | Nilai langkah dan kibaran kain di galeri dan di tungku sebelum melanjutkan dunia. Pertimbangkan siklus lari khusus |
 | Berikut | Seleksi kandidat untuk 27 peran dan lokasi P00–P01 | Bandingkan proporsi, arah, klip, pijakan dan sumber kredit. Dahulukan Aether, Oren dan Lilith |
 | Berikut | Tetapkan arah seni melalui komparasi dan katalog preview | Gunakan lempeng, tungku, api camp dan pintu sel sebagai acuan. Putuskan kebutuhan aset tambahan dari hasil ini |
 | Berikut | Prototipe visual asli → evaluasi kamera → arsitektur → core gameplay | Uji perpindahan kamera, interaksi, keterbacaan, dialog teks dan kredit |

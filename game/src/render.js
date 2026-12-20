@@ -77,24 +77,13 @@ P00.Renderer=class{
    if(!quiet&&!reading&&Math.abs(s.hero.x-598)>68)c.rotate(Math.sin(t*2.9)*.085);
    this.icon(c,"bell",0,0,.54);c.restore();
    this.fx.fire(c,633,163,t,.86,quiet);
-   const gap=actor.x-598;
-   // Make room on approach without crossing in front of the visitor.
-   const clearance=!reading&&!title?Math.max(0,35-Math.abs(gap)):0;
-   const shiftOren=gap<0?clearance:-clearance;
-   const before=this.orenOffset||0;
-   const step=Math.max(-dt*80,Math.min(dt*80,shiftOren-before));
-   this.orenOffset=quiet||snap||reading?shiftOren:before+step;
-   const walking=!quiet&&!reading&&!snap&&Math.abs(step)>.01;
-   this.orenGait=walking?(this.orenGait||0)+Math.abs(step)/16:0;
-   c.save();
-   c.translate(Math.round(this.orenOffset*3)/3,0);
+   // Oren stays at the forge. Only Aether's dialogue composition changes.
    if(this.hd){
      const work=!reading&&Math.abs(actor.x-598)>68;
-     const face=walking?(step<0?6:2):work?(quiet||t%8<5?4:2):actor.x<598+this.orenOffset?6:2;
-     P00.drawCast(c,this.art.keeper,{x:598,y:190,face,moving:walking,gait:this.orenGait},t,
+     const face=work?(quiet||t%8<5?4:2):actor.x<=598?6:2;
+     P00.drawCast(c,this.art.keeper,{x:598,y:190,face,moving:false,gait:0},t,
        {height:63,oren:true,quiet,speaking:speaker==="Oren",lit:this.art.litKeeper,light:.54});
-   }else P00.drawOren(c,this.art,t,{...actor,x:actor.x-this.orenOffset},quiet,reading,speaker);
-   c.restore();
+   }else P00.drawOren(c,this.art,t,actor,quiet,reading,speaker);
    // Small oil torch near the letter, with a metal bracket and a local amber pool.
    c.fillStyle="#4f3930";c.fillRect(97,169,3,16);c.fillStyle="#a58256";c.fillRect(95,169,7,2);this.fx.fire(c,98,169,t,.42,quiet);
    if(s.phase==="plate")this.icon(c,"plate",624,200,.54);

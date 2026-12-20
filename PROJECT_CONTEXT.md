@@ -1,8 +1,8 @@
 # SEVEN SINS — The Requiem of Heaven
 
-**Build P00 v0.1.4** dapat dimainkan offline lewat [START_GAME.bat](START_GAME.bat) atau [game/index.html](game/index.html). Lihat [cara menjalankan dan membuat edisi lokal](README.md). Naskah [P00.id.json](dialog/P00.id.json) sama dengan sumber HTML revisi 0.1.1. Prolog mencakup pembuka otomatis, Oren, lempeng, dua panggilan Aria, manuskrip dan camp sampai api padam.
+**Build P00 v0.1.5** dapat dimainkan offline lewat [START_GAME.bat](START_GAME.bat) atau [game/index.html](game/index.html). Lihat [cara menjalankan dan membuat edisi lokal](README.md). Naskah [P00.id.json](dialog/P00.id.json) sama dengan sumber HTML revisi 0.1.1. Prolog mencakup pembuka otomatis, Oren, lempeng, dua panggilan Aria, manuskrip dan camp sampai api padam.
 
-Fokus saat ini pada desain karakter. Buka **Galeri karakter** edisi lokal untuk menilai kedua atlas HD, lalu uji juga dalam dialog dan eksplorasi. `game/src/character-hd.js` dipakai bersama galeri dan dunia. Tanpa atlas, jalur grafis sebelumnya tetap tersedia.
+Fokus saat ini pada desain karakter. Buka **Galeri karakter** edisi lokal untuk menilai empat atlas HD, lalu uji juga dalam dialog dan eksplorasi. `game/src/character-hd.js` dipakai bersama galeri dan dunia. Gerak kain dan rambut berada di `game/src/cloth.js`. Oren tetap di tungku saat didekati. Tanpa atlas, jalur grafis sebelumnya tetap tersedia.
 
 ## Pegangan cerita
 

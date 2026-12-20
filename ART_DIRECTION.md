@@ -1,10 +1,10 @@
 # Arah seni Seven Sins
 
-## Karakter P00 0.1.4
+## Karakter P00 0.1.5
 
 Gunakan atlas kiriman pemain sebagai acuan pixel art berpalet kaya. Kenali Aether dari rambut kastanye, syal merah bata, zirah perunggu dan bilah baja. Oren berambut perak dengan janggut, jubah arang, selempang gading dan liontin lonceng. Pertahankan kilau tepi dan lipatan halus saat menambah pose. Potret diambil dari siluet depan yang sama.
 
-Sel HD 224 × 360 berpijak di (112, 352). Tinggi logis Aether 66 dan Oren 63. Bandingkan enam fase tiap arah di **Galeri karakter**, kemudian nilai ukuran sebenarnya di tungku. Tampak kiri dan kanan merupakan adaptasi serong. Utamakan referensi profil asli untuk tahap berikutnya.
+Sel HD penuh 352 × 360 berpijak di (176, 352). Tinggi logis Aether 66 dan Oren 63. Kedua profil memiliki gambar terpisah untuk menjaga posisi pedang dan tas. Bandingkan enam fase tiap arah di **Galeri karakter**, kemudian nilai ukuran sebenarnya di tungku. Gerak rambut dibatasi di atas mata. Pangkal mantel mengikuti bahu, lalu gelombang mencapai ujung dengan jeda. Jubah pendek Oren bergerak lebih kecil. Oren boleh menoleh saat didekati, tetapi kaki tetap di dekat tungku. Saat berbicara, atur posisi visual Aether di samping Oren tanpa mengubah titik collision.
 
 ## Hasil uji P00 0.1.3
 

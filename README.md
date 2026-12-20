@@ -1,6 +1,6 @@
 # Seven Sins — The Requiem of Heaven
 
-## Prolog 0.1.4 · Lonceng yang dicuri
+## Prolog 0.1.5 · Lonceng yang dicuri
 
 Buka [START_GAME.bat](START_GAME.bat) di Windows atau [game/index.html](game/index.html) di browser desktop. Pilih **Mulai perjalanan**. Prolog berjalan langsung dari file lokal. Tutup tab untuk mengakhiri sesi.
 
@@ -17,8 +17,9 @@ Untuk membuat ulang edisi lokal, letakkan koleksi sesuai [inventaris](ASSET_PROG
 
 ```powershell
 & C:\GameDev\gemm\.venv\Scripts\python.exe tools/bake_p00.py
-& C:\GameDev\gemm\.venv\Scripts\python.exe tools/export_p00.py --html SevenSins_v0.1.4.html
-python tools/test_cast.py SevenSins_v0.1.4.html
+& C:\GameDev\gemm\.venv\Scripts\python.exe tools/export_p00.py --html SevenSins_v0.1.5.html
+python tools/test_cast.py SevenSins_v0.1.5.html
+python tools/test_forge.py SevenSins_v0.1.5.html
 ```
 
 Ekspor menyinkronkan data [dialog](dialog/P00.id.json) ke JavaScript lalu mengemas game dan ilustrasi lokal menjadi satu HTML pribadi. Uji galeri memakai Python dengan Playwright dan Edge. Untuk menghasilkan ulang grafis bawaan tanpa koleksi, gunakan `tools/bake_p00.py --base`. Simpan PNG hasil adaptasi paket, tangkapan layar dan HTML pribadi di luar Git.

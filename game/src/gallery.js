@@ -1,7 +1,7 @@
 "use strict";
 P00.Gallery = class {
  constructor(ui,art,back,quiet){
-   this.art=art;this.time=1;this.gait=0;this.mode=1;this.face=0;this.paused=quiet;
+   this.art=art;this.time=1;this.gait=0;this.flow=1;this.mode=1;this.face=art.traveller.width===2464?2:0;this.paused=quiet;
    const page=ui.page;
    const showcase=ui.text("div","",page,"showcase");
    const canvas=document.createElement("canvas");
@@ -38,11 +38,13 @@ P00.Gallery = class {
  draw(dt){
    if(!this.paused){
      this.time+=dt;
-     this.gait=(this.gait+dt*(this.mode===2?61*1.65/22:61/18))%2;
+     const run=this.mode===2,side=this.art.traveller.width===2464&&P00.castRow(this.face)>1;
+     this.flow=P00.flow(this.flow,this.mode>0,run,dt);
+     this.gait=(this.gait+dt*P00.config.walk*(run?1.65:1)/P00.stride(run,side))%2;
    }
    const c=this.c;
    c.clearRect(0,0,880,436);
-   const h={face:this.face,moving:this.mode>0,running:this.mode===2,gait:this.gait,y:393};
+   const h={face:this.face,moving:this.mode>0,running:this.mode===2,gait:this.gait,y:393,flow:this.flow};
    const frame=P00.castFrame(h);
    const label=frame?"Pose  "+String(frame).padStart(2,"0")+"  /  06":"Napas";
    if(this.progress.textContent!==label)this.progress.textContent=label;
