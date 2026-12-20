@@ -6,7 +6,7 @@
 | Selesai | Baca lima skill lokal, integrasikan cara kerja dan buat ingatan proyek | [Aturan sesi](AGENTS.md) |
 | Selesai | Inventaris file, inspeksi 23 paket dan satu representasi setiap karakter sumber | [Progres aset](ASSET_PROGRESS.md) |
 | Selesai | Uji dua jalur dialog Lilith | Kedua jalur mencapai tujuan evakuasi pada dua viewport |
-| Aktif | Penutupan tahap inisialisasi | Siap menerima arahan pembangunan dunia. Empat folder aset sudah diterima |
+| Siap dimulai | [Build P00](BUILD_P00.md) | Dari tungku Oren ke camp, dua pilihan Aria, kredit, ulang dan bukti QA. Belum diimplementasikan |
 | Berikut | Seleksi kandidat untuk 27 peran dan lokasi P00–P01 | Bandingkan proporsi, arah, klip, pijakan dan sumber kredit. Dahulukan Aether, Oren dan Lilith |
 | Berikut | Tetapkan arah seni melalui komparasi dan katalog preview | Gunakan lempeng, tungku, api camp dan pintu sel sebagai acuan. Putuskan kebutuhan aset tambahan dari hasil ini |
 | Berikut | Prototipe visual asli → evaluasi kamera → arsitektur → core gameplay | Uji perpindahan kamera, interaksi, keterbacaan, dialog teks dan kredit |

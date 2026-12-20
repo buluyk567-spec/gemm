@@ -19,3 +19,15 @@ Lima tahun setelah delapan malaikat menghancurkan Eldoria, Aether memburu tujuh 
 Gunakan kode P00 sampai P09 untuk mencari bagian yang sama di dokumen desain. P00 adalah prolog, P01–P07 perjalanan mengumpulkan kunci, P08 pertemuan dengan Lucifer, P09 epilog.
 
 **Mencoba demo.** Unduh SEL_TUJUH.html melalui tombol Download raw file di GitHub, lalu buka di browser. Gunakan klik atau panah dan Enter. H membuka riwayat. Kedua respons bisa dicoba dengan mengulangi adegan. Demo berakhir saat tujuan evakuasi muncul. Eksplorasi bebas dan combat masih berupa desain.
+
+## Persiapan produksi P00
+
+- [BUILD_P00.md](BUILD_P00.md)
+- [DEVELOPMENT_ENVIRONMENT.md](DEVELOPMENT_ENVIRONMENT.md)
+- [TOOL_USAGE_MATRIX.md](TOOL_USAGE_MATRIX.md)
+- [ART_DIRECTION.md](ART_DIRECTION.md)
+- [VISUAL_BENCHMARK.md](VISUAL_BENCHMARK.md)
+- [GAME_UI_GUIDELINES.md](GAME_UI_GUIDELINES.md)
+- [ASSET_CREATION_GUIDELINES.md](ASSET_CREATION_GUIDELINES.md)
+- [VFX_GUIDELINES.md](VFX_GUIDELINES.md)
+- [VISUAL_QA.md](VISUAL_QA.md)

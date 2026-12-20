@@ -1,6 +1,6 @@
 # SEVEN SINS — The Requiem of Heaven
 
-**Posisi saat ini:** praproduksi untuk RPG aksi pixel single-player yang dapat dimainkan offline di browser desktop. Dokumen P00–P09 dan demo dialog P01 sudah ada. Koleksi seni sudah tersedia di workspace lokal. Tahap selanjutnya menunggu arahan pengguna untuk mulai mengembangkan dunia.
+**Posisi saat ini:** praproduksi untuk RPG aksi pixel single-player yang dapat dimainkan offline di browser desktop. Dokumen P00–P09 dan demo dialog P01 sudah ada. Koleksi seni sudah tersedia di workspace lokal. Pekerjaan berikut saat diminta mulai adalah [build P00](BUILD_P00.md). Gunakan [panduan seni](ART_DIRECTION.md) dan [lingkungan lokal](DEVELOPMENT_ENVIRONMENT.md) seperlunya.
 
 ## Pegangan cerita
 
@@ -18,7 +18,7 @@ Perjalanan melewati Valtheria, Aurum, Velmora, Sylvaris, Vorath, Karnhold dan So
 | Pemicu, dua slot companion aktif, boss, keputusan, checkpoint | [Mekanik](MEKANIK.md) |
 | Komposisi kamera, kontrol baca, teks, riwayat, save dialog | [UI pixel](UI_PIXEL.md) |
 | Contoh P01 yang dapat dimainkan | [Sel tujuh](SEL_TUJUH.html) |
-| Aturan tetap dan kelima skill lokal | [AGENTS](AGENTS.md), [panduan skill](SKILLS.md) |
+| Aturan tetap dan 12 skill lokal | [AGENTS](AGENTS.md), [panduan skill](SKILLS.md) |
 | Koleksi lokal, kredit dan bukti audit | [Progres aset](ASSET_PROGRESS.md) |
 
 ## Arsitektur dan verifikasi
@@ -31,4 +31,4 @@ Baseline demo diuji dari file lokal pada Chromium 159.0.8154.6 offline. Di 1366 
 
 ## Melanjutkan sesi
 
-Baca [papan kerja](TASK_BOARD.md), [keputusan](DECISIONS.md) dan [kendala terbuka](KNOWN_ISSUES.md). Cocokkan branch dengan GitHub, lalu cek keberadaan `ASSETS/` di root. Checkout baru memerlukan koleksi lokal pengguna untuk pekerjaan visual. Ejaan folder sumber adalah `ENVIRONTMENT`. Setelah ada arahan lanjut, gunakan adegan lonceng Oren, camp pertama dan sel Lilith sebagai pembanding skala, bahan dan komposisi sebelum memproduksi map.
+Baca [papan kerja](TASK_BOARD.md), [keputusan](DECISIONS.md) dan [kendala terbuka](KNOWN_ISSUES.md). Cocokkan branch dengan GitHub, lalu cek keberadaan `ASSETS/` di root. Checkout baru memerlukan koleksi lokal pengguna untuk pekerjaan visual. Ejaan folder sumber adalah `ENVIRONTMENT`. Gunakan adegan lonceng Oren, camp pertama dan sel Lilith sebagai pembanding skala, bahan dan komposisi sebelum memproduksi map.

@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## Persiapan build P00 · 20 Desember 2026
+
+- Tambah tujuh skill lokal, panduan UI, seni, efek, pengujian dan pemilihan tools. Lihat [indeks](INDEKS.md#persiapan-produksi-p00).
+- Tutup batas tahap inisialisasi dan tetapkan lingkup prototipe yang bisa dimainkan. Belum ada perubahan runtime.
+
 ## Inisialisasi praproduksi · 20 Desember 2026
 
 - Integrasi aturan lintas sesi, pemilihan kelima skill, batas keputusan, kredit dan standar review di [AGENTS.md](AGENTS.md).

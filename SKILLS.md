@@ -12,9 +12,17 @@ Buka checkout terbaru repo ini di Codex. [AGENTS.md](AGENTS.md) mengarahkan peke
 - [$seven-sins-animation-review](.agents/skills/seven-sins-animation-review/SKILL.md) — Periksa sprite sheet dan animasi Seven Sins untuk frame bergeser, kaki meluncur, ukuran berubah, timing serangan, arah gerak, efek dan transparansi.
 - [$seven-sins-visual-quality](.agents/skills/seven-sins-visual-quality/SKILL.md) — Uji hasil render aktual game browser Seven Sins, screenshot, HUD, dialog, aksesibilitas, keterbacaan arena, performa, respons input dan regresi visual.
 
+- [$seven-sins-game-ui-design](.agents/skills/seven-sins-game-ui-design/SKILL.md) — Rancang dan uji panel dialog, pilihan, jurnal, inventory, equipment atau menu Kredit Seven Sins.
+- [$seven-sins-hud-design](.agents/skills/seven-sins-hud-design/SKILL.md) — Tata petunjuk dunia, resource, cooldown, kesehatan boss dan indikator interaksi saat bermain.
+- [$seven-sins-procedural-art](.agents/skills/seven-sins-procedural-art/SKILL.md) — Buat ornamen, tekstur, penanda dan elemen pixel prosedural melalui kode lokal yang bisa direproduksi.
+- [$seven-sins-vfx-shader](.agents/skills/seven-sins-vfx-shader/SKILL.md) — Tambahkan atau optimalkan cahaya, api, kabut, partikel dan shader sesuai runtime yang sudah dipilih.
+- [$seven-sins-game-feel](.agents/skills/seven-sins-game-feel/SKILL.md) — Tinjau respons gerak, input, kamera, bobot serangan, hitstop dan transisi kontrol setelah interaksi.
+- [$seven-sins-asset-generation](.agents/skills/seven-sins-asset-generation/SKILL.md) — Tentukan cara mengisi kekurangan aset game dan jaga bukti asal, lisensi serta kredit hasil produksi.
+- [$seven-sins-visual-art-direction-review](.agents/skills/seven-sins-visual-art-direction-review/SKILL.md) — Nilai komposisi artistik render aktual Seven Sins dan tentukan revisi visual yang paling berdampak.
+
 ## Referensi
 
-Kelima panduan ditulis khusus untuk proyek ini. Sepuluh dokumen di bawah ditautkan pada revisi tertentu untuk menjaga konsistensi. Tidak ada sinkronisasi otomatis dengan upstream. Saat memperbarui referensi, bandingkan perubahan isinya, periksa dependensi dan ketentuan lisensi sebelum mengambil kode, lalu perbarui tautan yang terkait. Proyek tidak memerlukan Phaser, Tiled, MCP maupun generator gambar untuk membaca panduan.
+Dua belas panduan ditulis khusus untuk proyek ini. Sepuluh dokumen di bawah ditautkan pada revisi tertentu untuk menjaga konsistensi. Tidak ada sinkronisasi otomatis dengan upstream. Saat memperbarui referensi, bandingkan perubahan isinya, periksa dependensi dan ketentuan lisensi sebelum mengambil kode, lalu perbarui tautan yang terkait. Proyek tidak memerlukan Phaser, Tiled, MCP maupun generator gambar untuk membaca panduan.
 
 - [openai/plugins · game-studio](https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/game-studio/skills/game-studio/SKILL.md)
 - [openai/plugins · sprite-pipeline](https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/game-studio/skills/sprite-pipeline/SKILL.md)

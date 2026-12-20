@@ -12,6 +12,14 @@ Saat tugas menyentuh aset atau visual, baca SKILL.md yang sesuai dari daftar ini
 - [$seven-sins-animation-review](.agents/skills/seven-sins-animation-review/SKILL.md) — Periksa sprite sheet dan animasi Seven Sins untuk frame bergeser, kaki meluncur, ukuran berubah, timing serangan, arah gerak, efek dan transparansi.
 - [$seven-sins-visual-quality](.agents/skills/seven-sins-visual-quality/SKILL.md) — Uji hasil render aktual game browser Seven Sins, screenshot, HUD, dialog, aksesibilitas, keterbacaan arena, performa, respons input dan regresi visual.
 
+- [$seven-sins-game-ui-design](.agents/skills/seven-sins-game-ui-design/SKILL.md) — Rancang dan uji panel dialog, pilihan, jurnal, inventory, equipment atau menu Kredit Seven Sins.
+- [$seven-sins-hud-design](.agents/skills/seven-sins-hud-design/SKILL.md) — Tata petunjuk dunia, resource, cooldown, kesehatan boss dan indikator interaksi saat bermain.
+- [$seven-sins-procedural-art](.agents/skills/seven-sins-procedural-art/SKILL.md) — Buat ornamen, tekstur, penanda dan elemen pixel prosedural melalui kode lokal yang bisa direproduksi.
+- [$seven-sins-vfx-shader](.agents/skills/seven-sins-vfx-shader/SKILL.md) — Tambahkan atau optimalkan cahaya, api, kabut, partikel dan shader sesuai runtime yang sudah dipilih.
+- [$seven-sins-game-feel](.agents/skills/seven-sins-game-feel/SKILL.md) — Tinjau respons gerak, input, kamera, bobot serangan, hitstop dan transisi kontrol setelah interaksi.
+- [$seven-sins-asset-generation](.agents/skills/seven-sins-asset-generation/SKILL.md) — Tentukan cara mengisi kekurangan aset game dan jaga bukti asal, lisensi serta kredit hasil produksi.
+- [$seven-sins-visual-art-direction-review](.agents/skills/seven-sins-visual-art-direction-review/SKILL.md) — Nilai komposisi artistik render aktual Seven Sins dan tentukan revisi visual yang paling berdampak.
+
 ## Batas proyek
 
 - Pertahankan alur P00–P09, identitas tokoh, rekrutmen dan pilihan yang sudah ada kecuali perubahan diminta. Bedakan status demo, desain dan fitur yang terbukti berjalan.
@@ -38,7 +46,11 @@ Bahas dahulu perubahan cerita utama, identitas tokoh, ending, engine, gameplay f
 | Map | Environment Design, Art Direction, Visual Quality |
 | Combat | Animation Review, Visual Quality |
 | Cinematic | Art Direction, Environment Design, Animation Review, Visual Quality |
-| UI dan dialog di layar | Art Direction, Visual Quality |
+| UI dan dialog di layar | Game UI Design, Visual Quality |
+| Penanda dan resource | HUD Design |
+| Bahan visual yang kurang | Asset Generation, lalu Procedural Art bila perlu |
+| Efek atau respons kontrol | VFX Shader atau Game Feel sesuai tugas |
+| Tinjauan komposisi aktual | Visual Art Direction Review |
 
 Gabungkan kebutuhan lintas bidang. Gunakan referensi eksternal bila diperlukan setelah menilai relevansi, keamanan dan kompatibilitasnya. Untuk teknik atau kesalahan yang terulang, catat temuan terverifikasi di [pelajaran proyek](LESSONS_LEARNED.md). Periksa dulu skill yang sudah ada sebelum memperbarui atau membuat skill lokal. Jaga standar kualitas dan pisahkan dugaan dari bukti.
 
@@ -52,6 +64,6 @@ Gabungkan kebutuhan lintas bidang. Gunakan referensi eksternal bila diperlukan s
 
 ## Urutan produksi dan ingatan proyek
 
-Lanjutkan dari audit seluruh aset, seleksi dan pengelompokan, arah visual, katalog preview, prototipe visual beraset asli, evaluasi kamera, arsitektur, core gameplay, vertical slice P00–P01, lalu bab berikutnya. Jangan melewati keputusan besar yang memerlukan pengguna. Untuk tahap inisialisasi saat ini, tunggu arahan pengguna sebelum membangun dunia.
+Inisialisasi dan inventaris awal sudah selesai. Saat diminta mulai membangun, gunakan [build P00](BUILD_P00.md). Ambil sampel terarah dari manifest. Kurasi lengkap 27 peran dan katalog global bisa dilanjutkan terpisah. Jangan ulang setup atau audit penuh tanpa kebutuhan. Pilih skill sesuai perubahan yang dikerjakan, baca panduan terkait saja dan pakai kembali bukti yang sudah ada. [Matriks alat](TOOL_USAGE_MATRIX.md) dan [lingkungan](DEVELOPMENT_ENVIRONMENT.md) memisahkan instalasi dari pemakaian. Untuk P00 gunakan prototipe lokal browser tanpa menetapkan engine produksi atau kamera utama. Lanjutkan evaluasi P01 setelah sasaran P00 tercapai.
 
 [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) memuat peta sumber dan kondisi lintas sesi. Simpan keputusan beserta alasan dan dampaknya di [DECISIONS.md](DECISIONS.md), perubahan bermakna di [CHANGELOG.md](CHANGELOG.md), status di [TASK_BOARD.md](TASK_BOARD.md), kendala terbuka di [KNOWN_ISSUES.md](KNOWN_ISSUES.md), pelajaran teruji di [LESSONS_LEARNED.md](LESSONS_LEARNED.md) dan cakupan kurasi di [ASSET_PROGRESS.md](ASSET_PROGRESS.md). Perbarui hanya catatan yang relevan agar satu fakta punya satu sumber utama di repo.
