@@ -1,5 +1,9 @@
 # Riwayat perubahan
 
+## 0.2.0 · P00 isometrik
+
+Jalan makam dan camp kini memakai bidang dua sumbu, klik dengan pencarian jalur, urutan gambar menurut pijakan dan sihir Q. Naskah memperkenalkan perisai Aria. Pertahankan 0.1.6 sebagai pembanding visual. Uji geometri dengan `node tools/test_iso.cjs`.
+
 ## P00 · 0.1.6
 
 - Perbaiki sambungan lutut dan sepatu belakang Aether saat diam menghadap kanan atau kiri. Uji galeri offline di Edge dan perbandingan piksel terhadap 0.1.5 menunjukkan perubahan terbatas pada kaki dalam dua pose tersebut.

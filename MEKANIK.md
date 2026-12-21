@@ -24,13 +24,13 @@ Draf 03. Usulan untuk prototipe single-player offline. Angka awal bisa diubah se
 
 ## Pertarungan dan tim
 
-Aether dikendalikan langsung. Serangan ringan memulihkan stamina, serangan berat mematahkan pertahanan, elak memakai stamina. Serangan berbahaya didahului penanda lantai dan bunyi. Setelah pertahanan lawan pecah, pemain dapat menyerang atau memakai jeda untuk menolong teman.
+Aether adalah penyihir jarak menengah. Gunakan proyektil dasar untuk mengisi mana, rune untuk menguasai ruang, dan perisai atau elak untuk bertahan. [Kontrol, biaya dan aturan sasaran](ISOMETRI_DAN_SIHIR.md) menjadi acuan prototipe. Saat pertahanan lawan pecah, pilih antara merapal serangan dan menolong teman. Beri tanda bahaya di lantai dan lewat bunyi.
 
 Bawa maksimal dua companion aktif. Mereka menyerang otomatis dan menghindari bahaya. Satu tombol per companion memicu kemampuan khas dengan waktu tunggu sendiri. Anggota cadangan tetap ikut adegan cerita dan menerima pengalaman penuh. Pergantian di camp gratis. Jika seorang tokoh wajib bicara, panggil dari rombongan tanpa memaksa pemain mengganti tim.
 
 | Bab | Rekrutmen | Aksi khusus | Total rombongan |
 |---|---|---|---|
-| P00 | Aether sendirian | Tangkis tepat waktu | 1 |
+| P00 | Aether sendirian | Cahaya Penuntun (Q), tanpa combat | 1 |
 | P01 | Lilith setelah evakuasi sel | Pulihkan sekutu dan bersihkan kutukan sementara | 2 |
 | P02 | Raven setelah bank runtuh | Putus aksi lawan dari belakang | 3 |
 | P03 | Elara setelah teater | Pecahkan perisai sihir di area | 4 |
@@ -51,7 +51,7 @@ Sekutu tumbang dapat ditolong dengan interaksi singkat. Kekalahan Aether mengula
 | P03 Asmodea | Ikuti pola ketukan yang dipelajari di teater. Pintu asli menampilkan pola yang sama dalam teks. | Jantung |
 | P04 Leviathan | Salinan meniru gerakan terakhir. Berhenti sejenak untuk melihat siapa yang tetap bergerak. | Cermin |
 | P05 Beelzebub | Alihkan aliran dari dua lumbung agar ia tak pulih. Katup bisa dikunci sendiri atau dijaga sekutu. | Piala |
-| P06 Sataniel | Ia membalas kombo panjang. Hentikan rentetan, tangkis serbuan, serang saat senjatanya tertancap. | Bilah |
+| P06 Sataniel | Ia membalas kombo panjang. Hentikan rentetan, elak atau tahan dengan perisai, lalu tembak saat senjatanya tertancap. | Bilah |
 | P07 Belphegor | Bergantian bangunkan sekutu dan bunyikan lonceng sebelum semua tertidur. | Jam pasir |
 | P08 Lucifer | Putus perintah palsu, pertahankan pintu, lalu pecahkan segel takhta. | Keputusan akhir |
 
@@ -59,7 +59,7 @@ Sekutu tumbang dapat ditolong dengan interaksi singkat. Kekalahan Aether mengula
 
 ### Aturan arena untuk sprite bebas
 
-Hitung tabrakan dan jangkauan di koordinat dunia. Perubahan kamera tidak mengubah hitbox, arah hadap dunia, atau jumlah musuh. Lihat [aturan kamera](UI_PIXEL.md#kamera-per-konteks). Serangan terbaca melalui bentuk di tanah, kilatan singkat yang bisa dinonaktifkan, dan label teknik. Satu animasi serang dapat dipakai ulang. Uji awal dengan durasi peringatan 0,9 detik untuk pukulan berat, lalu sesuaikan setelah uji main. Hindari menaruh informasi penting hanya pada warna atau suara.
+Hitung tabrakan dan jangkauan di koordinat dunia. Gerak kamera isometrik tidak mengubah hitbox, arah hadap dunia, atau jumlah musuh. Lihat [aturan kamera](UI_PIXEL.md#kamera-per-konteks). Serangan terbaca melalui bentuk di tanah, kilatan singkat yang bisa dinonaktifkan, dan label teknik. Satu animasi serang dapat dipakai ulang. Uji awal dengan durasi peringatan 0,9 detik untuk pukulan berat, lalu sesuaikan setelah uji main. Hindari menaruh informasi penting hanya pada warna atau suara.
 
 Kedua sekutu aktif mengikuti titik di belakang pemain dan tidak menghalangi pintu. Bila tersangkut, pindahkan ke petak aman setelah keluar dari pandangan. Dalam arena, sekutu tidak mengaktifkan pelat, membayar utang Mammon atau mengubah sasaran pantulan secara otomatis. Pemain selalu dapat menyelesaikan mekanik wajib tanpa susunan tim tertentu.
 

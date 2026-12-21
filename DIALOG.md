@@ -24,13 +24,13 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 ### Jalan makam · Lima tahun setelah jatuhnya Eldoria
 
-> **Aether** — Namaku Aether. Dulu aku tinggal di Eldoria, di rumah kecil di belakang bengkel besi ayahku.
+> **Aether** — Namaku Aether. Aku belajar sihir pelindung di Eldoria. Tempat latihanku? Halaman sempit di belakang bengkel besi Ayah.
 
 > **Aether** — Lima tahun lalu, delapan malaikat membakar kota kami. Aku sempat membawa adikku, Aria, sampai ke hutan.
 
-> **Aether** — Lucifer menunggu di sana. Katanya, asal aku meletakkan pedang, Aria boleh pergi.
+> **Aether** — Aku merapal perisai di sekeliling Aria. Lucifer berhenti tepat di tepinya. “Lepaskan perisaimu,” katanya. “Kubiarkan adikmu pergi.”
 
-> **Aether** — Aku menurut. Lucifer malah merenggut jiwa Aria di depan mataku. Sejak itu, setiap kali aku nyaris mati, aku mendengar suaranya.
+> **Aether** — Begitu perisaiku padam, Lucifer merenggut jiwa Aria di depan mataku. Sejak itu, setiap kali aku nyaris mati, aku mendengar suaranya.
 
 > **Aether** — Sejak malam itu aku terus mencari Aria. Kalau uangku habis, kuambil pekerjaan apa saja yang kutemui di jalan.
 
@@ -855,7 +855,7 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 **Pilih.**
 
-- **“Ya.”** Sataniel tertawa. “Kalau begitu, turunkan pedangmu.” *Aether mengenali syarat yang sama dari hutan.* “Aku sudah pernah membayar semahal itu untuk satu janji.”
+- **“Ya.”** Sataniel tertawa. “Kalau begitu, lepaskan perisaimu.” *Aether mengenali syarat yang sama dari hutan.* “Aku sudah pernah membayar semahal itu untuk satu janji.”
 - **“Aku mau dengar dari mereka yang sempat hidup karena sebelas menit itu.”** Sataniel menjawab, “Kau pikir mereka ada di sini untuk mendengar dia memanggilmu?”
 
 *Sesudah kemenangan, beri kendali untuk berjalan kembali ke pintu air. Kaiden menunggu.*
@@ -916,7 +916,7 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 *Pemain memasuki ingatan. Beri kendali untuk berjalan mendekati Aria. Tidak ada syarat menekan tombol pada waktu tertentu.*
 
-> **Lucifer** — Letakkan pedangmu. Bersumpahlah kau tak akan mengangkatnya melawan langit. Adikmu akan tetap hidup.
+> **Lucifer** — Lepaskan perisaimu. Bersumpahlah kau tak akan memakai sihirmu melawan langit. Kubiarkan adikmu pergi.
 
 > **Aether muda** — Aku bersumpah. Sekarang biarkan kami pergi.
 
@@ -975,7 +975,7 @@ Bagian bertanda **Opsional** memperdalam percakapan. **Pilih** memutar satu caba
 
 ### Camp terakhir · Giliran jaga
 
-*Ingatkan pemain pada camp P00 lewat panci dan api unggun. Sudut kamera bebas. Jika Raven bertahan, mainkan dua baris ini.*
+*Ingatkan pemain pada camp P00 lewat panci dan api unggun. Pertahankan komposisi isometrik. Jika Raven bertahan, mainkan dua baris ini.*
 
 > **Raven** — Kaiden, ini sup atau air cucian zirah?
 

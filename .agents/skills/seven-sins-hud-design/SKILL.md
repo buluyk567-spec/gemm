@@ -13,4 +13,4 @@ Daftar informasi yang benar-benar perlu diketahui pemain pada keadaan sekarang. 
 
 ## Hasil dan verifikasi
 
-Uji dua sasaran berdekatan, sasaran keluar layar dan perubahan kamera. Tunjukkan bukti HUD sebelum dan sesudah interaksi. Hindari menampilkan statistik yang belum hidup. Catat bagian yang tidak dapat diuji. Gunakan [referensi proyek](../../../SKILLS.md#referensi) bila memerlukan rincian tambahan.
+Uji dua sasaran berdekatan, sasaran keluar layar dan pan isometrik dan biaya sihir. Tunjukkan bukti HUD sebelum dan sesudah interaksi. Hindari menampilkan statistik yang belum hidup. Catat bagian yang tidak dapat diuji. Gunakan [referensi proyek](../../../SKILLS.md#referensi) bila memerlukan rincian tambahan.

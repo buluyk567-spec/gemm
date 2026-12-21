@@ -1,5 +1,7 @@
 # Cahaya, efek dan respons kontrol
 
+Untuk Aether ikuti [tahap rapalan dan validasi efek lokal](ISOMETRI_DAN_SIHIR.md). Uji cahaya penuntun, proyektil, perisai dan area di atas tanah isometrik.
+
 ## Uji pertama
 
 Mulai dengan sumber cahaya tungku di belakang logam dan satu titik terang di dekat lempeng. Bandingkan adegan diam dengan versi yang radiusnya berfluktuasi pelan. Simpan mask cahaya yang dapat dipakai ulang. Partikel harus berakhir dan kembali ke pool. Ganti perhitungan berbasis frame dengan waktu yang berlalu. Hentikan simulasi berat saat tab tidak aktif.

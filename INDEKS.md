@@ -14,7 +14,7 @@ Lima tahun setelah delapan malaikat menghancurkan Eldoria, Aether memburu tujuh 
 | [UI_PIXEL.md](UI_PIXEL.md) | Panel dialog, kontrol, adegan dan batas implementasi |
 | [SEL_TUJUH.html](SEL_TUJUH.html) | Demo interaktif pertemuan Aether dan Lilith di P01 |
 
-[Kamera fleksibel](UI_PIXEL.md#kamera-per-konteks) mendukung rancangan kombinasi side view, third person dan top-down. Mode yang akan diimplementasikan masih terbuka.
+[Isometri dan sihir Aether](ISOMETRI_DAN_SIHIR.md) berlaku di seluruh gameplay. Lihat [penyutradaraan](UI_PIXEL.md#kamera-per-konteks).
 
 Gunakan kode P00 sampai P09 untuk mencari bagian yang sama di dokumen desain. P00 adalah prolog, P01–P07 perjalanan mengumpulkan kunci, P08 pertemuan dengan Lucifer, P09 epilog.
 

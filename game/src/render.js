@@ -51,53 +51,105 @@ P00.Renderer=class{
   if(kind==="aether"||kind==="oren")c.drawImage(this.art.faces,kind==="oren"?128:0,0,128,144,0,0,128,144);
   else this.icon(c,kind,64,75,3.1);
  }
- camp(c){
-  const oval=(x,y,w,h,col)=>{c.fillStyle=col;c.beginPath();c.ellipse(x,y,w,h,0,0,7);c.fill();};
-  oval(342,196,18,5,"#21272b");for(let i=0;i<10;i++){const a=i*.63;oval(Math.round(341+14*Math.cos(a)),Math.round(194+3*Math.sin(a)),3,2,i%2?"#686760":"#565856");}
-  c.fillStyle="#855f44";c.fillRect(332,191,18,3);c.fillStyle="#c39465";c.fillRect(337,194,12,1);
-  this.icon(c,"coins",234,187,.57);this.icon(c,"sigil",274,193,.63);this.icon(c,"soup",381,190,.66);
-  oval(399,198,5,2,"#b2997b");oval(399,197,4,1,"#624a41");this.icon(c,"plate",431,198,.62);
-  // An empty blanket across the fire makes the second helping visible in the world.
-  c.fillStyle="#544748";c.fillRect(404,209,28,5);c.fillStyle="#846e5e";c.fillRect(404,209,28,1);
+ // Cache the stone causeway once per location. One world tile projects to 64 × 32.
+ terrain(room,night){
+  if(this.room===room)return;
+  this.room=room;
+  const n=room.size,layer=document.createElement("canvas");
+  layer.width=2*n+2;layer.height=n+24;
+  const c=layer.getContext("2d");c.translate(n+1,1);
+  let seed=703;
+  const roll=max=>{seed=seed*16807%2147483647;return seed%max;};
+  for(let x=16;x<n;x+=32)for(let y=16;y<n;y+=32){
+    const p=P00.iso(x,y),edge=x===16||y===16||x===n-16||y===n-16;
+    const path=Math.abs(x+y-(night?256:416))<70;
+    const colors=night?["#333846","#353b49","#393d49"]:path?["#625951","#675e55","#5e5853"]:["#42494a","#474c4a","#424747"];
+    c.save();c.translate(p.x,p.y);
+    const face=colors[roll(3)];
+    for(let j=-16;j<16;j++){
+      const w=32-Math.abs(2*j+1);
+      c.fillStyle="#191d27";c.fillRect(-w,j,2*w,19);
+      c.fillStyle=j<0?(edge?"#9d8971":"#77716a"):"#252833";c.fillRect(-w,j,2*w,1);
+      c.fillStyle=face;c.fillRect(1-w,j,2*w-2,1);
+    }
+    for(let i=0;i<46;i++){
+      const u=roll(28)-14,v=roll(28)-14;
+      c.fillStyle=i%3?"#100e182b":"#ffe3bc20";c.fillRect(u-v,Math.floor((u+v)/2),roll(5)+1,1);
+    }
+    if(!path&&roll(3))for(let i=0;i<18;i++){
+      const a=roll(26)-13,b=roll(8),h=roll(6)+1;
+      c.fillStyle=i%3?"#293834":"#73744e";c.fillRect(a,b-h,1,h);
+    }
+    c.restore();
+  }
+  this.floor=layer;
  }
- draw(s,t,dt,{title=false,quiet=false,reading=false,snap=false,speaker="",dialog=false}={}){
-  const c=this.c,cam=this.camera,room=P00.areas[s.area],night=s.area==="camp";
-  // Stage the exchange beside the forge without moving the player's collision point.
-  const actor=reading?{...s.hero,x:550,y:198,face:2}:s.hero;
-  const interest=title?604:(reading?584:s.hero.x);
-  cam.follow(interest,room.width,dt,snap||title);
-  const shift=dialog?48:28;
-  cam.top=snap||quiet?shift:(cam.top??shift)+(shift-(cam.top??shift))*(1-Math.exp(-dt*11));
-  c.setTransform(3,0,0,3,0,-Math.round(cam.top)*3);
-  const left=Math.round(cam.x);c.fillStyle="#1d2732";c.fillRect(0,0,cam.width,288);
-  c.save();c.translate(-left,0);c.drawImage(night?this.art.camp:this.art.road,0,0);
-  if(night){this.camp(c);if(!s.extinguished)this.fx.fire(c,341,193,t,1.05,quiet);}
-  else{
-   c.save();c.translate(618,169);
-   if(!quiet&&!reading&&Math.abs(s.hero.x-598)>68)c.rotate(Math.sin(t*2.9)*.085);
-   this.icon(c,"bell",0,0,.54);c.restore();
-   this.fx.fire(c,633,163,t,.86,quiet);
-   // Oren stays at the forge. Only Aether's dialogue composition changes.
-   if(this.hd){
-     const work=!reading&&Math.abs(actor.x-598)>68;
-     const face=work?(quiet||t%8<5?4:2):actor.x<=598?6:2;
-     P00.drawCast(c,this.art.keeper,{x:598,y:190,face,moving:false,gait:0},t,
-       {height:63,oren:true,quiet,speaking:speaker==="Oren",lit:this.art.litKeeper,light:.54});
-   }else P00.drawOren(c,this.art,t,actor,quiet,reading,speaker);
-   // Small oil torch near the letter, with a metal bracket and a local amber pool.
-   c.fillStyle="#4f3930";c.fillRect(97,169,3,16);c.fillStyle="#a58256";c.fillRect(95,169,7,2);this.fx.fire(c,98,169,t,.42,quiet);
-   if(s.phase==="plate")this.icon(c,"plate",624,200,.54);
-   if(s.phase==="book")this.icon(c,"sigil",695,164,.56);
+ prop(c,o,s,t,quiet){
+  const box=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h);};
+  c.fillStyle="#100f1966";c.beginPath();c.ellipse(0,0,16,5,0,0,7);c.fill();
+  if(o.id==="forge"){
+    box(-12,-67,24,50,"#262732");box(-15,-68,30,5,"#766258");
+    for(let j=0;j<7;j++){
+      const w=30-Math.max(0,j-3)*4;
+      box(-w,-j*7-7,2*w,7,"#211e27");
+      for(let i=-w;i<w;i+=11){
+        box(i,-j*7-7,Math.min(10,w-i),6,(i+j)%3?"#59464a":"#70524a");
+        box(i,-j*7-7,Math.min(10,w-i),1,"#97715a");
+      }
+    }
+    box(-15,-24,30,22,"#281d23");box(-10,-29,20,8,"#281d23");
+    this.fx.fire(c,0,-4,t,1.65,quiet);this.icon(c,"bell",24,-7,.76);
+  }else if(o.id==="fire"){
+    for(let i=0;i<12;i++)box(Math.round(17*Math.cos(i*.524))-3,Math.round(8*Math.sin(i*.524))-3,6,4,i%2?"#867566":"#514e52");
+    if(!s.extinguished)this.fx.fire(c,0,0,t,1.35,quiet);
+  }else if(o.id==="route"){
+    box(-2,-36,4,36,"#593c30");box(-13,-33,29,9,"#ad7750");box(16,-31,4,5,"#dfb774");
+  }else if(o.id==="book"){
+    for(const x of [-15,11])box(x,-14,4,15,"#33252a");
+    box(-19,-21,38,9,"#694537");box(-19,-21,38,2,"#bf885a");this.icon(c,"sigil",0,-22,.65);
+  }else this.icon(c,({notes:"sigil",knock:"plate"})[o.id]||o.id,0,-5,.65);
+ }
+ draw(s,t,dt,{title,quiet,snap,speaker,dialog,reading}){
+  const c=this.c,cam=this.camera,room=P00.areas[s.area],night=s.area==="camp",h=s.hero;
+  const oren=room.objects.find(o=>o.id==="oren");
+  cam.follow(title?oren:h,dt,snap,dialog);
+  this.terrain(room,night);
+  c.fillStyle=night?"#101424":"#19232b";c.fillRect(0,0,cam.width,240);
+  c.drawImage(this.floor,-room.size-1-cam.x,-1-cam.top);
+  const hero=cam.screen(h),goal=cam.screen(P00.goal(s));
+  if(s.guide&&!dialog){
+    const dx=goal.x-hero.x,dy=goal.y-hero.y,d=Math.hypot(dx,dy);
+    c.fillStyle="#8dfdeb";
+    for(let k=quiet?8:(t*32)%10;k<d;k+=10)c.fillRect(Math.round(hero.x+k*dx/d),Math.round(hero.y+k*dy/d),3,2);
+    c.strokeStyle="#8dfdeb";c.beginPath();c.ellipse(hero.x,hero.y,23,11.5,0,0,7);c.stroke();
   }
-  if(!title){
-   const sourceX=night?341:633;
-   const light=s.extinguished?0:Math.max(0,1-Math.hypot(actor.x-sourceX,actor.y-(night?193:164))/95);
-   this.fx.steps(c,s,t,quiet);
-   if(this.hd)P00.drawCast(c,this.art.traveller,actor,t,{quiet,speaking:speaker==="Aether",lit:this.art.litTraveller,light});
-   else P00.drawAether(c,this.art,actor,t,quiet,speaker==="Aether",light);
-
+  const list=room.objects.filter(o=>o.id!=="plate"||s.phase==="plate");
+  if(!title)list.push(h);
+  for(const o of list.sort((a,b)=>a.x+a.y-b.x-b.y)){
+    const p=cam.screen(o),x=Math.round(p.x),y=Math.round(p.y);
+    c.save();c.translate(x,y);
+    if(o===h){
+      const actor={...h,x:0,y:0},source=night?"fire":"forge",lightAt=room.objects.find(v=>v.id===source);
+      const light=s.extinguished?0:Math.max(0,1-Math.hypot(h.x-lightAt.x,h.y-lightAt.y)/110);
+      if(this.hd)P00.drawCast(c,this.art.traveller,actor,t,{quiet,speaking:speaker==="Aether",lit:this.art.litTraveller,light});
+      else P00.drawAether(c,this.art,actor,t,quiet,speaker==="Aether",light);
+      const side=h.face>4?16:-16,bob=quiet?0:Math.round(2*Math.sin(3*t));
+      c.fillStyle="#48bfbf";c.fillRect(side-3,bob-37,6,6);c.fillStyle="#cefff4";c.fillRect(side-1,bob-39,2,10);
+    }else{
+      if(y>hero.y&&y-hero.y<80&&Math.abs(x-hero.x)<32&&!title)c.globalAlpha=.46;
+      if(o===oren){
+        if(this.hd)P00.drawCast(c,this.art.keeper,{x:0,y:0,face:title?0:P00.facing(h.x-o.x,h.y-o.y),moving:false,gait:0},t,
+          {height:63,oren:true,quiet,speaking:speaker==="Oren",lit:this.art.litKeeper,light:.54});
+        else P00.drawOren(c,this.art,t,{x:hero.x-x,y:hero.y-y},quiet,reading,speaker);
+      }else this.prop(c,o,s,t,quiet);
+    }
+    c.restore();
   }
-  c.restore();this.fx.haze(c,cam.width,t,night,quiet,left);this.fx.air(c,cam.width,t,night,quiet,left);
-  c.save();c.translate(0,Math.round(cam.top)-48);this.fx.foreground(c,cam.width,left,t,quiet,night);c.restore();
+  if(!dialog&&!title){
+    const x=Math.max(10,Math.min(cam.width-10,Math.round(goal.x))),y=Math.max(43,Math.min(228,Math.round(goal.y)-(s.phase==="oren"?73:40)));
+    c.fillStyle=s.guide?"#93fff2":"#ffe299";
+    for(let i=-4;i<=4;i++)c.fillRect(x-4+Math.abs(i),y+i,9-2*Math.abs(i),1);
+  }
+  this.fx.air(c,cam.width,t,night,quiet,cam.x);
  }
 };

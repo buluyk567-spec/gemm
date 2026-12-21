@@ -22,7 +22,7 @@
    scene=null;s=P00.newState();endTimer=0;snap=true;
    show("title",{eyebrow:"Prolog  /  Eldoria",title:"Seven Sins",text:"Lonceng yang dicuri",buttons:buttons(
      ["Mulai perjalanan",start],...galleryLink(title),["Pengaturan",()=>settings(title)],["Kredit",()=>credits(title)]),
-     hint:"WASD / Panah  ·  Bergerak       Shift  ·  Lari       E  ·  Periksa       Esc  ·  Jeda"});
+     hint:"WASD / Panah  ·  Bergerak       Q  ·  Cahaya penuntun       E  ·  Periksa       Esc  ·  Jeda"});
  }
  function start(){s=P00.newState();renderer.fx.resetSteps();scene=null;endTimer=0;clock=0;snap=true;freeze();scene={id:"intro",index:0,nodes:P00.story.intro.slice(),retry:false};present(true);audioState();}
  function resume(){ui.hideMenu();freeze();if(scene)present(false);else ui.exploration(s,P00.nearest(s),renderer.camera);audioState();}
@@ -35,7 +35,7 @@
    ["Gerak efek · "+(quiet?"Ringan":"Normal"),()=>{quiet=!quiet;settings(back);ui.page.querySelectorAll("button")[2].focus();}],
    ["Kembali",back])});}
  function credits(back){origin=back;show("credits",{eyebrow:"The Requiem of Heaven",title:"Kredit",entries:[
-   ["GandalfHardcore","Pepohonan, batu, jalan makam, bangunan, tungku, tenda dan properti lingkungan dari FREE Platformer Assets."],
+   ["Seven Sins","Lantai isometrik, tungku dan cahaya penuntun."],
    ...(P00.hasCast(art)?[["Aether dan Oren","Atlas karakter dari pemilik proyek Seven Sins. Potret dan pose diam diadaptasi dari ilustrasi yang sama."]]:[
    ["GegX","Six Kingdoms — Free Knight Sampler. Zirah Thorn Knight diolah untuk Aether."],
    ["elie automata","Dark Fantasy Static Bundle. Pilgrim Priest untuk Oren. Wajah Elven Axe Scout dan Pilgrim Priest untuk sprite dan potret dialog."]]),
@@ -54,7 +54,7 @@
  }
  function present(record){
    const node=scene.nodes[scene.index];
-   if(["oren","plate","book"].includes(scene.id)&&["Oren","Aether"].includes(node.who))s.hero.face=s.hero.x<598?2:6;
+   if(["oren","plate","book"].includes(scene.id)&&["Oren","Aether"].includes(node.who)){const o=P00.areas.road.objects.find(o=>o.id==="oren");s.hero.face=P00.facing(o.x-s.hero.x,o.y-s.hero.y);}
    if(record){s.history.push([node.who,node.text]);if(node.text==="Sepuluh.")sound.tone(680,.8);if(node.who==="Sandi pada logam")sound.tone(390,.6);}
    let actions;
    if(node.choices)actions=node.choices.map(option=>[option.label,()=>{
@@ -66,7 +66,7 @@
    ui.dialogue(reading,actions,renderer,!!(node.choices||node.match||node.confirmFire));
  }
  function interact(){if(ui.menuName||scene||endTimer)return;const o=P00.nearest(s);if(!o)return;
-   freeze();s.hero.face=o.x>=s.hero.x?2:6;scene={id:o.id,index:0,nodes:P00.story[o.id].slice(),retry:false};present(true);}
+   freeze();s.hero.face=P00.facing(o.x-s.hero.x,o.y-s.hero.y);scene={id:o.id,index:0,nodes:P00.story[o.id].slice(),retry:false};present(true);}
  ui.prompt.onclick=interact;document.querySelector("#pause").onclick=pause;document.querySelector("#openLog").onclick=()=>history(resume);
  const isMove=k=>["arrowleft","arrowright","arrowup","arrowdown","w","a","s","d"].includes(k);
  document.addEventListener("keydown",e=>{
@@ -85,6 +85,7 @@
      else if((k==="enter"||k===" ")&&idx<0&&document.activeElement.tagName!=="BUTTON"){e.preventDefault();items[0]?.focus();}
      return;
    }
+   if(k==="q"&&!e.repeat&&!s.guide){s.guide=3;sound.tone(540,.35);}
    if(k==="shift")keys.add(k);
    if(isMove(k)){e.preventDefault();keys.add(k);target=null;}
    if(k==="e"){e.preventDefault();interact();}
@@ -95,22 +96,27 @@
  canvas.addEventListener("pointerdown",e=>{
    if(ui.menuName||scene||endTimer)return;
    const r=canvas.getBoundingClientRect(),room=P00.areas[s.area];
-   const x=renderer.camera.x+(e.clientX-r.left)/r.width*renderer.camera.width,y=(e.clientY-r.top)/r.height*P00.config.height+(renderer.camera.top??28);
-   const dest=room.objects.find(o=>P00.available(s,o)&&Math.abs(o.x-x)<17&&y>=o.y-(o.id==="oren"?63:38)&&y<o.y+10);
-   if(dest?.id==="oren"&&P00.nearest(s)===dest){interact();return;}
-   const standOff=dest?.id==="oren"?(s.hero.x<dest.x?-22:22):0;
-   target={x:dest?dest.x+standOff:Math.max(15,Math.min(room.width-15,x)),y:dest?Math.max(205,dest.y+12):Math.max(room.minY+1,Math.min(room.maxY-1,y)),id:dest?.id};
+   const cam=renderer.camera,x=(e.clientX-r.left)/r.width*cam.width,y=(e.clientY-r.top)/r.height*P00.config.height;
+   const dest=room.objects.find(o=>{
+     const p=cam.screen(o);
+     return P00.available(s,o)&&Math.abs(p.x-x)<17&&y>=p.y-(o.id==="oren"?65:36)&&y<p.y+10;
+   });
+   target=P00.routeTo(s,dest||cam.world(x,y));
  });
  function update(dt){
-   const down=(a,b)=>keys.has(a)||keys.has(b);
-   let dx=Number(down("d","arrowright"))-Number(down("a","arrowleft")),dy=Number(down("s","arrowdown"))-Number(down("w","arrowup"));
+   s.guide=Math.max(0,(s.guide||0)-dt);
+   const down=(a,b)=>Number(keys.has(a)||keys.has(b));
+   let {x:dx,y:dy}=P00.inverse(down("d","arrowright")-down("a","arrowleft"),down("s","arrowdown")-down("w","arrowup"));
    if(target){
-     const h=s.hero,dist=target.x-h.x;
-     // Cross the open middle of the road before approaching the object's footing.
-     if(Math.abs(dist)>6 && h.y<207){dx=0;dy=1;}
-     else if(Math.abs(dist)>2){dx=Math.sign(dist);dy=0;}
-     else if(Math.abs(target.y-h.y)>2){dx=0;dy=Math.sign(target.y-h.y);}
-     else{const id=target.id;target=null;if(id&&P00.nearest(s)?.id===id)interact();return;}
+     const next=target.path.at(-1),h=s.hero;
+     if(!next){
+       const id=target.id;target=null;
+       if(id&&P00.nearest(s)?.id===id){interact();return;}
+     }else{
+       dx=next.x-h.x;dy=next.y-h.y;
+       const time=Math.hypot(dx,dy)/(P00.config.walk*(keys.has("shift")?1.65:1));
+       if(time<=dt){dt=time;target.path.pop();}
+     }
    }
    s.hero.profiles=art.traveller.width===2464;
    P00.walk(s,dx,dy,dt,keys.has("shift"));

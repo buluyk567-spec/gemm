@@ -12,7 +12,7 @@ description: "Periksa sprite sheet dan animasi Seven Sins untuk frame bergeser, 
 5. Jika arah tidak lengkap, periksa tangan senjata dan simbol asimetris sebelum membalik sprite. Untuk karakter tanpa pose pelukan, gunakan pendekatan dua titik pijak seperti SEL_TUJUH.html. Jangan mengarang frame yang hilang.
 6. Laporkan path, animasi, indeks frame, gejala, bukti, usulan dan hasil retest. Gunakan hanya langkah inspeksi dari referensi generatif selama pengguna belum meminta pembuatan gambar.
 
-Periksa arah sprite dan orientasi senjata untuk setiap tampilan yang tersedia. Saat kamera beralih di tengah aksi, pertahankan fase animasi dan waktu kontak.
+Periksa delapan arah, pijakan dan titik lepas sihir dari tangan Aether. Pertahankan fase animasi saat kamera mengikuti gerak.
 
 ## Bacaan opsional
 

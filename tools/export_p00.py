@@ -20,8 +20,8 @@ if options.html:
     def inline(match):
         js = (GAME/match[1]).read_text(encoding="utf-8")
         if match[1] == "src/config.js":
-            png = {p.stem:"data:image/png;base64,"+base64.b64encode(p.read_bytes()).decode() for p in (GAME/"art").glob("*.png")}
-            required = {"road","camp","faces","keeper","traveller"}
+            png = {p.stem:"data:image/png;base64,"+base64.b64encode(p.read_bytes()).decode() for p in (GAME/"art").glob("*.png") if p.stem in {"faces","keeper","traveller"}}
+            required = {"faces","keeper","traveller"}
             if not required.issubset(png):
                 raise SystemExit("Bangun gambar lokal dengan tools/bake_p00.py dahulu.")
             js = js.replace('baseOnly ? "base/"+key+".png" : "art/"+key+".png"',json.dumps(png)+'[key]')

@@ -42,11 +42,11 @@ Semua companion yang bertahan menyertai perjalanan meski sedang menjadi cadangan
 
 *Tokoh utama*
 
-Murid kesatria yang selamat ketika delapan malaikat menghancurkan Eldoria. Lima tahun memburu pelaku, ia masih memasak terlalu banyak untuk satu orang.
+Penyihir yang belajar merapal perisai di halaman bengkel ayahnya. Ia selamat saat delapan malaikat menghancurkan Eldoria. Lima tahun memburu pelaku, ia masih memasak terlalu banyak untuk satu orang.
 
 - **Sifat** — Waspada, keras kepala, memperhatikan kebutuhan kecil orang lain bahkan saat ia menolak bicara.
-- **Konflik pribadi** — Sudut pandang pemain. Ia menyalahkan dirinya karena menurunkan pedang demi Aria. Kepercayaannya kepada rombongan tumbuh saat ia belajar menyerahkan giliran jaga.
-- **Fungsi** — Mengendalikan pertarungan, memilih nasib warga, membawa tujuh kunci dan memutuskan harga kepulangan keluarganya.
+- **Konflik pribadi** — Sudut pandang pemain. Ia menyalahkan dirinya karena melepas perisai demi Aria. Kepercayaannya kepada rombongan tumbuh saat ia belajar menyerahkan giliran jaga.
+- **Fungsi** — Mengendalikan ruang dengan rune, proyektil dan perisai, memilih nasib warga, membawa tujuh kunci dan memutuskan harga kepulangan keluarganya.
 - **Lokasi dan kemunculan** — Eldoria dalam kilas balik. Dimainkan sejak P00, melewati tujuh kerajaan hingga Elysium P08 dan epilog P09.
 
 ### Aria
@@ -316,7 +316,7 @@ Membunuh ayah Aether di pintu air. Mempertahankan perang antarketurunan Eldoria.
 
 - **Sifat** — Agresif, suka memancing emosi dan menjadikan kesedihan lawan sebagai senjata.
 - **Hubungan dengan Aether** — Sasaran dendam pribadi Aether yang menawarkan kata-kata terakhir ayahnya demi merebut perhatiannya dari para penyintas.
-- **Fungsi** — Boss keenam. Ia membalas kombo panjang. Tangkis serbuan dan serang saat senjatanya tersangkut.
+- **Fungsi** — Boss keenam. Ia membalas kombo panjang. Elak atau tahan serbuan dengan perisai lalu lepaskan proyektil saat senjatanya tersangkut.
 - **Lokasi dan kemunculan** — Pintu air Eldoria pada malam pembantaian. Jalur duel Karnhold P06.
 
 ### Belphegor
@@ -337,6 +337,6 @@ Menidurkan pengungsi Eldoria di jalur pelarian. Menguasai Somnia melalui mimpi y
 Dalang penghancuran Eldoria. Arsip mencatat delapan belas percobaan terdahulu untuk menemukan manusia yang kehendaknya sanggup memberlakukan satu keputusan abadi.
 
 - **Sifat** — Tenang, sabar, memelintir janji dan memakai kasih sayang orang sebagai alat tawar.
-- **Hubungan dengan Aether** — Memaksa Aether meletakkan pedang, mencabut jiwa Aria dan mengutuknya. Menunggu sampai Aether memiliki keluarga baru untuk ditukar dengan keluarga lamanya.
+- **Hubungan dengan Aether** — Memaksa Aether melepas perisai, mencabut jiwa Aria dan mengutuknya. Menunggu sampai Aether memiliki keluarga baru untuk ditukar dengan keluarga lamanya.
 - **Fungsi** — Memalsukan perintah, menyerang pintu tahanan dan meniru teknik para penguasa. Kekalahannya membuka keputusan terakhir tentang takhta.
 - **Lokasi dan kemunculan** — Batas hutan Eldoria dalam masa lalu, ingatan Somnia P07, pertemuan langsung di Elysium P08.

@@ -9,7 +9,7 @@ Eldoria menerima siapa saja yang berhasil mencapai gerbangnya. Ayah Aether menem
 
 Ketika delapan malaikat menyerang, Seraphiel memenggal keluarga kerajaan. Leviathan mengambil suara para komandan. Atas perintah palsu mereka, para penjaga menggiring warga ke terowongan yang sudah dibeli petanya oleh Mammon. Belphegor menidurkan para pengungsi. Asmodea membuat orang yang terjaga melihat musuh dalam wajah kerabat. Makhluk Beelzebub menelan rumah pengobatan tempat ibu Aether bertahan bersama pasiennya. Sataniel membunuh ayahnya di pintu air.
 
-Di batas hutan, Lucifer menjanjikan keselamatan Aria jika Aether meletakkan pedang. Aether patuh. Lucifer mencabut jiwa Aria, mengikatnya ke dalam kutukan yang menolak kematian Aether, lalu menyuruhnya memelihara dendam itu. Selama lima tahun, setiap kali Aether nyaris mati, ia mendengar adiknya menghitung mundur dari sepuluh. Ia mengira itu kenangan terakhir mereka bermain petak umpet.
+Di batas hutan, Lucifer menjanjikan keselamatan Aria jika Aether, murid sihir pelindung, melepas perisai yang mengelilingi Aria. Aether patuh dan bersumpah tak akan memakai sihirnya melawan langit. Lucifer mencabut jiwa Aria, mengikatnya ke dalam kutukan yang menolak kematian Aether, lalu menyuruhnya memelihara dendam itu. Selama lima tahun, setiap kali Aether nyaris mati, ia mendengar adiknya menghitung mundur dari sepuluh. Ia mengira itu kenangan terakhir mereka bermain petak umpet.
 
 ## P00 · Pengembara tunggal
 
@@ -59,7 +59,7 @@ Sataniel menawarkan duel di tempat ayah Aether tewas sementara dua pasukan ketur
 
 Azrael, orang asing yang meninggalkan kunci sel di Valtheria dan menahan gerbang gudang Vorath, akhirnya mengaku pernah memilih calon korban bagi Lucifer. Ia membelot pada malam Eldoria dan gagal menyelamatkan Aria. Ia memasuki mimpi Belphegor bersama kelompok untuk membuka kesaksian yang selama ini ia sembunyikan.
 
-Di dalam mimpi, Aether mengalami kembali sepuluh detik setelah pedangnya menyentuh tanah. Kali ini ia bisa mendengar Aria sampai selesai. Setiap kali kutukan membangkitkannya, Aria menghitung agar kakaknya menemukan jalan pulang. Selama lima tahun ia juga mengajari jiwa-jiwa lain menghitung bersama agar mereka tak kehilangan nama.
+Di dalam mimpi, Aether mengalami kembali sepuluh detik setelah perisainya padam. Kali ini ia bisa mendengar Aria sampai selesai. Setiap kali kutukan membangkitkannya, Aria menghitung agar kakaknya menemukan jalan pulang. Selama lima tahun ia juga mengajari jiwa-jiwa lain menghitung bersama agar mereka tak kehilangan nama.
 
 Penjaga tidur Ivo meminta kelompok memilih antara membangunkan kota sekaligus atau meninggalkan penjaga di pohon sampai setiap pemimpi siap. Setelah Belphegor tumbang, Azrael menyerahkan kesaksiannya kepada warga dan ikut menghadapi atasannya. Tujuh kunci membentuk alamat kedelapan. Malam itu Aether menyerahkan giliran jaga pertama kepada orang lain.
 

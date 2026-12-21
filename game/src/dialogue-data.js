@@ -3,7 +3,7 @@ P00.story = {
   "intro": [
     {
       "who": "Aether",
-      "text": "Namaku Aether. Dulu aku tinggal di Eldoria, di rumah kecil di belakang bengkel besi ayahku.",
+      "text": "Namaku Aether. Aku belajar sihir pelindung di Eldoria. Tempat latihanku? Halaman sempit di belakang bengkel besi Ayah.",
       "art": "aether"
     },
     {
@@ -13,12 +13,12 @@ P00.story = {
     },
     {
       "who": "Aether",
-      "text": "Lucifer menunggu di sana. Katanya, asal aku meletakkan pedang, Aria boleh pergi.",
+      "text": "Aku merapal perisai di sekeliling Aria. Lucifer berhenti tepat di tepinya. “Lepaskan perisaimu,” katanya. “Kubiarkan adikmu pergi.”",
       "art": "aether"
     },
     {
       "who": "Aether",
-      "text": "Aku menurut. Lucifer malah merenggut jiwa Aria di depan mataku. Sejak itu, setiap kali aku nyaris mati, aku mendengar suaranya.",
+      "text": "Begitu perisaiku padam, Lucifer merenggut jiwa Aria di depan mataku. Sejak itu, setiap kali aku nyaris mati, aku mendengar suaranya.",
       "art": "aether"
     },
     {

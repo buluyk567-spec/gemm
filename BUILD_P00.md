@@ -6,7 +6,7 @@
 
 1. Periksa git status dan versi berkas sebelum menulis. Temukan koleksi lokal dan audit-local/ASSET_MANIFEST.json. Ambil kandidat Aether, Oren, lingkungan, api, lempeng dan panci saja. Cek lisensi berdasarkan KNOWN_ISSUES.md dan dokumen paket. Jika manifest absen, cari terarah. Jangan memindai ulang semua paket. Bila bahan tidak tersedia, buat pengganti prosedural orisinal sesuai [aturan aset](ASSET_CREATION_GUIDELINES.md), tandai keterbatasannya, teruskan jalur main.
 2. Untuk prototipe gunakan jalur browser yang sudah ada, misalnya Canvas 2D dan antarmuka DOM, tanpa CDN. Pertahankan SEL_TUJUH.html sebagai pembanding. Buat entry point terpisah, pisahkan data adegan, status, input, kamera, render dan UI. Jika perlu HTTP, sediakan peluncur lokal sekali klik yang hanya menyajikan folder build di 127.0.0.1. Jangan menyajikan seluruh repo, arsip atau direktori pengguna. Dokumentasikan cara mulai dan berhenti.
-3. Uji komposisi satu ruang pada ukuran main. Pilih sudut yang didukung aset untuk contoh ini saja. Pisahkan posisi dunia dari proyeksi layar. Jangan mengharuskan tiga mode sekaligus. Pakai perbandingan kecil di luar runtime jika diperlukan untuk memilih tampilan.
+3. Gunakan isometri 2:1 di jalan dan camp. Uji gerak delapan arah, Q, klik ke belakang tungku, E, kedua panggilan dan penyelesaian tanpa Q. Lihat [rancangan](ISOMETRI_DAN_SIHIR.md).
 4. Bangun rute interaktif berikut. Simpan status pilihan dan interaksi antaradegan selama sesi. Sediakan ulang dari awal tanpa reload. Save lintas sesi dan sistem party menunggu tahap berikutnya.
 
 ## Alur yang bisa diuji

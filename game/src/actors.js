@@ -22,12 +22,12 @@ P00.drawAether=function(c,art,h,t,quiet,speaking,light){
  c.restore();
 };
 P00.drawOren=function(c,art,t,h,quiet,reading,speaker){
- const near=Math.hypot(h.x-598,h.y-190)<68;
+ const near=Math.hypot(h.x,h.y)<68;
  const working=!near&&!reading,cycle=quiet?0:(t%7.5),adjust=working&&cycle<4.6;
- const pose=working?(cycle>5.7?2:0):(h.x<598?1:0);
+ const pose=working?(cycle>5.7?2:0):(h.x<0?1:0);
  const work=adjust&&!quiet?Math.sin(t*3.1)*1.2:0;
  const nod=quiet?0:Math.sin(t*(speaker==="Oren"?4:1.8))*.38;
- c.save();c.translate(598,190);
+ c.save();
  c.fillStyle="#11161d85";c.beginPath();c.ellipse(0,0,10,2.6,0,0,7);c.fill();
  const tilt=Math.round((nod+work*.52)*3)/3;
  c.drawImage(art.keeper,pose*144,0,144,144,-29,-53+tilt,58,58-tilt);

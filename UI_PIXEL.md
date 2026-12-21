@@ -6,12 +6,9 @@
 
 ## Kamera per konteks
 
-Kamera fleksibel. Side view (dari samping), third person (mengikuti karakter dari belakang atau bahu) dan top-down (dari atas) setara dan boleh dikombinasikan. Jangan tetapkan satu perspektif wajib untuk seluruh game atau mengunci mode berdasarkan jenis adegan. Tidak ada keharusan menyediakan ketiganya di setiap lokasi.
+Gunakan [isometri tetap 2:1](ISOMETRI_DAN_SIHIR.md) dari jalan makam sampai epilog. Saat berbicara, geser bingkai agar pembicara terbaca di atas panel. Jaga titik kaki, fokus pilihan dan posisi dunia. Ulangi posisi panci dan api dari P00 saat adegan camp kembali.
 
-- Simpan pengaturan tampilan terpisah dari logika dunia. Sebuah area dapat memakai beberapa sudut. Penentuan pemicu melalui pemain, kejadian, atau kombinasi keduanya masih terbuka. Demo sel tujuh hanya contoh komposisi.
-- Side view perlu siluet profil yang jelas. Third person perlu tampilan belakang, penanganan halangan kamera dan kedalaman yang meyakinkan. Top-down perlu jejak pijakan serta arah hadap yang terbaca. Catat kekurangan per mode. Sprite profil saja belum membuktikan dukungan kamera bebas.
-- Saat berpindah sudut, pertahankan posisi dunia, target, status serangan, progres dialog dan fokus pilihan. Petakan kembali input relatif terhadap kamera tanpa membalik gerak yang sedang ditahan. Periksa pintu, ancaman di luar layar, objek yang menutup karakter, serta posisi label.
-- Untuk adegan berulang seperti camp P00 dan P07, kesamaan komposisi bisa dibangun lewat posisi panci, api dan tokoh tanpa mengunci sudut pandang.
+Proyeksikan label dari kaki objek. Batasi label ke tepi aman dan bedakan tujuan di luar layar. Di P00 cukup tampilkan tujuan, interaksi dan petunjuk Q. Saat pertarungan tersedia, tampilkan mana, biaya, waktu tunggu dan bentuk area di lantai. Sembunyikan elemen tempur saat membaca.
 
 ## Dua lapisan layar
 

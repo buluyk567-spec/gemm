@@ -45,8 +45,8 @@ P00.UI=class{
    if(this.objective.textContent!==P00.objectives[s.phase])this.objective.textContent=P00.objectives[s.phase];
    this.prompt.hidden=!o;
    if(o){if(this.currentPrompt!==o){this.prompt.replaceChildren();this.text("kbd","E",this.prompt);this.prompt.append(o.label);}
-     const half=this.prompt.offsetWidth/2+4,pos=cam.screen(o.x)/cam.width*innerWidth;
-     this.prompt.style.left=Math.max(half,Math.min(innerWidth-half,pos))+"px";this.prompt.style.top=(o.y-74-(cam.top??28))/P00.config.height*100+"%";
+     const half=this.prompt.offsetWidth/2+4,p=cam.screen(o),pos=p.x/cam.width*innerWidth;
+     this.prompt.style.left=Math.max(half,Math.min(innerWidth-half,pos))+"px";this.prompt.style.top=Math.max(38,p.y-74)/P00.config.height*100+"%";
    }this.currentPrompt=o;
  }
 };

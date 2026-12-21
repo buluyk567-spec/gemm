@@ -1,5 +1,7 @@
 # Progres pemeriksaan aset
 
+**Prioritas 0.2.0** · Cocokkan aset dengan [isometri dan sihir](ISOMETRI_DAN_SIHIR.md). Atlas profil lama berguna untuk gerak kiri dan kanan. Inventaris berikut mencatat bentuk sumber asli.
+
 ## Implementasi lokal P00 · 0.1.3
 
 - [p00_cast.py](tools/p00_cast.py) menyusun wajah dari papan Skill-Art 101 dan 069 milik elie automata. Wajah yang sama mengisi potret dan kepala sprite. Oren memakai dasar Pilgrim Priest dengan celemek. Aether memakai bagian zirah Thorn Knight dari Six Kingdoms oleh GegX. Mantel merah tua, perunggu hangat, bilah baja dan gerak kaki digambar melalui kode.
